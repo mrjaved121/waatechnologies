@@ -65,18 +65,6 @@ export default function AzadiParticles() {
         <CrescentStar size={150} />
       </div>
 
-      {/* ── Mobile / tablet: left side of the cylinder ── */}
-      <div
-        className="fixed z-30 pointer-events-none select-none block lg:hidden"
-        style={{
-          left: '3%',
-          top: '58%',
-          opacity: 0.75,
-          animation: 'azadiFloat 5s ease-in-out infinite',
-        }}
-      >
-        <CrescentStar size={85} />
-      </div>
     </>
   );
 }
