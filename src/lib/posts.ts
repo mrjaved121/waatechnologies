@@ -43,6 +43,20 @@ export function metaDescriptionFor(post: Post): string {
 const allPostsRaw: Post[] = [
   // ── BLOG POSTS ──────────────────────────────────────────────────────────────
 
+  // ── Price / Commercial ───────────────────────────────────────────────────────
+  {
+    slug: '45-4-kg-cylinder-price-pakistan',
+    title: '45.4 kg Cylinder Price in Pakistan — Commercial LPG Rate for November 2026 and How to Check Any Quote',
+    seoTitle: '45.4 kg Cylinder Price in Pakistan: Commercial LPG Rate',
+    metaDescription: '45.4 kg cylinder price in Pakistan: OGRA ceiling is about Rs 13,351 for November 2026. Learn the formula, check any quote and refill at the right price.',
+    date: 'Nov 25, 2026',
+    category: 'WAATechCylinders',
+    type: 'blog',
+    readingTime: '15 min read',
+    tags: ['45-4-kg-cylinder-price-in-pakistan', 'commercial-lpg-cylinder-price', 'commercial-gas-cylinder-price-pakistan', 'ogra-lpg-price', 'lpg-price-per-kg-pakistan', 'restaurant-lpg-pakistan', 'composite-lpg-cylinders', 'waa-technologies'],
+    excerpt: '45.4 kg cylinder price in Pakistan: at OGRA\'s November 2026 rate of Rs 294.08 per kg, the gas in a commercial cylinder has a ceiling of about Rs 13,351. Learn the one-step formula, how to check any quote, buy or refill at the right price, and report overcharging free.',
+  },
+
   // ── How-To / Winter ──────────────────────────────────────────────────────────
   {
     slug: 'how-to-stop-gas-cylinder-freezing-in-winter-pakistan',
