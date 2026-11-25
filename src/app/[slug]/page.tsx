@@ -98,6 +98,255 @@ const dealerCta = (heading: string) => (
 // Real article content keyed by slug
 const articleContent: Record<string, React.ReactNode> = {
 
+  /* ── ARTICLE: 45.4 kg Cylinder Price in Pakistan ── */
+  '45-4-kg-cylinder-price-pakistan': (
+    <>
+      <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
+        <p className="font-black text-white text-base mb-1">Quick Answer</p>
+        <p className="text-green-100 text-sm leading-relaxed">What is the 45.4 kg cylinder price in Pakistan? OGRA does not print a separate figure for the 45.4 kg commercial cylinder, but its notification for November 2026 sets the maximum LPG price at <strong className="text-white">Rs&nbsp;294,075.47 per tonne (Rs&nbsp;294.08 per kg)</strong>. For the 45.4 kg of gas in a commercial cylinder, that works out to a maximum of <strong className="text-white">about Rs&nbsp;13,351 per refill</strong>, effective from 1 November 2026. The ceiling covers the gas only, not a new cylinder or its deposit, and sellers may charge less but not more. OGRA usually issues the next month&apos;s rate on the last day of the month, so to get December&apos;s price, open the new notification and <strong className="text-white">multiply the per-tonne figure by 0.0454</strong>.</p>
+      </div>
+
+      <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
+          <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          Key Takeaways
+        </p>
+        <ul className="space-y-2.5">
+          {[
+            'OGRA\'s maximum LPG consumer price for November 2026 is Rs 294,075.47 per tonne, or Rs 294.08 per kg, effective 1 November 2026',
+            'At that rate, the gas in a 45.4 kg commercial cylinder has a ceiling of about Rs 13,351, up about Rs 669 from October 2026',
+            'The same ceiling applies per kg to domestic and commercial cylinders, so a 45.4 kg refill costs the same per kg as 3.85 domestic 11.8 kg refills',
+            'The OGRA price is for the gas; a new cylinder, its deposit and any delivery charge are separate, so ask for them in writing',
+            'Profit by Pakistan Today reported LPG selling at up to Rs 600 per kg in some areas in November 2026, which would put a 45.4 kg refill near Rs 27,240',
+            'Always have the cylinder weighed, check it for leaks and dents before accepting it, and keep a receipt showing kilograms and rate',
+            'Overcharging can be reported free on OGRA\'s toll-free line 0800-77733; no agent or paid middleman is needed',
+          ].map((point) => (
+            <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
+              <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p>If you run a restaurant, a tandoor, a hostel kitchen, a marriage hall or a small factory, the 45.4 kg cylinder is probably the biggest gas bill you pay each month. Yet most price news in Pakistan only quotes the 11.8 kg domestic cylinder, and many owners end up paying whatever the supplier says. This guide gives you the official ceiling for a 45.4 kg refill, shows exactly how it is worked out from OGRA&apos;s notification, and walks you through buying or refilling at the right price, step by step. You should be able to check any quote yourself in under a minute.</p>
+
+      <p>For the domestic side of the same notification, see our full breakdown of the <Link href="/lpg-price-pakistan-november-2026-ogra" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG price in Pakistan for November 2026</Link>. If you have already been overcharged, our guide to the <Link href="/ogra-lpg-price-complaint-number-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA LPG price complaint number</Link> explains what proof to keep and what to say. Restaurant owners weighing up lighter cylinders for some stations can read <Link href="/why-restaurants-switching-composite-lpg-cylinders-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">why Pakistani restaurants are switching to composite LPG cylinders</Link>.</p>
+
+      <p>The figures below were checked on 25 November 2026 against OGRA&apos;s <a href="https://www.ogra.org.pk/lpg-notified-prices" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG notified prices page</a> and its notifications dated 30 September 2026 and 31 October 2026, a report in <a href="https://www.thenews.pk/print/1384254-lpg-price-hiked-by-rs7-39-kg-for-december" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">The News</a> on the December 2025 price, a <a href="https://www.investify.pk/news/100000159844/ogra-raises-lpg-price-by-rs14-73-per-kg-for-november" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">summary of Profit by Pakistan Today&apos;s November 2026 report</a>, PSO&apos;s <a href="https://psopk.com/en/fuels/gaseous-fuels/order-form-lpg" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG home delivery order form</a> and OGRA&apos;s <a href="https://www.ogra.org.pk/contact-us" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Contact Us page</a>. At the time of checking, OGRA had not yet published its December 2026 notification.</p>
+
+      <h2>What Is the 45.4 kg Cylinder Price in Pakistan for November 2026?</h2>
+
+      <p>OGRA&apos;s notification of 31 October 2026 fixes the maximum LPG consumer price per tonne, per kg and per 11.8 kg cylinder. It applies to locally produced and imported LPG alike, and to every level of the supply chain, from producer to marketing company to distributor. The 45.4 kg figure in the table is our calculation from the per-tonne price, because 45.4 kg is 0.0454 of a tonne.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Measure</th>
+              <th className="p-3 text-left font-bold">November 2026 maximum price</th>
+              <th className="p-3 text-left font-bold">Where the figure comes from</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Per metric tonne', 'Rs 294,075.47', 'OGRA notification'],
+              ['Per kg', 'Rs 294.08', 'OGRA notification'],
+              ['11.8 kg domestic cylinder', 'Rs 3,470.09', 'OGRA notification'],
+              ['45.4 kg commercial cylinder', 'About Rs 13,351', 'Our calculation: Rs 294,075.47 × 0.0454'],
+              ['Effective from', '1 November 2026', 'OGRA notification'],
+            ].map(([measure, price, source]) => (
+              <tr key={measure} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{measure}</td>
+                <td className="p-3 text-muted">{price}</td>
+                <td className="p-3 text-muted">{source}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>This is the same method the press uses. When OGRA set Rs 208.99 per kg for December 2025, The News reported a 45.4 kg commercial cylinder at Rs 9,488.15, which is exactly 45.4 multiplied by Rs 208.99. So if a supplier quotes you a 45.4 kg price, you can test it against the current per-kg rate with one multiplication.</p>
+
+      <h2>How the 45.4 kg Price Is Built Up</h2>
+
+      <p>Every OGRA notification shows the price in layers. The table below takes the November 2026 per-tonne figures and scales them to 45.4 kg, so you can see where each rupee of a commercial refill goes. All rows are our calculations from the notification, rounded to the nearest paisa.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Component</th>
+              <th className="p-3 text-left font-bold">Per tonne (OGRA)</th>
+              <th className="p-3 text-left font-bold">Per 45.4 kg (our calculation)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Producer price with petroleum levy and 18% GST', 'Rs 252,775.47', 'Rs 11,476.01'],
+              ['Marketing margin', 'Rs 17,000', 'Rs 771.80'],
+              ['Distribution margin', 'Rs 10,000', 'Rs 454.00'],
+              ['Transportation', 'Rs 8,000', 'Rs 363.20'],
+              ['18% GST on margins and transport', 'Rs 6,300', 'Rs 286.02'],
+              ['Maximum consumer price', 'Rs 294,075.47', 'Rs 13,351.03'],
+            ].map(([component, tonne, cyl]) => (
+              <tr key={component} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{component}</td>
+                <td className="p-3 text-muted">{tonne}</td>
+                <td className="p-3 text-muted">{cyl}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Two points matter for a business buyer. First, the distribution margin and transportation are already inside the ceiling, so a distributor cannot add them again on top of the notified gas price. Second, the notification itself states, under Clause 3.4.5 of the LPG Policy 2016, that producers, marketing companies and distributors may sell below the maximum. If you buy several cylinders a week, it is reasonable to ask for a rate under the ceiling.</p>
+
+      <h2>How Has the Commercial Cylinder Price Moved?</h2>
+
+      <p>Comparing OGRA&apos;s recent notifications shows how quickly the cost of a commercial refill has climbed over the past year.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Month</th>
+              <th className="p-3 text-left font-bold">Maximum price per kg</th>
+              <th className="p-3 text-left font-bold">45.4 kg cylinder</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['December 2025', 'Rs 208.99', 'Rs 9,488.15 (as reported by The News)'],
+              ['October 2026', 'Rs 279.34', 'About Rs 12,682 (our calculation)'],
+              ['November 2026', 'Rs 294.08', 'About Rs 13,351 (our calculation)'],
+            ].map(([month, kg, cyl]) => (
+              <tr key={month} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{month}</td>
+                <td className="p-3 text-muted">{kg}</td>
+                <td className="p-3 text-muted">{cyl}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Between December 2025 and November 2026 the ceiling for a 45.4 kg refill rose by about Rs 3,863, or roughly 41%. From October to November 2026 alone it rose by about Rs 669. Both OGRA notifications we opened show the margins unchanged at Rs 35,000 per tonne, so the increase came from the producer price of the gas and the tax on it, not from dealers&apos; margins. For a kitchen that uses four commercial cylinders a month, the October to November change adds about Rs 2,676 to the monthly gas bill at the official rate.</p>
+
+      <h2>Is One 45.4 kg Cylinder Cheaper Than Several Smaller Ones?</h2>
+
+      <p>Not at the official rate. OGRA sets one price per kg for all LPG, so the gas in a 45.4 kg cylinder costs the same per kg as the gas in an 11.8 kg one. A 45.4 kg cylinder holds as much as about 3.85 domestic cylinders, and 3.85 × Rs 3,470.09 comes to the same Rs 13,351. In practice, the real differences between the sizes are about handling, storage and what local sellers actually charge, not the notified price.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Point</th>
+              <th className="p-3 text-left font-bold">One 45.4 kg cylinder</th>
+              <th className="p-3 text-left font-bold">Several smaller cylinders</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Official gas price per kg', 'Same ceiling', 'Same ceiling'],
+              ['Refill trips', 'Fewer', 'More'],
+              ['Moving it', 'Needs two people or a trolley when full', 'One person can carry it'],
+              ['Running out mid-service', 'One big change-over', 'Swap one small cylinder at a time'],
+              ['Suits', 'Busy restaurants, tandoors, halls, small industry', 'Homes, kiosks, food carts, small cafés'],
+            ].map(([point, big, small]) => (
+              <tr key={point} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{point}</td>
+                <td className="p-3 text-muted">{big}</td>
+                <td className="p-3 text-muted">{small}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Where smaller cylinders make sense, weight becomes the deciding factor. WAA Technologies Pvt Ltd in Gujranwala, Punjab, Pakistan makes composite LPG cylinders in 5 kg and 10 kg sizes, certified to ISO 11119-3 and BS EN 14427:2022. A 10 kg WAA cylinder weighs about 5.5 kg empty, roughly half a comparable steel cylinder, and its translucent body shows the gas level. WAA does not make a 45.4 kg cylinder, so for a high-volume kitchen a composite cylinder is an option for a separate station, a food cart or a delivery van rather than a replacement for the main commercial supply. Our article on how <Link href="/composite-cylinders-reduce-lifting-injuries-restaurants-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">composite cylinders reduce lifting injuries in restaurant kitchens</Link> covers the handling side in more detail.</p>
+
+      <h2>How to Do It — Step by Step</h2>
+
+      <p>Follow these steps each time you buy or refill a 45.4 kg cylinder. You do not need an agent or middleman for any of them, and nobody should charge you a fee to &quot;book&quot; a cylinder or to file a complaint with OGRA.</p>
+
+      <ol>
+        <li><strong>Find the current rate.</strong> Open OGRA&apos;s <a href="https://www.ogra.org.pk/lpg-notified-prices" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG notified prices page</a> and click the PDF icon next to the latest &quot;Indigenous LPG Prices Notification&quot;. The October and November 2026 notifications were dated 30 September and 31 October, so expect December&apos;s on or around 30 November. The rate applies from the 1st of the month.</li>
+        <li><strong>Work out your ceiling.</strong> In the notification, find the line &quot;Maximum LPG Consumer price&quot; in the Rs per tonne column and multiply it by 0.0454. For November 2026 that is Rs 294,075.47 × 0.0454 = Rs 13,351.03. If you only have the per-kg rate, multiply it by 45.4 for nearly the same answer.</li>
+        <li><strong>Choose a licensed seller.</strong> Buy from an LPG marketing company or its authorised distributor, not a roadside decanting shop. As one example, PSO&apos;s online LPG order form offers 45.4 kg commercial cylinders, both refills and new cylinders, with delivery in Karachi, Lahore and selected areas of Islamabad and Rawalpindi. The form says prices are charged on the delivery day at the latest OGRA rate, allows up to three cylinders per order, and states that commercial cylinders are not issued or refilled at PSO&apos;s plant shop. Our guide to <Link href="/ogra-licensed-lpg-cylinder-manufacturers-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA-licensed LPG cylinder manufacturers</Link> explains how licensing works.</li>
+        <li><strong>Prepare what the seller will ask for.</strong> PSO&apos;s order form asks for your name, CNIC number, city, area, delivery address, a mobile number, an alternate number and an email. Have your business address and the empty cylinder ready. If you need a new cylinder, ask for the cylinder price or deposit and any delivery charge in writing before you pay, because these are not part of OGRA&apos;s gas price.</li>
+        <li><strong>Check the cylinder at handover.</strong> Weigh it on a scale in front of the seller. The gross weight minus the empty weight marked on the cylinder should be about 45.4 kg; our guide to <Link href="/how-to-check-lpg-cylinder-expiry-date-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">cylinder markings and test dates</Link> shows where to look. Check for the smell of gas, dents, bulges and damage to the valve. PSO&apos;s form warns that it will not accept complaints, returns or replacements once delivery is complete, so inspect first.</li>
+        <li><strong>Pay against a receipt.</strong> Ask for a receipt that shows the date, the kilograms filled and the rate per kg or per cylinder. This is your proof if you need to complain.</li>
+        <li><strong>Report overcharging.</strong> If you were charged more than the ceiling for the gas, call OGRA&apos;s toll-free number for complaints about the CNG, LPG and oil sectors, <strong>0800-77733</strong>. OGRA&apos;s Contact Us page lists working hours of 9:00 am to 5:00 pm. Give the seller&apos;s name and address, the date, the amount charged and the weight filled. What happens next, including written complaints to the Registrar, is covered in our <Link href="/ogra-lpg-price-complaint-number-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">step-by-step OGRA complaint guide</Link>.</li>
+      </ol>
+
+      <h2>Why You May Be Quoted More Than the OGRA Price</h2>
+
+      <p>The notified price is the legal maximum for the gas, but it is often not what businesses pay. According to a summary of Profit by Pakistan Today&apos;s report on the November 2026 notification, LPG was reportedly being sold for as much as Rs 600 per kg in some parts of the country. At that rate a 45.4 kg refill would cost about Rs 27,240, more than double the ceiling. A year earlier, The News quoted the chairman of the LPG Association as saying that plants and retail shops were selling far above the official price, and reported LPG in Islamabad at Rs 330 per kg in November 2025 against an official rate of Rs 201.</p>
+
+      <p>Some extra charges on a quote can be legitimate, and some are not:</p>
+      <ul>
+        <li><strong>Legitimate if agreed in writing:</strong> the price or deposit for a new cylinder, and a doorstep delivery charge from a company that publishes one.</li>
+        <li><strong>Not legitimate:</strong> a gas price above the notified ceiling, a &quot;winter&quot; or &quot;shortage&quot; premium on the gas, or a separate &quot;transport&quot; fee for gas whose transport is already priced into the ceiling.</li>
+        <li><strong>Hidden overcharging:</strong> a short fill. If a cylinder is sold as 45.4 kg but holds 40 kg, you have paid about Rs 1,588 too much at November&apos;s rate even if the price looks correct.</li>
+      </ul>
+
+      <h2>Practical Ways to Cut Your Commercial Gas Bill</h2>
+
+      <ul>
+        <li><strong>Check the rate on the 1st of each month.</strong> Put the OGRA page in your phone and update your price sheet when the new notification appears.</li>
+        <li><strong>Negotiate on volume.</strong> The ceiling is a maximum. Regular buyers can ask a distributor for a rate below it, and a written monthly agreement makes overcharging easier to spot.</li>
+        <li><strong>Weigh every delivery.</strong> A simple platform scale pays for itself quickly in a kitchen that buys several cylinders a week.</li>
+        <li><strong>Fix leaks and worn hoses.</strong> A slow leak wastes paid-for gas and is a fire risk. Our guide to <Link href="/gas-cylinder-warning-signs-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder warning signs</Link> lists what to look for.</li>
+        <li><strong>Match burners to the job.</strong> Use lids, keep burners clean and turn down flames during quiet hours.</li>
+        <li><strong>Watch for frost in winter.</strong> Big burners draw gas fast, and a cylinder that frosts over gives a weak flame even when it is not empty. Our guide on <Link href="/how-to-stop-gas-cylinder-freezing-in-winter-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to stop a gas cylinder freezing in winter</Link> explains the safe fix. Never heat a cylinder.</li>
+      </ul>
+
+      <h2>Safety Basics for 45.4 kg Cylinders</h2>
+
+      <p>A full commercial cylinder holds almost four times the gas of a domestic one, so mistakes are more serious. Keep cylinders upright and secured so they cannot fall, in a well-ventilated place away from burners, ovens and electrical switches. Never refill one cylinder from another, and never use a cylinder that smells of gas, is dented or has a damaged valve. Use a regulator and hose suitable for the appliance and the cylinder, and close the cylinder valve at the end of the day. Train every staff member who changes cylinders to do a soap-water leak test on the connection. For the full set of storage rules, see our guide on <Link href="/how-to-store-lpg-cylinder-safely-home-pakistan-ogra-rules" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to store an LPG cylinder safely under OGRA rules</Link>; most of the same principles apply to a commercial kitchen.</p>
+
+      <h2>Common Mistakes</h2>
+
+      <ul>
+        <li><strong>Comparing against last month&apos;s rate.</strong> The ceiling changes on the 1st of every month, so an old figure can make a fair quote look high or an unfair one look fine.</li>
+        <li><strong>Using the 11.8 kg price as a guide.</strong> Multiplying the domestic cylinder price by four overstates the ceiling, because a 45.4 kg cylinder holds about 3.85 domestic fills, not four.</li>
+        <li><strong>Paying without weighing.</strong> Short-filling is the overcharge you cannot see on the bill.</li>
+        <li><strong>Accepting a damaged cylinder.</strong> Once you have signed for it, some suppliers will not take it back.</li>
+        <li><strong>Paying a &quot;fixer&quot;.</strong> You do not need anyone to secure supply or to lodge a complaint for you. OGRA&apos;s complaint line is free.</li>
+      </ul>
+
+      <h2>Checklist Before You Pay for a 45.4 kg Refill</h2>
+
+      <ul>
+        <li>I have opened this month&apos;s OGRA notification and worked out the ceiling (per-tonne price × 0.0454).</li>
+        <li>The seller is a licensed marketing company or its authorised distributor.</li>
+        <li>Any cylinder price, deposit or delivery charge is written down separately from the gas price.</li>
+        <li>The cylinder has been weighed and holds about 45.4 kg of gas.</li>
+        <li>There is no smell of gas, no dent and no damage to the valve.</li>
+        <li>I have a receipt with the date, kilograms and rate.</li>
+        <li>I have saved OGRA&apos;s toll-free number, 0800-77733.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>What is the price of a 45.4 kg LPG cylinder in Pakistan?</h3>
+      <p>For November 2026, OGRA&apos;s maximum LPG price is Rs 294,075.47 per tonne, or Rs 294.08 per kg, effective 1 November 2026. The gas in a 45.4 kg commercial cylinder therefore has a ceiling of about Rs 13,351. OGRA prints prices per tonne, per kg and per 11.8 kg cylinder; the 45.4 kg figure is the per-tonne price multiplied by 0.0454. The ceiling covers the gas only, not a new cylinder, a deposit or a delivery charge.</p>
+
+      <h3>How do I calculate the commercial cylinder price from OGRA&apos;s notification?</h3>
+      <p>Open the latest notification on OGRA&apos;s LPG notified prices page, find the maximum LPG consumer price in rupees per tonne, and multiply it by 0.0454. For November 2026 that is Rs 294,075.47 × 0.0454 = Rs 13,351.03. Multiplying the per-kg rate by 45.4 gives almost the same answer. The method matches press reports: at Rs 208.99 per kg in December 2025, The News reported a 45.4 kg cylinder at Rs 9,488.15.</p>
+
+      <h3>Is a 45.4 kg cylinder cheaper per kg than an 11.8 kg cylinder?</h3>
+      <p>Not at the official rate. OGRA sets a single maximum price per kg for all LPG, so a 45.4 kg refill costs the same per kg as about 3.85 domestic 11.8 kg refills. Any real saving comes from negotiating a rate below the ceiling with a regular supplier, fewer refill trips and less wasted gas. The choice between sizes is mainly about how much gas you use, storage space and how easily staff can move the cylinder.</p>
+
+      <h3>When will the December 2026 LPG price be announced?</h3>
+      <p>OGRA had not published its December 2026 notification when this guide was checked on 25 November 2026. Its October and November 2026 notifications were dated 30 September and 31 October, so the December rate is likely to appear on or around 30 November and apply from 1 December. Check OGRA&apos;s LPG notified prices page, open the newest PDF, and multiply the per-tonne price by 0.0454 to get the new 45.4 kg ceiling.</p>
+
+      <h3>What can I do if a supplier charges more than the OGRA price for a commercial cylinder?</h3>
+      <p>Call OGRA&apos;s toll-free complaint number for the CNG, LPG and oil sectors, 0800-77733, during working hours of 9:00 am to 5:00 pm. Give the seller&apos;s name and address, the date, the price charged and the weight filled, and keep your receipt and a photo of the scale. Filing a complaint is free, and you do not need an agent. Sellers may charge less than the notified ceiling for the gas, but not more.</p>
+    </>
+  ),
+
   /* ── ARTICLE: How to Stop a Gas Cylinder Freezing in Winter in Pakistan ── */
   'how-to-stop-gas-cylinder-freezing-in-winter-pakistan': (
     <>
@@ -1396,7 +1645,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>How Much Should a Refill Cost for My Cylinder Size?</h2>
 
-      <p>OGRA notifies the price per kg and per 11.8 kg cylinder. For other sizes you can work out the ceiling yourself by multiplying the gas weight by Rs 294.08. The figures below are our calculations at the notified November rate, rounded to the nearest rupee, for the gas only:</p>
+      <p>OGRA notifies the price per kg and per 11.8 kg cylinder. For other sizes you can work out the ceiling yourself by multiplying the gas weight by Rs 294.08. The figures below are our calculations at the notified November rate, rounded to the nearest rupee, for the gas only. For the commercial size, see our guide to the <Link href="/45-4-kg-cylinder-price-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">45.4 kg cylinder price in Pakistan</Link>.</p>
 
       <div className="not-prose overflow-x-auto mb-6">
         <table className="w-full text-sm border-collapse">
@@ -5117,7 +5366,7 @@ const articleContent: Record<string, React.ReactNode> = {
         </ul>
       </div>
 
-      <p>Walk into any successful restaurant kitchen in Lahore&apos;s DHA, Karachi&apos;s Boat Basin, Islamabad&apos;s F-7 Markaz, or Faisalabad&apos;s city centre, and you will find the same scene: multiple burners running simultaneously at full heat, karahis and woks in constant motion, industrial pressure cookers venting steam, bread ovens cycling through hundreds of rotis per hour. Gas is not one option among several for these kitchens — it is the only practical cooking fuel for the Pakistani commercial kitchen environment, and it must never fail. A restaurant that cannot cook is a restaurant that cannot earn revenue, cannot serve customers, and cannot pay staff. In Pakistan&apos;s fiercely competitive food service sector, even a single service disruption due to a gas cylinder problem can cost thousands of rupees in lost covers, wasted prepared food, and damage to reputation.</p>
+      <p>Walk into any successful restaurant kitchen in Lahore&apos;s DHA, Karachi&apos;s Boat Basin, Islamabad&apos;s F-7 Markaz, or Faisalabad&apos;s city centre, and you will find the same scene: multiple burners running simultaneously at full heat, karahis and woks in constant motion, industrial pressure cookers venting steam, bread ovens cycling through hundreds of rotis per hour. Gas is not one option among several for these kitchens — it is the only practical cooking fuel for the Pakistani commercial kitchen environment, and it must never fail. A restaurant that cannot cook is a restaurant that cannot earn revenue, cannot serve customers, and cannot pay staff. In Pakistan&apos;s fiercely competitive food service sector, even a single service disruption due to a gas cylinder problem can cost thousands of rupees in lost covers, wasted prepared food, and damage to reputation. Because gas is such a large running cost, it pays to know the official ceiling; our guide to the <Link href="/45-4-kg-cylinder-price-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">45.4 kg commercial cylinder price</Link> shows how to check any supplier&apos;s quote.</p>
 
       <p>This is why Pakistan&apos;s restaurant industry is in the middle of a significant transition: away from <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">conventional steel LPG cylinders</Link> and toward WAATechnologies-style composite alternatives. The transition is driven not by sentiment or marketing, but by hard commercial logic. Composite cylinders are safer, cheaper over their full service life, more operationally reliable, easier to handle, and better suited to the <Link href="/ogra-rules-lpg-cylinders-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">regulatory requirements that Pakistani commercial kitchens face</Link>. This article examines every dimension of the business case in detail — with specific reference to the restaurant markets of Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, and Gujranwala.</p>
 
@@ -6293,6 +6542,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
 // ── Per-article word counts for JSON-LD ──────────────────────────────────────
 const wordCounts: Record<string, number> = {
+  '45-4-kg-cylinder-price-pakistan': 3017,
   'how-to-stop-gas-cylinder-freezing-in-winter-pakistan': 3849,
   'ogra-lpg-price-complaint-number-pakistan': 3046,
   'instant-geyser-lpg-gas-consumption-per-hour-pakistan': 2590,
@@ -6340,6 +6590,13 @@ const wordCounts: Record<string, number> = {
 
 // ── FAQPage schema data for People Also Ask / AI answer extraction ────────────
 const faqData: Record<string, { q: string; a: string }[]> = {
+  '45-4-kg-cylinder-price-pakistan': [
+    { q: 'What is the price of a 45.4 kg LPG cylinder in Pakistan?', a: 'For November 2026, OGRA\'s maximum LPG price is Rs 294,075.47 per tonne, or Rs 294.08 per kg, effective 1 November 2026. The gas in a 45.4 kg commercial cylinder therefore has a ceiling of about Rs 13,351. OGRA prints prices per tonne, per kg and per 11.8 kg cylinder; the 45.4 kg figure is the per-tonne price multiplied by 0.0454. The ceiling covers the gas only, not a new cylinder, a deposit or a delivery charge.' },
+    { q: 'How do I calculate the commercial cylinder price from OGRA\'s notification?', a: 'Open the latest notification on OGRA\'s LPG notified prices page, find the maximum LPG consumer price in rupees per tonne, and multiply it by 0.0454. For November 2026 that is Rs 294,075.47 × 0.0454 = Rs 13,351.03. Multiplying the per-kg rate by 45.4 gives almost the same answer. The method matches press reports: at Rs 208.99 per kg in December 2025, The News reported a 45.4 kg cylinder at Rs 9,488.15.' },
+    { q: 'Is a 45.4 kg cylinder cheaper per kg than an 11.8 kg cylinder?', a: 'Not at the official rate. OGRA sets a single maximum price per kg for all LPG, so a 45.4 kg refill costs the same per kg as about 3.85 domestic 11.8 kg refills. Any real saving comes from negotiating a rate below the ceiling with a regular supplier, fewer refill trips and less wasted gas. The choice between sizes is mainly about how much gas you use, storage space and how easily staff can move the cylinder.' },
+    { q: 'When will the December 2026 LPG price be announced?', a: 'OGRA had not published its December 2026 notification when this guide was checked on 25 November 2026. Its October and November 2026 notifications were dated 30 September and 31 October, so the December rate is likely to appear on or around 30 November and apply from 1 December. Check OGRA\'s LPG notified prices page, open the newest PDF, and multiply the per-tonne price by 0.0454 to get the new 45.4 kg ceiling.' },
+    { q: 'What can I do if a supplier charges more than the OGRA price for a commercial cylinder?', a: 'Call OGRA\'s toll-free complaint number for the CNG, LPG and oil sectors, 0800-77733, during working hours of 9:00 am to 5:00 pm. Give the seller\'s name and address, the date, the price charged and the weight filled, and keep your receipt and a photo of the scale. Filing a complaint is free, and you do not need an agent. Sellers may charge less than the notified ceiling for the gas, but not more.' },
+  ],
   'how-to-stop-gas-cylinder-freezing-in-winter-pakistan': [
     { q: 'Why does my gas cylinder freeze in winter?', a: 'The gas inside does not freeze. Liquid LPG takes heat from the cylinder wall as it turns into gas, so the wall becomes colder than the air, and moisture from the air condenses and then freezes on it. Frost appears only up to the level of the liquid. It is worst when an appliance such as a geyser draws gas quickly, when the cylinder is small or nearly empty, and on cold nights. Frost that keeps returning usually means the cylinder is too small for the appliance connected to it.' },
     { q: 'How do I stop my gas cylinder freezing in winter?', a: 'Turn the appliance off, close the valve and let the cylinder rest until the frost melts, then restart with one appliance on a lower flame. Keep the cylinder upright in a ventilated place out of the wind and at least 1 metre from any heat source. For heavy users such as geysers, use a larger cylinder or keep a second cylinder and swap when frost forms. Never warm a cylinder with a flame, a room heater or boiling water.' },
