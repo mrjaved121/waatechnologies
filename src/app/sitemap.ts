@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { allPosts } from '@/lib/posts';
+import { allPosts, isTagPage, postsForTag } from '@/lib/posts';
 
 const base = 'https://waatechnologies.com';
 const REDIRECTED = new Set([
@@ -42,9 +42,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Paginated blog list pages (/blog/page/N) are noindex, so they are not listed here.
 
-  // Tag listing pages are intentionally excluded from the sitemap: most are thin
-  // (noindex in the tag route) and including them dilutes crawl focus + inflates
-  // "last modified today" signals across ~150 low-value URLs.
+  // Only tags with their own listing page (4+ posts) are real pages; thinner
+  // tags redirect to their article, so they stay out of the sitemap.
+  const tagPages = Array.from(new Set(allPosts.flatMap((p) => p.tags ?? []))).filter(isTagPage);
 
   // Slugs for the long-form 2500+ word blog posts — given highest priority
   const deepBlogSlugs = new Set([
@@ -99,6 +99,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(post.date),
       changeFrequency: 'monthly' as const,
       priority: post.type === 'case-study' ? 0.7 : deepBlogSlugs.has(post.slug) ? 0.95 : 0.75,
+    })),
+    ...tagPages.map((tag) => ({
+      url: `${base}/tag/${tag}`,
+      // Newest article in the tag is when the listing last changed.
+      lastModified: new Date(Math.max(...postsForTag(tag).map((p) => new Date(p.date).getTime()))),
+      changeFrequency: 'weekly' as const,
+      priority: 0.6,
     })),
   ];
 }
