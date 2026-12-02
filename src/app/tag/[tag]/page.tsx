@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Calendar } from 'lucide-react';
-import { allPosts } from '@/lib/posts';
+import { permanentRedirect } from 'next/navigation';
+import { allPosts, isTagPage, postsForTag } from '@/lib/posts';
 
 type Props = { params: Promise<{ tag: string }> };
 
@@ -20,19 +21,18 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { tag } = await params;
   const label = tag.replace(/-/g, ' ');
-  const count = allPosts.filter((p) => p.tags?.includes(tag)).length;
   return {
     title: `${label} — Tag`,
     description: `All WAATechnologies articles tagged with "${label}".`,
     alternates: { canonical: `https://waatechnologies.com/tag/${tag}` },
-    // Thin tag listings are noindex (still followed) so they don't dilute the
-    // strong article content. A tag with several posts is allowed to index.
-    robots: count >= 4 ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 
 export default async function TagPage({ params }: Props) {
   const { tag } = await params;
+  // Thin tags are not pages of their own: send visitors and Google to the
+  // newest article carrying the tag.
+  if (!isTagPage(tag)) permanentRedirect(`/${postsForTag(tag)[0].slug}`);
   const label = tag.replace(/-/g, ' ');
   const posts = allPosts.filter((p) => p.tags?.includes(tag));
 

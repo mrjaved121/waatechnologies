@@ -1013,6 +1013,19 @@ export const RETIRED_SLUGS = new Set<string>([
 
 export const allPosts: Post[] = allPostsRaw.filter((p) => !RETIRED_SLUGS.has(p.slug));
 
+// A tag only gets its own page once it groups several articles. Thinner tags
+// would be near-copies of a single article, so they redirect to that article
+// instead and are not linked from posts.
+export const TAG_MIN_POSTS = 4;
+
+export function postsForTag(tag: string): Post[] {
+  return allPosts.filter((p) => p.tags?.includes(tag));
+}
+
+export function isTagPage(tag: string): boolean {
+  return postsForTag(tag).length >= TAG_MIN_POSTS;
+}
+
 export function getPostBySlug(slug: string): Post | undefined {
   return allPosts.find((p) => p.slug === slug);
 }

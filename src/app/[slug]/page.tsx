@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { Calendar, MapPin, Tag, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react';
-import { allPosts, getPostBySlug, seoTitleFor, metaDescriptionFor } from '@/lib/posts';
+import { allPosts, getPostBySlug, isTagPage, seoTitleFor, metaDescriptionFor } from '@/lib/posts';
 import { restoredPosts } from '@/content/restored-posts';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -7476,11 +7476,11 @@ export default async function SlugPage({ params }: Props) {
               </div>
 
               {/* Tags */}
-              {post.tags && post.tags.length > 0 && (
+              {post.tags && post.tags.some(isTagPage) && (
                 <div className="mt-10 pt-6 border-t border-line">
                   <div className="flex flex-wrap gap-2 items-center">
                     <Tag className="w-4 h-4 text-slate-400" />
-                    {post.tags.map((tag) => (
+                    {post.tags.filter(isTagPage).map((tag) => (
                       <Link
                         key={tag}
                         href={`/tag/${tag}`}
