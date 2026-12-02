@@ -6,7 +6,7 @@ import { ArrowRight, MapPin, Calendar } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Case Studies',
   description:
-    'Real-world case studies showing how WAATechnologies\' blast-proof composite cylinders have prevented accidents and protected lives across Pakistan — Karachi, Lahore, Islamabad, and beyond.',
+    'Real-world case studies showing how WAATechnologies\' blast-proof composite cylinders have prevented accidents and protected lives across Pakistan, from Karachi to Lahore.',
   alternates: { canonical: 'https://waatechnologies.com/category/casestudies' },
 };
 
@@ -19,24 +19,6 @@ const caseStudies = [
     excerpt: 'A Karachi warehouse storing LPG experienced multiple incidents with rusted steel cylinders. After switching to WAA composite cylinders, zero corrosion-related incidents occurred over 12 months — even in the humid coastal environment.',
     icon: '🏭',
     outcome: 'Zero incidents in 12 months',
-  },
-  {
-    title: 'Safe Cooking for Remote Campsites: WAATechnologies\' Cylinder Ensures a Secure Adventure',
-    slug: 'waatechnologies-blast-proof-cylinder-outdoor-camping-safety',
-    date: 'Nov 6, 2024',
-    location: 'Thar Desert',
-    excerpt: 'Outdoor adventurers in the Thar Desert needed LPG cylinders that could withstand extreme temperatures, UV exposure, and rough handling. WAA composite cylinders proved ideal for the harshest outdoor environments.',
-    icon: '⛺',
-    outcome: 'Safe cooking in extreme heat',
-  },
-  {
-    title: 'Protecting Business Owners: WAATechnologies\' Solution in a Busy Restaurant Environment',
-    slug: 'waatechnologies-blast-proof-cylinders-busy-restaurant-safety',
-    date: 'Nov 6, 2024',
-    location: 'Islamabad',
-    excerpt: 'An Islamabad restaurant with high daily LPG usage was worried about the fire risk of steel cylinders in a busy kitchen. WAA\'s non-blast composite cylinders gave the owner and staff complete peace of mind.',
-    icon: '🍽️',
-    outcome: 'Complete kitchen safety achieved',
   },
   {
     title: 'Preventing Tragedy in a Residential Area: How WAATechnologies\' Blast-Proof Cylinder Avoided a Catastrophe',

@@ -88,6 +88,17 @@ const nextConfig: NextConfig = {
       // losing whatever link value they carry.
       // /category/... and /tag/... are real pages on this site, so only the
       // WooCommerce paths and the RSS feed suffix are redirected.
+      // Tags that only existed on retired posts: send them to the article that
+      // replaced those posts instead of a 404.
+      { source: '/tag/peshawar', destination: '/composite-lpg-cylinders-food-trucks-street-vendors-pakistan', permanent: true },
+      { source: '/tag/high-footfall-safety', destination: '/composite-lpg-cylinders-food-trucks-street-vendors-pakistan', permanent: true },
+      { source: '/tag/restaurant-safety', destination: '/why-restaurants-switching-composite-lpg-cylinders-pakistan', permanent: true },
+      { source: '/tag/waa-tech-lpg-cylinders', destination: '/a-greener-choice-the-eco-friendly-features-of-waa-composite-cylinders', permanent: true },
+      { source: '/tag/lpg-distribution-safety', destination: '/blog', permanent: true },
+
+      // The 10 kg Traditional Blue listing was a duplicate of Cerulean Blue.
+      { source: '/product/lpg-composite-cylinder-10kg-traditional-blue', destination: '/product/lpg-composite-cylinder-10kg-cerulean-blue', permanent: true },
+
       // /blog/page/1 is the same listing as /blog; keep a single URL for it.
       { source: '/blog/page/1', destination: '/blog', permanent: true },
       { source: '/product-category/:slug*', destination: '/shop', permanent: true },
