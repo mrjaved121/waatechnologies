@@ -43,6 +43,20 @@ export function metaDescriptionFor(post: Post): string {
 const allPostsRaw: Post[] = [
   // ── BLOG POSTS ──────────────────────────────────────────────────────────────
 
+  // ── Buying Guide ─────────────────────────────────────────────────────────────
+  {
+    slug: 'lpg-cylinder-sizes-in-pakistan',
+    title: 'LPG Cylinder Sizes in Pakistan — 5 kg to 45.4 kg Explained and How to Choose the Right One',
+    seoTitle: 'LPG Cylinder Sizes in Pakistan: Which Size to Buy (2026)',
+    metaDescription: 'LPG cylinder sizes in Pakistan: 5, 6, 10, 11.8, 15 and 45.4 kg explained, with full weights, who each size suits and a step-by-step way to choose yours.',
+    date: 'Dec 2, 2026',
+    category: 'WAATechCylinders',
+    type: 'blog',
+    readingTime: '16 min read',
+    tags: ['lpg-cylinder-sizes-in-pakistan', 'gas-cylinder-sizes-pakistan', 'which-gas-cylinder-size-to-buy', '11-8-kg-cylinder', '45-4-kg-cylinder', 'lpg-buying-guide-pakistan', 'composite-lpg-cylinders', 'waa-technologies'],
+    excerpt: 'LPG cylinder sizes in Pakistan explained: 5, 6, 10, 11.8, 15 and 45.4 kg, what the kg figure really means, which size suits your home or business, a step-by-step way to choose and buy directly, and how refill costs work after OGRA\'s December 2026 pricing change.',
+  },
+
   // ── Price / Commercial ───────────────────────────────────────────────────────
   {
     slug: '45-4-kg-cylinder-price-pakistan',

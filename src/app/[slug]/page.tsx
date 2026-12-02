@@ -98,6 +98,255 @@ const dealerCta = (heading: string) => (
 // Real article content keyed by slug
 const articleContent: Record<string, React.ReactNode> = {
 
+  /* ── ARTICLE: LPG Cylinder Sizes in Pakistan ── */
+  'lpg-cylinder-sizes-in-pakistan': (
+    <>
+      <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
+        <p className="font-black text-white text-base mb-1">Quick Answer</p>
+        <p className="text-green-100 text-sm leading-relaxed">What LPG cylinder sizes are sold in Pakistan? The main sizes are <strong className="text-white">5 kg and 6 kg</strong> (small and portable), <strong className="text-white">10 kg</strong> (lightweight fibre or composite for homes), <strong className="text-white">11.8 kg</strong> (the standard domestic steel cylinder), <strong className="text-white">15 kg</strong> (large homes) and <strong className="text-white">45.4 kg</strong> (commercial kitchens and big households). The number is the weight of gas inside, not the weight of the cylinder. Most families choose 10 kg or 11.8 kg; restaurants use 45.4 kg. Gas costs the same per kg whichever size you buy, so pick the size by how fast you use gas, who has to lift it, and where you can refill it. Buy directly from the LPG company or the cylinder maker&apos;s authorised dealer; you do not need an agent.</p>
+      </div>
+
+      <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
+          <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          Key Takeaways
+        </p>
+        <ul className="space-y-2.5">
+          {[
+            'Parco Pearl Gas lists 6 kg, 10 kg fibre, 11.8 kg, 15 kg and 45.4 kg cylinders; PSO\'s home delivery form offers 10 kg, 11.8 kg and 45.4 kg',
+            'WAA Technologies makes 5 kg and 10 kg composite cylinders; there is no 15 kg cylinder in the WAA range',
+            'The kg figure is the gas inside: a 10 kg WAA cylinder weighs about 5.5 kg empty, so roughly 15.5 kg when full',
+            'From 1 December 2026, OGRA notifies only the LPG producer price (Rs 211,964 per tonne); news reports say PSO and SSGC now set consumer prices',
+            'Refilling one cylinder from another (decanting) is prohibited under the LPG Policy 2016, so choose a size you can refill at a proper outlet near you',
+            'Buy and refill directly through the company or its authorised dealer, weigh what you get, and never pay a middleman',
+          ].map((point) => (
+            <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
+              <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p>Ask for &quot;a cylinder&quot; at any gas shop in Lahore, Karachi or Gujranwala and most people leave with an 11.8 kg steel cylinder, whether or not it suits them. A pensioner on a third floor, a student in a hostel and a family of eight running a heater all night do not need the same size. The wrong choice costs you extra refill trips or a heavy cylinder you struggle to move.</p>
+
+      <p>This guide lists every common LPG cylinder size sold in Pakistan, explains what the numbers really mean, and walks you through choosing and buying the right one, step by step. If you have already narrowed it down to a composite cylinder, our comparison of <Link href="/5kg-vs-10kg-composite-lpg-cylinder" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">5 kg vs 10 kg composite LPG cylinders</Link> goes deeper on those two sizes. For a brand-by-brand view, see our guide to the <Link href="/best-lpg-gas-cylinder-pakistan-2026" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">best LPG gas cylinder in Pakistan</Link>, and if you run a restaurant, our guide to the <Link href="/45-4-kg-cylinder-price-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">45.4 kg commercial cylinder</Link> covers the large size in detail.</p>
+
+      <p>The size list and buying rules below were checked on 2 December 2026 on Parco Pearl Gas&apos;s <a href="https://ppgl.com.pk/cylinders/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">cylinders page</a>, PSO&apos;s <a href="https://psopk.com/en/fuels/gaseous-fuels/order-form-lpg" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG home delivery order form</a>, the <a href="https://policy.asiapacificenergy.org/sites/default/files/Liquefied%20Petroleum%20Gas%20%28Production%20%26%20Distribution%29%20Policy%2C%202016.pdf" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG (Production &amp; Distribution) Policy 2016</a>, and December 2026 price reports from <a href="https://www.pakistantimes.com/ogra-announces-lpg-production-price-for-december-2026-under-new-pricing-policy-17028/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Pakistan Times</a> and <a href="https://arynews.tv/ogra-loses-authority-to-set-lpg-prices-for-consumers-under-new-policy" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">ARY News</a>. WAA Technologies figures come from our own product specifications.</p>
+
+      <h2>Every Common LPG Cylinder Size in Pakistan</h2>
+
+      <p>There is no single national list of sizes; each LPG company and cylinder maker chooses its own range. The table combines the sizes published by two large LPG suppliers and by WAA Technologies. Other brands may sell other sizes.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Size (gas inside)</th>
+              <th className="p-3 text-left font-bold">Type</th>
+              <th className="p-3 text-left font-bold">Usually suits</th>
+              <th className="p-3 text-left font-bold">Listed by</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['5 kg', 'Composite (HDPE liner, glass-fibre wound)', 'One or two people, single burner, travel and camping', 'WAA Technologies'],
+              ['6 kg', 'Portable domestic, called a camping cylinder', 'Camping, outdoor use, small families', 'Parco Pearl Gas'],
+              ['10 kg', 'Fibre or composite domestic', 'Most families who want a lighter cylinder', 'WAA Technologies, Parco Pearl Gas, PSO'],
+              ['11.8 kg', 'Standard domestic, usually steel', 'Medium to large households', 'Parco Pearl Gas, PSO'],
+              ['15 kg', 'Domestic', 'Busy, large homes', 'Parco Pearl Gas'],
+              ['45.4 kg', 'Commercial', 'Restaurants, hostels, small businesses, very large households', 'Parco Pearl Gas, PSO'],
+            ].map(([size, type, suits, by]) => (
+              <tr key={size} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{size}</td>
+                <td className="p-3 text-muted">{type}</td>
+                <td className="p-3 text-muted">{suits}</td>
+                <td className="p-3 text-muted">{by}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Small sizes: 5 kg and 6 kg</h3>
+
+      <p>Parco Pearl Gas describes its 6 kg cylinder as a portable &quot;camping cylinder&quot; that also suits small families looking for an economical domestic option. WAA Technologies&apos; 5 kg composite cylinder fills the same role: it holds 5 kg of LPG in a 12-litre body and weighs about 3.5 kg empty. Small cylinders suit one or two people, a hostel room, a single-burner stall or a rooftop barbecue. The trade-off: a busy family would be refilling every few days.</p>
+
+      <h3>The 10 kg family size</h3>
+
+      <p>Ten kilograms is where the lighter cylinders sit. Parco Pearl Gas sells a 10 kg fibre cylinder and describes it as OGRA-approved and easier to handle than metal. PSO&apos;s delivery form also lists a 10 kg domestic option. WAA Technologies&apos; 10 kg composite cylinder is the family size in our range: it has a 24-litre water capacity, stands 580 mm tall with a 306 mm diameter, and weighs about 5.5 kg empty. Our technology page compares that with roughly 14 kg empty for a steel cylinder of the same capacity.</p>
+
+      <h3>The 11.8 kg standard domestic cylinder</h3>
+
+      <p>The 11.8 kg cylinder is what most Pakistanis picture when they think of LPG. Parco Pearl Gas presents it as its domestic cylinder for medium to large households, and PSO&apos;s order form lists it first, as &quot;11.8 kg (Domestic)&quot;. It is the size quoted in most price news and is usually steel, so it is the heaviest domestic option to carry.</p>
+
+      <h3>Large sizes: 15 kg and 45.4 kg</h3>
+
+      <p>Parco Pearl Gas lists a 15 kg domestic cylinder for busy homes and a 45.4 kg cylinder for larger households or commercial use. PSO lists the 45.4 kg size as &quot;Commercial&quot;. A full 45.4 kg cylinder holds almost four times the gas of an 11.8 kg one and needs a secure, ventilated place to stand. WAA Technologies does not make 15 kg or 45.4 kg cylinders.</p>
+
+      <h2>What the Numbers on a Cylinder Really Mean</h2>
+
+      <p>Three different numbers often get mixed up.</p>
+
+      <ul>
+        <li><strong>Gas capacity (the size).</strong> &quot;11.8 kg&quot; or &quot;10 kg&quot; is the weight of LPG the cylinder is meant to hold when full. This is what you pay for at each refill.</li>
+        <li><strong>Empty (tare) weight.</strong> The weight of the cylinder itself with no gas. A WAA 10 kg composite cylinder is about 5.5 kg empty and a WAA 5 kg cylinder about 3.5 kg. Steel cylinders are heavier.</li>
+        <li><strong>Water capacity.</strong> The internal volume in litres, used by engineers and filling plants. A WAA 10 kg cylinder is 24 litres and a 5 kg cylinder is 12 litres. LPG is lighter than water, and space must be left for the liquid to expand, which is why a 24-litre cylinder holds 10 kg of gas, not 24 kg.</li>
+      </ul>
+
+      <p>So a full cylinder weighs the tare weight plus the gas. A full WAA 10 kg cylinder is therefore roughly 15.5 kg on the scale, and a full WAA 5 kg cylinder roughly 8.5 kg. If the scale shows less than tare plus gas after a refill, you did not get a full fill.</p>
+
+      <h2>How to Choose and Buy the Right Size — Step by Step</h2>
+
+      <p>All you need is a bathroom scale and a notebook.</p>
+
+      <ol>
+        <li><strong>List what runs on the cylinder.</strong> Write down every appliance: stove burners, oven, gas heater, instant geyser, tandoor. Heaters and geysers burn far more gas than a stove. Our guide to <Link href="/instant-geyser-lpg-gas-consumption-per-hour-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">instant geyser LPG consumption per hour</Link> shows how quickly a geyser alone can empty a cylinder.</li>
+        <li><strong>Measure your own daily use.</strong> Weigh your current cylinder on a normal day and again seven days later. The difference divided by seven is your daily use in kg. Measure in winter if you heat with gas. With a translucent composite cylinder you can watch the level drop instead.</li>
+        <li><strong>Work out how long each size would last.</strong> Divide the cylinder size by your daily use. For example, if you measured 0.4 kg a day (an example, not a typical figure), a 10 kg cylinder lasts about 25 days, an 11.8 kg one about 29 days and a 5 kg one about 12 days.</li>
+        <li><strong>Check who will lift it and where.</strong> Add the empty weight to the gas weight. If the person changing it is elderly or lives upstairs, a lighter cylinder may matter more than fewer trips.</li>
+        <li><strong>Check your space.</strong> The cylinder must stand upright in a ventilated spot away from heat and switches, never in a basement or closed cupboard. Our guide on <Link href="/how-to-store-lpg-cylinder-safely-home-pakistan-ogra-rules" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">storing an LPG cylinder safely at home</Link> has the full list.</li>
+        <li><strong>Check where you can refill that size.</strong> Before buying, ask the nearest proper outlet whether it fills or exchanges that size and brand. The LPG Policy 2016 prohibits decanting from one cylinder to another, and it prohibits LPG marketing companies from cross-filling other companies&apos; cylinders except under an arrangement notified in writing to OGRA.</li>
+        <li><strong>Buy directly from an official channel.</strong> For PSO cylinders, use the <a href="https://psopk.com/en/fuels/gaseous-fuels/order-form-lpg" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">PSO LPG order form</a>, which offers refills or new cylinders in 10 kg, 11.8 kg and 45.4 kg. For Parco Pearl Gas, start from its <a href="https://ppgl.com.pk/cylinders/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">cylinders page</a>. For WAA composite cylinders, order on our <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">shop page</Link>, on WhatsApp at +92 341 4999998, or through an <Link href="/authorized-dealers" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">authorised dealer</Link>. No agent or middleman is needed for any of these.</li>
+        <li><strong>Prepare before delivery or pickup.</strong> Keep your address, phone and payment ready. PSO&apos;s form says that if its delivery team calls before delivery and you do not respond, the order is marked as declined. Have a scale and soapy water for a leak test.</li>
+        <li><strong>Inspect before you accept.</strong> Check the cylinder for leaks, dents and valve damage, and weigh it. PSO&apos;s form states plainly that once delivery is complete it will not take complaints, replace cylinders or accept returns, so the check at the door is your only chance.</li>
+        <li><strong>Track it.</strong> Note when each fill runs out; after two or three refills you will know whether to change size.</li>
+      </ol>
+
+      <h2>Which Size for Which Household or Business?</h2>
+
+      <p>A starting point; adjust it with the daily use you measured in step 2.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Situation</th>
+              <th className="p-3 text-left font-bold">Size to consider</th>
+              <th className="p-3 text-left font-bold">Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Student, single worker, hostel room', '5 kg or 6 kg', 'Light, cheap to fill, enough for one burner'],
+              ['Couple or small family, cooking only', '10 kg', 'Lasts a reasonable time and is easy to move'],
+              ['Family of five or more, cooking only', '10 kg or 11.8 kg', 'Fewer trips; choose 10 kg composite if lifting is a problem'],
+              ['Family using a gas heater or geyser in winter', '11.8 kg or 15 kg, or two smaller cylinders', 'Heating burns gas fast; a spare avoids running out at night'],
+              ['Upper-floor flat, elderly or alone', '5 kg or 10 kg composite', 'The full weight stays manageable'],
+              ['Food cart or single-burner stall', '5 kg to 10 kg', 'Portable, quick to swap during the day'],
+              ['Restaurant, tandoor, hostel kitchen', '45.4 kg', 'High daily use; fewer deliveries'],
+              ['Camping, rooftop barbecue', '5 kg or 6 kg', 'Portable and sized for short use'],
+            ].map(([situation, size, why]) => (
+              <tr key={situation} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{situation}</td>
+                <td className="p-3 text-muted">{size}</td>
+                <td className="p-3 text-muted">{why}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Two smaller cylinders can beat one big one. With two 10 kg cylinders a full one is always standing by and nobody lifts more than a 10 kg fill. Keep a spare only if you can store it upright and ventilated.</p>
+
+      <h2>What a Refill of Each Size Costs From December 2026</h2>
+
+      <p>The way LPG is priced changed at the start of December 2026. Under the new government LPG pricing policy, OGRA no longer sets the consumer price. Its notification for December fixes only the LPG <strong>producer price</strong>, at Rs 211,964 per tonne (about Rs 211.96 per kg) from 1 December 2026, with levies, duties and taxes charged on top at government rates. Pakistan Times reports that this producer price is not the final retail price. ARY News and <a href="https://www.dialoguepakistan.com/en/pakistan/government-s-new-policy-takes-lpg-price-setting-powers-away-from-ogra" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Dialogue Pakistan</a> report that PSO and Sui Southern Gas Company (SSGC) now set LPG consumer prices.</p>
+
+      <p>So we cannot print an official December refill price for each size: no official consumer price per kg had been published when we checked. The arithmetic does not change, because LPG is sold by weight:</p>
+
+      <p><strong>Refill cost = your seller&apos;s price per kg × the size of the cylinder.</strong></p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Cylinder size</th>
+              <th className="p-3 text-left font-bold">Multiply the per-kg rate by</th>
+              <th className="p-3 text-left font-bold">Compared with an 11.8 kg refill</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['5 kg', '5', 'About 0.42 of the gas'],
+              ['6 kg', '6', 'About 0.51 of the gas'],
+              ['10 kg', '10', 'About 0.85 of the gas'],
+              ['11.8 kg', '11.8', 'The same'],
+              ['15 kg', '15', 'About 1.27 times the gas'],
+              ['45.4 kg', '45.4', 'About 3.85 times the gas'],
+            ].map(([size, mult, compare]) => (
+              <tr key={size} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{size}</td>
+                <td className="p-3 text-muted">{mult}</td>
+                <td className="p-3 text-muted">{compare}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>A larger cylinder does not make gas cheaper per kg on its own; it means fewer trips. A new-cylinder quote can include the cylinder, a deposit and delivery as well as gas; ask for each part in writing. PSO&apos;s form, for example, separates refills from new cylinders and says the LPG price is charged on the day of delivery. For the most recent month that had an official cap, see our <Link href="/lpg-price-pakistan-november-2026-ogra" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG price breakdown for November 2026</Link>, and check PSO&apos;s order form or your supplier for the current rate before you pay.</p>
+
+      <h2>Rules That Affect Which Size You Should Use</h2>
+
+      <p>A few rules in the LPG Policy 2016 and in suppliers&apos; terms affect size choice.</p>
+
+      <ul>
+        <li><strong>No decanting.</strong> Clause 3.3.2 prohibits decanting LPG from one cylinder to another. A shop that fills a small cylinder from a big one is breaking the rule; if that is the only way to fill a size near you, choose another size.</li>
+        <li><strong>No cross-filling between companies.</strong> The same clause bars LPG marketing companies from filling other companies&apos; cylinders except under a hospitality arrangement notified to OGRA in writing. Check which outlets near you handle your cylinder before buying.</li>
+        <li><strong>Domestic and commercial cylinders are not for vehicles.</strong> Clause 3.3.5 prohibits using domestic or commercial cylinders in automobiles and refilling them at LPG auto refuelling stations.</li>
+        <li><strong>Cylinders must be retested.</strong> Clause 3.3.7 makes marketing companies responsible for testing and revalidating their cylinders. Our guide on <Link href="/how-to-check-lpg-cylinder-expiry-date-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to check an LPG cylinder&apos;s expiry date</Link> shows how to read the test markings.</li>
+        <li><strong>Fair-usage limits.</strong> PSO&apos;s form allows only one domestic metal 11.8 kg cylinder per domestic customer per month as a fair-usage policy, caps each online order at three cylinders, and says commercial cylinders are not issued or refilled at its plant shops in Korangi, Karachi and on Sheikhupura Road, Lahore.</li>
+      </ul>
+
+      <h2>Common Mistakes When Choosing a Cylinder Size</h2>
+
+      <ul>
+                <li><strong>Forgetting winter.</strong> A size that lasts a month in summer can be empty in a week once the heater and geyser are on.</li>
+        <li><strong>Ignoring the empty weight.</strong> Two cylinders with the same gas can differ by several kilograms on your shoulder.</li>
+        <li><strong>Choosing a size nobody refills nearby.</strong> You end up at a decanting shop.</li>
+        <li><strong>Squeezing a 45.4 kg cylinder into a small home kitchen</strong> without space, ventilation or a secure stand.</li>
+              </ul>
+
+      <p><strong>Scam warning:</strong> buy only from the LPG company, the cylinder manufacturer or its authorised dealer. Do not send advance payment to unknown sellers on social media or classified sites who promise cheap cylinders, or pay anyone a &quot;fee&quot; for supply.</p>
+
+      <h2>Checklist Before You Buy</h2>
+
+      <ul>
+        <li>I have measured how many kg of gas we use per day, in the busiest season.</li>
+        <li>I know how many days each size would last us.</li>
+        <li>The person who will lift it can manage the full weight (tare plus gas).</li>
+        <li>I have an upright, ventilated place to keep it, away from heat and switches.</li>
+        <li>A proper outlet near me refills or exchanges this size and brand.</li>
+        <li>I am buying from the company, the manufacturer or an authorised dealer, with a receipt.</li>
+        <li>I will weigh it and leak-test it before I accept it.</li>
+      </ul>
+
+      <h2>Where WAA Composite Cylinders Fit</h2>
+
+      <p>WAA Technologies Pvt Ltd, based in Gujranwala, Punjab, Pakistan, makes two sizes. The <strong>5 kg</strong> composite cylinder (list price Rs 8,000, in blue) suits small households, single-burner use, travel and camping. The <strong>10 kg</strong> composite cylinder (list price Rs 11,000, four colours) is the family size. Both are certified to ISO 11119-3 and BS EN 14427:2022, have a 20 bar service pressure and 30 bar test pressure, and use a translucent body so you can see the gas level without lifting or weighing the cylinder. That makes step 2 above easy. List prices should be confirmed with an authorised dealer.</p>
+
+      <p>Our <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">steel vs composite LPG cylinder comparison</Link> covers weight, corrosion and long-term cost.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>What LPG cylinder sizes are available in Pakistan?</h3>
+      <p>The common sizes are 5 kg, 6 kg, 10 kg, 11.8 kg, 15 kg and 45.4 kg. Parco Pearl Gas lists 6 kg, 10 kg fibre, 11.8 kg, 15 kg and 45.4 kg cylinders, PSO&apos;s home delivery form offers 10 kg, 11.8 kg and 45.4 kg, and WAA Technologies makes 5 kg and 10 kg composite cylinders. The figure is the weight of gas inside, not the cylinder&apos;s own weight. Other brands may sell other sizes.</p>
+
+      <h3>Which LPG cylinder size is best for a home in Pakistan?</h3>
+      <p>For most families cooking only, a 10 kg or 11.8 kg cylinder is the practical choice. People living alone, students and anyone who has to carry the cylinder up stairs often do better with a 5 kg, 6 kg or lightweight 10 kg composite cylinder. Homes that also run a gas heater or geyser in winter may need an 11.8 kg or 15 kg cylinder, or two smaller ones. Measure your own daily use first, then divide the size by it to see how long each would last.</p>
+
+      <h3>How much does a full 10 kg cylinder weigh?</h3>
+      <p>Add the empty weight to the 10 kg of gas. A WAA Technologies 10 kg composite cylinder weighs about 5.5 kg empty, so it is roughly 15.5 kg when full. WAA&apos;s technology page compares this with about 14 kg empty for a steel cylinder of the same capacity, which would be about 24 kg full. Weighing a cylinder and subtracting its empty weight is also the simplest way to check that a refill was not short.</p>
+
+      <h3>Is a bigger LPG cylinder cheaper per kg?</h3>
+      <p>Not automatically. LPG is sold by weight, so a refill costs the seller&apos;s price per kg multiplied by the cylinder size, whatever the size. A 45.4 kg cylinder holds about 3.85 times the gas of an 11.8 kg one and costs about 3.85 times as much at the same rate. A larger size saves trips, not money per kg; any real saving comes from a better per-kg rate or less wasted gas.</p>
+
+      <h3>Who sets the LPG price for each cylinder size from December 2026?</h3>
+      <p>From 1 December 2026, OGRA notifies only the LPG producer price, set at Rs 211,964 per tonne for December, with levies, duties and taxes added at government rates. Under the new government policy, news reports say PSO and SSGC now determine LPG consumer prices. To price any size, get your seller&apos;s current rate per kg and multiply it by the cylinder size, and buy directly from the company or its authorised dealer.</p>
+    </>
+  ),
+
   /* ── ARTICLE: 45.4 kg Cylinder Price in Pakistan ── */
   '45-4-kg-cylinder-price-pakistan': (
     <>
@@ -1863,7 +2112,7 @@ const articleContent: Record<string, React.ReactNode> = {
         </ul>
       </div>
 
-      <p>Every year, millions of Pakistani households face the same decision: which LPG gas cylinder should I buy? The market appears simple — cylinders come in familiar shapes and familiar brand names — but the differences between cylinder categories are enormous, spanning safety, lifespan, weight, gas level visibility, and total cost of ownership. Making the wrong choice means years of unnecessary risk, inconvenience, and expense. This complete 2026 buyer&apos;s guide compares every major cylinder category available in Pakistan — locally manufactured composite, domestic steel, multinational-branded steel, and Chinese imports — with full safety ratings, certification details, and a definitive verdict on which cylinder is genuinely the best for Pakistani households and businesses in 2026.</p>
+      <p>Every year, millions of Pakistani households face the same decision: which LPG gas cylinder should I buy? The market appears simple — cylinders come in familiar shapes and familiar brand names — but the differences between cylinder categories are enormous, spanning safety, lifespan, weight, gas level visibility, and total cost of ownership. Making the wrong choice means years of unnecessary risk, inconvenience, and expense. This complete 2026 buyer&apos;s guide compares every major cylinder category available in Pakistan — locally manufactured composite, domestic steel, multinational-branded steel, and Chinese imports — with full safety ratings, certification details, and a definitive verdict on which cylinder is genuinely the best for Pakistani households and businesses in 2026. If you are still deciding how big a cylinder you need, start with our guide to <Link href="/lpg-cylinder-sizes-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG cylinder sizes in Pakistan</Link>.</p>
 
       <h2>Pakistan&apos;s LPG Cylinder Market in 2026 — The Four Categories</h2>
 
@@ -2194,7 +2443,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>How to Decide Between a 5kg and 10kg Composite Cylinder (2-Minute Answer)</h2>
 
-      <p>If you are cooking for 1–4 people and want the lightest, most affordable option, buy the <strong>5 kg</strong>. If you are cooking for 4–6+ people, run a small commercial kitchen, or simply want to refill less often, buy the <strong>10 kg</strong>. The 10 kg costs more upfront and is heavier to carry, but it holds double the gas and needs roughly half as many refill trips per month for the same household size.</p>
+      <p>If you are cooking for 1–4 people and want the lightest, most affordable option, buy the <strong>5 kg</strong>. If you are cooking for 4–6+ people, run a small commercial kitchen, or simply want to refill less often, buy the <strong>10 kg</strong>. The 10 kg costs more upfront and is heavier to carry, but it holds double the gas and needs roughly half as many refill trips per month for the same household size. If neither size fits, our guide to <Link href="/lpg-cylinder-sizes-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG cylinder sizes in Pakistan</Link> compares the 6 kg, 11.8 kg, 15 kg and 45.4 kg options too.</p>
 
       <h2>5kg Composite LPG Cylinder — Who It&apos;s For</h2>
 
@@ -6542,6 +6791,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
 // ── Per-article word counts for JSON-LD ──────────────────────────────────────
 const wordCounts: Record<string, number> = {
+  'lpg-cylinder-sizes-in-pakistan': 3106,
   '45-4-kg-cylinder-price-pakistan': 3017,
   'how-to-stop-gas-cylinder-freezing-in-winter-pakistan': 3849,
   'ogra-lpg-price-complaint-number-pakistan': 3046,
@@ -6590,6 +6840,13 @@ const wordCounts: Record<string, number> = {
 
 // ── FAQPage schema data for People Also Ask / AI answer extraction ────────────
 const faqData: Record<string, { q: string; a: string }[]> = {
+  'lpg-cylinder-sizes-in-pakistan': [
+    { q: 'What LPG cylinder sizes are available in Pakistan?', a: 'The common sizes are 5 kg, 6 kg, 10 kg, 11.8 kg, 15 kg and 45.4 kg. Parco Pearl Gas lists 6 kg, 10 kg fibre, 11.8 kg, 15 kg and 45.4 kg cylinders, PSO\'s home delivery form offers 10 kg, 11.8 kg and 45.4 kg, and WAA Technologies makes 5 kg and 10 kg composite cylinders. The figure is the weight of gas inside, not the cylinder\'s own weight. Other brands may sell other sizes.' },
+    { q: 'Which LPG cylinder size is best for a home in Pakistan?', a: 'For most families cooking only, a 10 kg or 11.8 kg cylinder is the practical choice. People living alone, students and anyone who has to carry the cylinder up stairs often do better with a 5 kg, 6 kg or lightweight 10 kg composite cylinder. Homes that also run a gas heater or geyser in winter may need an 11.8 kg or 15 kg cylinder, or two smaller ones. Measure your own daily use first, then divide the size by it to see how long each would last.' },
+    { q: 'How much does a full 10 kg cylinder weigh?', a: 'Add the empty weight to the 10 kg of gas. A WAA Technologies 10 kg composite cylinder weighs about 5.5 kg empty, so it is roughly 15.5 kg when full. WAA\'s technology page compares this with about 14 kg empty for a steel cylinder of the same capacity, which would be about 24 kg full. Weighing a cylinder and subtracting its empty weight is also the simplest way to check that a refill was not short.' },
+    { q: 'Is a bigger LPG cylinder cheaper per kg?', a: 'Not automatically. LPG is sold by weight, so a refill costs the seller\'s price per kg multiplied by the cylinder size, whatever the size. A 45.4 kg cylinder holds about 3.85 times the gas of an 11.8 kg one and costs about 3.85 times as much at the same rate. A larger size saves trips, not money per kg; any real saving comes from a better per-kg rate or less wasted gas.' },
+    { q: 'Who sets the LPG price for each cylinder size from December 2026?', a: 'From 1 December 2026, OGRA notifies only the LPG producer price, set at Rs 211,964 per tonne for December, with levies, duties and taxes added at government rates. Under the new government policy, news reports say PSO and SSGC now determine LPG consumer prices. To price any size, get your seller\'s current rate per kg and multiply it by the cylinder size, and buy directly from the company or its authorised dealer.' },
+  ],
   '45-4-kg-cylinder-price-pakistan': [
     { q: 'What is the price of a 45.4 kg LPG cylinder in Pakistan?', a: 'For November 2026, OGRA\'s maximum LPG price is Rs 294,075.47 per tonne, or Rs 294.08 per kg, effective 1 November 2026. The gas in a 45.4 kg commercial cylinder therefore has a ceiling of about Rs 13,351. OGRA prints prices per tonne, per kg and per 11.8 kg cylinder; the 45.4 kg figure is the per-tonne price multiplied by 0.0454. The ceiling covers the gas only, not a new cylinder, a deposit or a delivery charge.' },
     { q: 'How do I calculate the commercial cylinder price from OGRA\'s notification?', a: 'Open the latest notification on OGRA\'s LPG notified prices page, find the maximum LPG consumer price in rupees per tonne, and multiply it by 0.0454. For November 2026 that is Rs 294,075.47 × 0.0454 = Rs 13,351.03. Multiplying the per-kg rate by 45.4 gives almost the same answer. The method matches press reports: at Rs 208.99 per kg in December 2025, The News reported a 45.4 kg cylinder at Rs 9,488.15.' },
