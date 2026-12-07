@@ -2,8 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Calendar } from 'lucide-react';
-import { permanentRedirect } from 'next/navigation';
-import { allPosts, isTagPage, postsForTag } from '@/lib/posts';
+import { allPosts, isTagPage } from '@/lib/posts';
 
 type Props = { params: Promise<{ tag: string }> };
 
@@ -15,7 +14,9 @@ export const dynamicParams = false;
 export async function generateStaticParams() {
   const tags = new Set<string>();
   allPosts.forEach((p) => p.tags?.forEach((t) => tags.add(t)));
-  return Array.from(tags).map((tag) => ({ tag }));
+  // Only tags with their own listing (4+ posts) are built. Thinner tags get a
+  // redirect page to their newest article from scripts/static-redirects.mjs.
+  return Array.from(tags).filter(isTagPage).map((tag) => ({ tag }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -30,9 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function TagPage({ params }: Props) {
   const { tag } = await params;
-  // Thin tags are not pages of their own: send visitors and Google to the
-  // newest article carrying the tag.
-  if (!isTagPage(tag)) permanentRedirect(`/${postsForTag(tag)[0].slug}`);
+
   const label = tag.replace(/-/g, ' ');
   const posts = allPosts.filter((p) => p.tags?.includes(tag));
 

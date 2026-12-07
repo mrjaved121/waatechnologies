@@ -1,6 +1,9 @@
 import type { MetadataRoute } from 'next';
 import { allPosts, isTagPage, postsForTag } from '@/lib/posts';
 
+// Built once into a static file (the site is a static export).
+export const dynamic = 'force-static';
+
 const base = 'https://waatechnologies.com';
 const REDIRECTED = new Set([
   'the-eco-friendly-features-of-waa-composite-cylinders',

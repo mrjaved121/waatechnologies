@@ -1,0 +1,37 @@
+{
+  "_comment": "Old URL -> current URL. scripts/static-redirects.mjs writes a redirect page for each 'source' after the static build. Every page of the site also gets a '/feed' redirect back to itself (old WordPress RSS links).",
+  "redirects": [
+    { "source": "/the-eco-friendly-features-of-waa-composite-cylinders", "destination": "/a-greener-choice-the-eco-friendly-features-of-waa-composite-cylinders" },
+    { "source": "/technologies-driving-the-change-from-steel-to-fiber-lpg-cylinders", "destination": "/novel-ideas-guiding-the-transition-from-steel-to-fiber-lpg-cylinders" },
+    { "source": "/waatechnologies-blast-proof-cylinder-outdoor-camping-safety", "destination": "/composite-lpg-cylinders-food-trucks-street-vendors-pakistan" },
+    { "source": "/waatechnologies-blast-proof-cylinder-public-event-safety", "destination": "/composite-lpg-cylinders-food-trucks-street-vendors-pakistan" },
+    { "source": "/waatechnologies-blast-proof-cylinders-busy-restaurant-safety", "destination": "/why-restaurants-switching-composite-lpg-cylinders-pakistan" },
+
+    { "source": "/why-more-families-choosing-waatechnologies-for-safer-lpg-storage-introduction-2", "destination": "/why-more-families-choosing-waatechnologies-for-safer-lpg-storage-introduction" },
+    { "source": "/waa-technologies-leading-the-future-of-lpg-composite-cylinders-with-innovation-safety-and-sustainability-2", "destination": "/waa-technologies-leading-the-future-of-lpg-composite-cylinders-with-innovation-safety-and-sustainability" },
+    { "source": "/a-greener-choice-the-eco-friendly-features-of-waa-composite-cylinders-2", "destination": "/a-greener-choice-the-eco-friendly-features-of-waa-composite-cylinders" },
+
+    { "source": "/tag/peshawar", "destination": "/composite-lpg-cylinders-food-trucks-street-vendors-pakistan" },
+    { "source": "/tag/high-footfall-safety", "destination": "/composite-lpg-cylinders-food-trucks-street-vendors-pakistan" },
+    { "source": "/tag/restaurant-safety", "destination": "/why-restaurants-switching-composite-lpg-cylinders-pakistan" },
+    { "source": "/tag/waa-tech-lpg-cylinders", "destination": "/a-greener-choice-the-eco-friendly-features-of-waa-composite-cylinders" },
+    { "source": "/tag/lpg-distribution-safety", "destination": "/blog" },
+
+    { "source": "/product/lpg-composite-cylinder-10kg-traditional-blue", "destination": "/product/lpg-composite-cylinder-10kg-cerulean-blue" },
+
+    { "source": "/blog/page/1", "destination": "/blog" },
+
+    { "source": "/product-category/lpg-composite-cylinder-10kg-22mm", "destination": "/shop" },
+    { "source": "/product-tag/5-kg-gas-cylinder", "destination": "/shop" },
+    { "source": "/product-tag/best-gas-cylinder-pakistan", "destination": "/shop" },
+    { "source": "/product-tag/eco-friendly-gas-cylinder-pakistan", "destination": "/shop" },
+    { "source": "/product-tag/corrosion-resistant-gas-cylinder", "destination": "/shop" },
+    { "source": "/cart", "destination": "/shop" },
+    { "source": "/checkout", "destination": "/shop" },
+    { "source": "/my-account", "destination": "/contact-us" },
+    { "source": "/case-studies", "destination": "/category/casestudies" },
+
+    { "source": "/feed", "destination": "/blog" },
+    { "source": "/comments/feed", "destination": "/blog" }
+  ]
+}
