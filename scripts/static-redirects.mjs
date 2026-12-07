@@ -101,4 +101,15 @@ for (const file of htmlPages(OUT)) {
   feeds++;
 }
 
-console.log(`static-redirects: ${redirects.length} redirects, ${thinTags} thin-tag redirects, ${feeds} feed redirects written to out/`);
+// 4. DigitalOcean's static hosting serves /page from page/index.html but not
+// from page.html, so give every page a folder copy. /page is served without
+// a redirect, so the URLs (and canonicals) stay exactly as they are.
+let folders = 0;
+for (const file of htmlPages(OUT)) {
+  const target = join(file.replace(/\.html$/, ''), 'index.html');
+  if (existsSync(target)) continue;
+  write(target, readFileSync(file));
+  folders++;
+}
+
+console.log(`static-redirects: ${redirects.length} redirects, ${thinTags} thin-tag redirects, ${feeds} feed redirects, ${folders} folder copies written to out/`);
