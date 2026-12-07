@@ -43,6 +43,20 @@ export function metaDescriptionFor(post: Post): string {
 const allPostsRaw: Post[] = [
   // ── BLOG POSTS ──────────────────────────────────────────────────────────────
 
+  // ── Safety ───────────────────────────────────────────────────────────────────
+  {
+    slug: 'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan',
+    title: 'What to Do If a Gas Cylinder Catches Fire at Home in Pakistan — Step-by-Step Emergency Guide',
+    seoTitle: 'What to Do If a Gas Cylinder Catches Fire at Home | Pakistan',
+    metaDescription: 'What to do if a gas cylinder catches fire at home: when to shut the valve, when to get out and call 1122, the right extinguisher and burn first aid.',
+    date: 'Dec 7, 2026',
+    category: 'WAATechCylinders',
+    type: 'blog',
+    readingTime: '16 min read',
+    tags: ['what-to-do-if-gas-cylinder-catches-fire-at-home', 'gas-cylinder-fire', 'fire-extinguisher-for-lpg-cylinder', 'rescue-1122', 'winter-heating-lpg', 'lpg-safety-pakistan', 'composite-lpg-cylinders', 'waa-technologies'],
+    excerpt: 'What to do if a gas cylinder catches fire at home in Pakistan: how to tell a small flame at the regulator from a dangerous fire, when to shut the valve and when to get out and call Rescue 1122, which fire extinguisher to keep, burn first aid, and what to check before you use gas again.',
+  },
+
   // ── Buying Guide ─────────────────────────────────────────────────────────────
   {
     slug: 'lpg-cylinder-sizes-in-pakistan',
