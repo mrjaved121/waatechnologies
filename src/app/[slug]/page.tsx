@@ -98,6 +98,225 @@ const dealerCta = (heading: string) => (
 // Real article content keyed by slug
 const articleContent: Record<string, React.ReactNode> = {
 
+  /* ── ARTICLE: What to Do If a Gas Cylinder Catches Fire at Home ── */
+  'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': (
+    <>
+      <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
+        <p className="font-black text-white text-base mb-1">Quick Answer</p>
+        <p className="text-green-100 text-sm leading-relaxed">What should you do if a gas cylinder catches fire at home? If the flame is <strong className="text-white">small and only at the valve, regulator or hose</strong>, and you can reach the cylinder without stepping into the fire, protect your hand with a thick wet cloth and <strong className="text-white">turn the cylinder valve off</strong> (clockwise) or switch the regulator off. The flame dies once the gas stops. If you cannot reach the valve safely, the cylinder is hot, or anything else is burning, <strong className="text-white">get everyone out and call Rescue 1122</strong> or your fire brigade from outside, and say an LPG cylinder is involved. Never throw water at the flame, never move or roll a burning cylinder, and never put out a gas flame while gas is still escaping.</p>
+      </div>
+
+      <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
+          <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          Key Takeaways
+        </p>
+        <ul className="space-y-2.5">
+          {[
+            'Cutting off the gas is the only real way to stop a cylinder fire: close the cylinder valve, but only if you can do it safely',
+            'The UK Health and Safety Executive tells cylinder users not to fight a fire involving LPG themselves, because an overheated cylinder can explode',
+            'A fire extinguisher is for burning things around the cylinder, such as cloth, wood or paper, not for the flame coming out of the cylinder',
+            'Rescue 1122 lists 1122 as its emergency number; tell the call-taker that an LPG cylinder is involved',
+            'Treat burns with cool running water for 20 minutes; never put butter, oil or cream on a burn',
+            'Most home cylinder fires begin as a leak at the hose, regulator or valve, so a monthly soap test is the best prevention',
+            'After any fire, replace the hose and regulator and have the cylinder checked by your supplier before it is used again',
+          ].map((point) => (
+            <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
+              <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p>It usually starts small: a ring of flame around the regulator instead of the burner, or a hose catching behind a heater that has run all evening. In those first seconds most people freeze or make it worse: they throw water, drag the cylinder outside or blow at the flame.</p>
+
+      <p>This guide tells you what to do, in order, so you can decide in seconds whether to shut the gas off or get your family out, plus the right extinguisher, burn first aid and what to do afterwards. If you smell gas but nothing is burning, our <Link href="/lpg-gas-heater-safety-tips-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG gas heater safety guide</Link> has the leak routine, and our list of <Link href="/gas-cylinder-warning-signs-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder warning signs</Link> shows what to look for before a leak turns into a fire. To understand why a heated steel cylinder can burst, read <Link href="/why-lpg-cylinders-explode-pakistan-how-to-prevent" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">why LPG cylinders explode</Link>.</p>
+
+      <p>The steps below were checked on 7 December 2026 against the emergency advice of the LPG supplier <a href="https://calor.co.uk/gas-bottles/advice/emergencies" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Calor</a>, the UK Health and Safety Executive&apos;s guidance on small-scale LPG cylinders (reproduced by <a href="https://eastcambs.gov.uk/sites/default/files/2024-09/Small%20scale%20use%20of%20LPG%20cyclinders%20advice%20notes.pdf" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">East Cambridgeshire District Council</a>), the caterers&apos; association <a href="https://www.ncass.org.uk/lpg-safety-in-the-spotlight-what-to-do-in-a-gas-emergency/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">NCASS</a>, a home safety guide published by <a href="https://www.onmanorama.com/food/features/2025/10/27/gas-leak-emergency-procedure.html" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Onmanorama</a>, the US workplace safety agency <a href="https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OSHA</a> for extinguishers, and the <a href="https://www.nhs.uk/conditions/burns-and-scalds/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">NHS</a> for burns. Pakistani context comes from <a href="https://www.rescue.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Rescue 1122</a> and reporting in Daily Times, The Express Tribune and The News. Firefighters on the scene always have the final word.</p>
+
+      <h2>First, Which Kind of Cylinder Fire Is It?</h2>
+
+      <p>What you should do depends on where the flame is and how hot the cylinder has become. Take one look before you act.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">What you see</th>
+              <th className="p-3 text-left font-bold">What to do</th>
+              <th className="p-3 text-left font-bold">Never</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['A small flame at the regulator, valve or hose joint; the cylinder is not hot and nothing else is burning', 'Protect your hand with a thick wet cloth, approach from the side and turn the valve or regulator off. Then get out and call for help.', 'Blow it out or throw water while gas is still coming out'],
+              ['Flames running along the rubber hose between stove and cylinder', 'Close the cylinder valve if you can reach it without passing the flame. If not, leave and call 1122.', 'Pull the hose off the stove or regulator'],
+              ['Kitchen items, curtains or a heater burning near the cylinder', 'Get everyone out, call 1122 and say an LPG cylinder is in the fire. Warn neighbours.', 'Try to carry the cylinder out through the flames'],
+              ['The cylinder itself is very hot, or the fire is roaring or changing sound', 'Move everyone well away and wait for firefighters', 'Go near it for any reason'],
+              ['A gas smell but no flame', 'Valve off, no switches, open doors and windows, everyone outside', 'Use a match or lighter to find the leak'],
+            ].map(([see, act, never]) => (
+              <tr key={see} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{see}</td>
+                <td className="p-3 text-muted">{act}</td>
+                <td className="p-3 text-muted">{never}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>The test: <strong>can you reach the valve safely, and is the fire still only at the leak point?</strong> If yes, shut the gas off. If not, get people out and call for help.</p>
+
+      <h2>What to Do If a Gas Cylinder Catches Fire — Step by Step</h2>
+
+      <p>Read these steps with your family now, while nothing is burning.</p>
+
+      <ol>
+        <li><strong>Raise the alarm.</strong> Shout &quot;fire&quot; and send children, elderly relatives and anyone who cannot move quickly out of the kitchen first.</li>
+        <li><strong>Look before you reach.</strong> Is the flame small and only at the valve, regulator or hose? Is the cylinder cool enough to approach? Is the way back to the door clear behind you? If any answer is no, go straight to step 5.</li>
+        <li><strong>Cut off the gas, protected.</strong> Wrap a thick, wet cotton towel or dupatta around your hand and forearm, approach from the side rather than face-on, and turn the cylinder valve clockwise until it stops, or switch the regulator off. Onmanorama&apos;s guide recommends a wet cloth for protection and approaching from the side; Calor&apos;s advice is to shut cylinder valves by turning them clockwise, if it is safe to do so. Step back as soon as the valve is shut.</li>
+        <li><strong>Deal with anything still burning.</strong> Once the gas is off, the flame at the leak should die almost at once. If a cloth or shelf nearby is still alight, use an extinguisher or smother it with a wet towel, but only with a clear exit behind you.</li>
+        <li><strong>If you cannot shut it off, get out.</strong> Do not stop for phones, money or documents. Onmanorama&apos;s guide is clear that you should not go back for belongings and should not move or roll a burning cylinder.</li>
+        <li><strong>Call for help from outside.</strong> Dial <strong>1122</strong>, which Rescue 1122&apos;s official website lists as its emergency number. Give the address and a nearby landmark, say that an LPG cylinder is involved and how many cylinders are in the building, and tell them if anyone is still inside. Calor and the HSE both stress telling the fire brigade that LPG is involved. Call straight away, even if the fire looks small.</li>
+        <li><strong>Keep everyone back.</strong> Clear the street door, stop neighbours from crowding in and keep children away. Calor warns that a container in a fire may rupture suddenly, sometimes with no warning: &quot;If in doubt, do not approach.&quot;</li>
+        <li><strong>Do not go back in</strong> until the firefighters tell you it is safe.</li>
+        <li><strong>Treat any burns at once</strong> (see the first-aid section below).</li>
+        <li><strong>Before cooking again,</strong> replace the hose and regulator and have the cylinder inspected, as described further down.</li>
+      </ol>
+
+      <h2>What Not to Do in a Cylinder Fire</h2>
+
+      <ul>
+        <li><strong>Do not throw water at the flame.</strong> Onmanorama&apos;s guide warns that pouring water on a cylinder fire can spread the flames. It does nothing to stop the gas, and OSHA warns that water must never be used on burning oil or live electrical equipment. Cooling a cylinder with a water spray, which Calor lists &quot;if it is possible and safe to do so&quot;, is work for trained firefighters.</li>
+        <li><strong>Do not put out the gas flame while gas is still flowing.</strong> NCASS explains that one of the risks in a gas emergency is a build-up of unburnt gas that could cause an explosion. The HSE guidance says LPG is heavier than air, sinks to the ground and can collect in drains and low spaces. Put a burning leak out without closing the valve, and the gas keeps pouring into the room, invisible, until it finds the next flame or spark.</li>
+        <li><strong>Do not move, carry or roll a burning cylinder.</strong> You put yourself right next to it and can spread the fire through the house.</li>
+        <li><strong>Do not use your extinguisher on the cylinder itself.</strong> NCASS states that fires directly involving an LPG cylinder should not be tackled with a fire extinguisher, and the HSE says not to use fire-fighting equipment on burning LPG.</li>
+        <li><strong>Do not pull the hose off</strong> the stove or regulator. You will turn a small flame at a joint into a large open jet.</li>
+      </ul>
+
+      <h2>Why the Gas Flame Itself Is Not Your Fight</h2>
+
+      <p>A flame at a leaking regulator is gas burning as it escapes. While it burns at the leak, the gas is being used up rather than filling the room. The real danger is heat reaching the cylinder. The HSE guidance says to leave a fire involving LPG to the fire brigade and evacuate everyone, because <strong>an overheated cylinder can explode</strong>, and Calor adds that a change in the size or noise of the fire may signal failure, or there may be no warning at all. NCASS adds that gas should only ever burn at the appliance burner; a flame anywhere else means something is leaking, however small it looks.</p>
+
+      <h2>Which Fire Extinguisher Should You Keep for an LPG Cylinder?</h2>
+
+      <p>In a cylinder fire, an extinguisher&apos;s job is to put out burning things <em>around</em> the cylinder once the gas is off, or to clear your way to the door, not to fight the gas flame.</p>
+
+      <p>According to OSHA&apos;s extinguisher guide:</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Extinguisher type</th>
+              <th className="p-3 text-left font-bold">Suitable for (OSHA)</th>
+              <th className="p-3 text-left font-bold">Home kitchen note</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Multi-purpose dry chemical (dry powder), marked A, B and C', 'Ordinary materials, flammable liquids and electrical equipment', 'The most practical single choice for a home'],
+              ['Carbon dioxide (CO2), marked B and C', 'Flammable liquids and electrical fires only', 'Not for cloth or wood, which can re-ignite; not for confined spaces while people are present'],
+              ['Water, marked A', 'Paper, cloth, wood, rubber and many plastics only', 'Never on burning oil or live electrical equipment'],
+              ['Class K (kitchen)', 'Cooking oils and fats', 'Designed for commercial kitchens with deep fryers'],
+            ].map(([type, suits, note]) => (
+              <tr key={type} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{type}</td>
+                <td className="p-3 text-muted">{suits}</td>
+                <td className="p-3 text-muted">{note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>OSHA explains that dry chemical extinguishers work by coating the fuel with a thin layer of powder that separates it from oxygen, and that multi-purpose units are marked for class A, B and C fires. Fire-class letters differ between countries, so read the label rather than relying on a letter alone. In a small kitchen, note that OSHA says CO2 extinguishers should never be used in a confined space while people are present without breathing protection.</p>
+
+      <p>Practical tips:</p>
+
+      <ul>
+        <li>Keep the extinguisher near the kitchen door, not right next to the cylinder, so you can grab it on your way out rather than reach into the fire.</li>
+        <li>Read the instructions on the label the day you buy it, and show everyone at home how the pin and handle work.</li>
+        <li>A fire blanket is useful for a burning pan or small item; NCASS lists extinguishers and fire blankets together as the basic equipment staff should know how to use.</li>
+      </ul>
+
+      <h2>First Aid for Burns</h2>
+
+      <p>Rescue 1122&apos;s District Emergency Officer in Rawalpindi told Daily Times that few people know how to help a burn victim before reaching hospital. The NHS gives this first aid:</p>
+
+      <ol>
+        <li>Hold the burn under <strong>cool running water for 20 minutes</strong>, as soon as possible and within three hours. If there is no running water, use cool bottled water or a wet towel.</li>
+        <li>Remove clothing or jewellery near the burn, but <strong>not anything stuck to it</strong>.</li>
+        <li>When the burn has cooled, lay cling film over it loosely; do not wrap it round.</li>
+        <li><strong>Do not put creams, oils or butter on it</strong>. In Pakistani homes that includes desi ghee and cooking oil.</li>
+      </ol>
+
+      <p>The NHS says large or deep burns, and burns on the face or genitals, need emergency care. In Pakistan, call 1122 or go straight to the nearest hospital emergency department, and do not drive yourself if you are hurt.</p>
+
+      <h2>How Cylinder Fires Start in Pakistani Homes</h2>
+
+      <p>Knowing the usual causes is the best way to make sure you never need the steps above.</p>
+
+      <ul>
+        <li><strong>Winter heating.</strong> The Express Tribune reported in January 2024 that fire accidents rise every winter and that Rescue 1122 recorded at least 20,000 fire cases in Punjab in 2023. It described a fire in Ichhra, Lahore, where four young siblings died after gas leaking from a substandard cylinder ignited in a makeshift kitchen.</li>
+        <li><strong>Substandard heaters and open valves overnight.</strong> Rescue 1122&apos;s District Emergency Officer in Rawalpindi told Daily Times in February 2024 that many gas explosions came from leaks at appliances, mostly substandard portable gas heaters, and urged people to switch heaters off and close the gas valve before going to bed.</li>
+        <li><strong>Cylinders next to, or under, the stove.</strong> A March 2025 analysis in The News noted that in most Pakistani kitchens the cylinder sits close to the stove, and that the worst arrangement, a stove placed on top of a cylinder, is common.</li>
+        <li><strong>Old hoses and loose regulators.</strong> Most fires at the cylinder start as a leak at a joint. Our guide to <Link href="/how-to-safely-connect-lpg-cylinder-regulator-at-home" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">connecting an LPG regulator safely</Link> shows the soap test that finds these leaks before a flame does.</li>
+      </ul>
+
+      <p>Official national figures are hard to find, but every report points the same way: most of these fires are preventable.</p>
+
+      <h2>Prepare Your Home Today — a Ten-Minute Checklist</h2>
+
+      <ul>
+        <li>Save <strong>1122</strong> in every phone at home. If you live in a city where Rescue 1122 does not cover fires, find your local fire brigade&apos;s number now and save that too.</li>
+        <li>Make sure everyone, including children and domestic staff, knows which way the cylinder valve turns to close (clockwise) and where the regulator switch is.</li>
+        <li>Keep the cylinder upright, in a ventilated place, away from the stove and heaters, never under the stove and never inside a closed cabinet. Our guide on <Link href="/how-to-store-lpg-cylinder-safely-home-pakistan-ogra-rules" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">storing an LPG cylinder safely at home</Link> covers placement in detail.</li>
+        <li>Do a soap-water test on the valve, regulator and both ends of the hose every month and after every cylinder change. Calor&apos;s emergency advice says never to search for leaks with a naked flame.</li>
+        <li>Keep a multi-purpose dry powder extinguisher and a thick cotton towel near the kitchen door.</li>
+        <li>Close the cylinder valve after cooking and before bed, especially when a heater is in use.</li>
+        <li>Agree on one meeting point outside the house and practise getting out once.</li>
+      </ul>
+
+      <h2>After the Fire: Before You Use Gas Again</h2>
+
+      <ol>
+        <li><strong>Wait for the all-clear</strong> from the firefighters before going back inside.</li>
+        <li><strong>Replace the hose and regulator</strong>, even if they look fine. Onmanorama&apos;s guide advises against reusing any damaged parts.</li>
+        <li><strong>Do not reuse a cylinder that was in or near the fire</strong> until it has been checked. Take it back, closed, to the LPG company or its authorised outlet, or to the manufacturer, and tell them what happened. Do not try to repair or repaint the valve yourself.</li>
+        <li><strong>Leak-test before lighting.</strong> Once the new hose and regulator are fitted, do the soap test before you light the burner.</li>
+      </ol>
+
+      <p>No agent or middleman is needed: deal directly with your LPG company, the cylinder manufacturer or an authorised dealer, and keep receipts.</p>
+
+      <h2>Does a Composite Cylinder Change What You Should Do?</h2>
+
+      <p>No. The emergency steps are the same for any cylinder, steel or composite. What can differ is how the cylinder behaves in a fire. WAA Technologies Pvt Ltd, based in Gujranwala, Punjab, Pakistan, makes composite LPG cylinders certified to ISO 11119-3 and BS EN 14427:2022. As stated on our <Link href="/our-products-and-advantages" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">products page</Link>, in fire tests to those standards the composite wall vents gas instead of bursting the way an over-pressured steel cylinder can.</p>
+
+      <p>That lowers the risk of a violent rupture, but venting gas in a fire is still burning gas, so the same steps apply: valve off only if safe, everyone out, call 1122. Our <Link href="/are-composite-lpg-cylinders-safe-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">composite cylinder safety guide</Link> explains the design in detail.</p>
+
+      <p>If you decide to switch, buy directly on our <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">shop page</Link>, on WhatsApp at +92 341 4999998, or through an <Link href="/authorized-dealers" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">authorised dealer</Link>. <strong>Scam warning:</strong> do not pay advance money to unknown social media sellers claiming to sell &quot;fire-proof&quot; or &quot;blast-proof&quot; cylinders, and check that what you buy carries the manufacturer&apos;s markings.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>What should I do if my gas cylinder catches fire at home?</h3>
+      <p>If the flame is small and only at the valve, regulator or hose, and you can reach the cylinder safely, protect your hand with a thick wet cloth and turn the valve off clockwise or switch the regulator off. If you cannot reach it safely, or anything else is burning, get everyone out and call Rescue 1122 or your fire brigade from outside, saying an LPG cylinder is involved. Do not throw water at it, move it, or put out the gas flame while gas is still flowing.</p>
+
+      <h3>Can I put water on a gas cylinder fire?</h3>
+      <p>No. Throwing water at the flame does not stop the gas and can spread the fire, and OSHA warns that water must never be used on burning oil or live electrical equipment, both common in kitchens. The only way to stop a cylinder fire is to cut off the gas by closing the valve, if that is safe. Cooling a cylinder with a water spray is a job for trained firefighters, not for a household with a bucket.</p>
+
+      <h3>Which fire extinguisher should I keep for an LPG cylinder at home?</h3>
+      <p>A multi-purpose dry chemical (dry powder) extinguisher marked for A, B and C fires is the most practical choice; OSHA says it suits ordinary materials, flammable liquids and electrical fires. Use it on things burning around the cylinder after the gas is off, not on the gas flame itself: NCASS says fires directly involving an LPG cylinder should not be tackled with an extinguisher. Keep it near the kitchen door and read the label before you need it.</p>
+
+      <h3>Will a gas cylinder explode if it catches fire?</h3>
+      <p>It can. The UK Health and Safety Executive warns that an overheated cylinder can explode, and Calor says a container in a fire may rupture suddenly, sometimes with no warning. That is why you should only close the valve if you can reach it safely, and otherwise get everyone well away and call the fire brigade. Composite cylinders tested to ISO 11119-3 are designed to vent gas rather than burst, but the burning gas is still dangerous.</p>
+
+      <h3>What number do I call for a gas cylinder fire in Pakistan?</h3>
+      <p>Call 1122. Rescue 1122&apos;s official website lists 1122 as its emergency number, and the service handles fires as well as medical emergencies. Call from outside the building, give your address and a landmark, say that an LPG cylinder is involved and how many cylinders are inside, and tell them if anyone is trapped. If Rescue 1122 does not cover fires where you live, save your local fire brigade&apos;s number today.</p>
+    </>
+  ),
+
   /* ── ARTICLE: LPG Cylinder Sizes in Pakistan ── */
   'lpg-cylinder-sizes-in-pakistan': (
     <>
@@ -1721,6 +1940,8 @@ const articleContent: Record<string, React.ReactNode> = {
         <li>Get everyone, including children and elderly relatives, outside.</li>
         <li>Do not go back in or relight anything until the smell is completely gone and the leak has been found and fixed. Our guide to <Link href="/gas-cylinder-warning-signs-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder warning signs</Link> explains what to check.</li>
       </ol>
+
+      <p>If the gas has already caught fire at the cylinder, hose or regulator, follow our step-by-step guide on <Link href="/what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">what to do if a gas cylinder catches fire at home</Link>.</p>
 
       <h3>If someone has CO symptoms</h3>
       <ol>
@@ -5958,7 +6179,7 @@ const articleContent: Record<string, React.ReactNode> = {
         <li><strong>Open all windows and doors</strong> to ventilate the space and allow accumulated gas to disperse.</li>
         <li><strong>Leave the building</strong> and move to an open area away from the structure.</li>
         <li><strong>From outside, call Rescue 1122</strong> (Punjab) or your local gas emergency service. Do not re-enter the building until it has been cleared by professionals.</li>
-        <li><strong>If a fire has already started,</strong> do not attempt to fight it yourself. Evacuate immediately and call the fire services.</li>
+        <li><strong>If a fire has already started,</strong> do not attempt to fight it yourself. Evacuate immediately and call the fire services. Our guide on <Link href="/what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">what to do if a gas cylinder catches fire at home</Link> explains when it is safe to close the valve first.</li>
       </ol>
 
       <p>Write this protocol on a card and post it in your kitchen where every household member can see it. Review it with all household members, including children, at least once a year.</p>
@@ -6791,6 +7012,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
 // ── Per-article word counts for JSON-LD ──────────────────────────────────────
 const wordCounts: Record<string, number> = {
+  'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': 3120,
   'lpg-cylinder-sizes-in-pakistan': 3106,
   '45-4-kg-cylinder-price-pakistan': 3017,
   'how-to-stop-gas-cylinder-freezing-in-winter-pakistan': 3849,
@@ -6840,6 +7062,13 @@ const wordCounts: Record<string, number> = {
 
 // ── FAQPage schema data for People Also Ask / AI answer extraction ────────────
 const faqData: Record<string, { q: string; a: string }[]> = {
+  'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': [
+    { q: 'What should I do if my gas cylinder catches fire at home?', a: 'If the flame is small and only at the valve, regulator or hose, and you can reach the cylinder safely, protect your hand with a thick wet cloth and turn the valve off clockwise or switch the regulator off. If you cannot reach it safely, or anything else is burning, get everyone out and call Rescue 1122 or your fire brigade from outside, saying an LPG cylinder is involved. Do not throw water at it, move it, or put out the gas flame while gas is still flowing.' },
+    { q: 'Can I put water on a gas cylinder fire?', a: 'No. Throwing water at the flame does not stop the gas and can spread the fire, and OSHA warns that water must never be used on burning oil or live electrical equipment, both common in kitchens. The only way to stop a cylinder fire is to cut off the gas by closing the valve, if that is safe. Cooling a cylinder with a water spray is a job for trained firefighters, not for a household with a bucket.' },
+    { q: 'Which fire extinguisher should I keep for an LPG cylinder at home?', a: 'A multi-purpose dry chemical (dry powder) extinguisher marked for A, B and C fires is the most practical choice; OSHA says it suits ordinary materials, flammable liquids and electrical fires. Use it on things burning around the cylinder after the gas is off, not on the gas flame itself: NCASS says fires directly involving an LPG cylinder should not be tackled with an extinguisher. Keep it near the kitchen door and read the label before you need it.' },
+    { q: 'Will a gas cylinder explode if it catches fire?', a: 'It can. The UK Health and Safety Executive warns that an overheated cylinder can explode, and Calor says a container in a fire may rupture suddenly, sometimes with no warning. That is why you should only close the valve if you can reach it safely, and otherwise get everyone well away and call the fire brigade. Composite cylinders tested to ISO 11119-3 are designed to vent gas rather than burst, but the burning gas is still dangerous.' },
+    { q: 'What number do I call for a gas cylinder fire in Pakistan?', a: 'Call 1122. Rescue 1122\'s official website lists 1122 as its emergency number, and the service handles fires as well as medical emergencies. Call from outside the building, give your address and a landmark, say that an LPG cylinder is involved and how many cylinders are inside, and tell them if anyone is trapped. If Rescue 1122 does not cover fires where you live, save your local fire brigade\'s number today.' },
+  ],
   'lpg-cylinder-sizes-in-pakistan': [
     { q: 'What LPG cylinder sizes are available in Pakistan?', a: 'The common sizes are 5 kg, 6 kg, 10 kg, 11.8 kg, 15 kg and 45.4 kg. Parco Pearl Gas lists 6 kg, 10 kg fibre, 11.8 kg, 15 kg and 45.4 kg cylinders, PSO\'s home delivery form offers 10 kg, 11.8 kg and 45.4 kg, and WAA Technologies makes 5 kg and 10 kg composite cylinders. The figure is the weight of gas inside, not the cylinder\'s own weight. Other brands may sell other sizes.' },
     { q: 'Which LPG cylinder size is best for a home in Pakistan?', a: 'For most families cooking only, a 10 kg or 11.8 kg cylinder is the practical choice. People living alone, students and anyone who has to carry the cylinder up stairs often do better with a 5 kg, 6 kg or lightweight 10 kg composite cylinder. Homes that also run a gas heater or geyser in winter may need an 11.8 kg or 15 kg cylinder, or two smaller ones. Measure your own daily use first, then divide the size by it to see how long each would last.' },
