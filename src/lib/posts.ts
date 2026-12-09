@@ -43,6 +43,20 @@ export function metaDescriptionFor(post: Post): string {
 const allPostsRaw: Post[] = [
   // ── BLOG POSTS ──────────────────────────────────────────────────────────────
 
+  // ── Business / Licensing ─────────────────────────────────────────────────────
+  {
+    slug: 'how-to-get-lpg-license-in-pakistan',
+    title: 'How to Get an LPG License in Pakistan — OGRA, NEPSA and Gas Agency Routes Explained (2026)',
+    seoTitle: 'How to Get an LPG License in Pakistan (2026 Guide)',
+    metaDescription: 'How to get an LPG license in Pakistan: OGRA plant and station fees, the NEPSA storage form, and how a gas shop is authorised as a distributor, step by step.',
+    date: 'Dec 9, 2026',
+    category: 'How-To',
+    type: 'blog',
+    readingTime: '16 min read',
+    tags: ['how-to-get-lpg-license-in-pakistan', 'lpg-license-application-form-pakistan', 'ogra-lpg-license', 'lpg-distributor-registration', 'nepsa-gas-cylinder-licence', 'ogra-lpg-rules', 'gas-cylinder-business-pakistan', 'waa-technologies'],
+    excerpt: 'How to get an LPG license in Pakistan: which licence a gas shop, filling plant or LPG station needs, OGRA\'s fees and conditions, NEPSA\'s cylinder storage form, the step-by-step process, how long it takes and how to avoid licence scams.',
+  },
+
   // ── Safety ───────────────────────────────────────────────────────────────────
   {
     slug: 'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan',
