@@ -96,7 +96,227 @@ const dealerCta = (heading: string) => (
 );
 
 // Real article content keyed by slug
+// FAQ for the LPG licence guide — shared by the visible FAQ section and the FAQPage schema
+const lpgLicenceFaqs: { q: string; a: string }[] = [
+  { q: 'How do I get an LPG license in Pakistan?', a: 'It depends on the business. A storage and filling plant, an auto refuelling station or a bowser needs an OGRA licence, applied for by an SECP-registered company under the LPG Rules, 2001. A gas shop or agency is instead appointed as an authorised distributor by an OGRA-licensed LPG marketing company, which must register it with OGRA. Storing cylinders can also need a NEPSA licence.' },
+  { q: 'What is the OGRA fee for an LPG license?', a: 'According to OGRA\'s LPG licensing guide book, an application to set up an LPG storage and filling plant carries a non-refundable processing fee of Rs 500,000, and the site-specific construction licence carries a further fee of Rs 25,000. An application for an LPG auto refuelling station carries a non-refundable fee of Rs 100,000. Fees are paid by pay order or bank draft to OGRA, payable at Islamabad.' },
+  { q: 'Can I open an LPG gas shop without a license?', a: 'No. The government\'s LPG Policy 2024 says LPG marketing companies must get their distributors registered with OGRA and that no sales are allowed by unregistered distributors. Refilling or decanting gas from one cylinder to another is prohibited. In September 2026 Civil Defence sealed 15 shops in Sargodha for illegal decanting. Get a written authorisation from an OGRA-licensed marketing company before you sell.' },
+  { q: 'How long does an OGRA LPG license take?', a: 'OGRA\'s process chart sets a target of 3 to 15 working days for each stage, from examination of the application and third-party inspection to the Authority\'s decision, but time spent fixing deficiencies is on the applicant. A construction licence is granted for two years, and an operating licence for up to 15 years.' },
+  { q: 'Do I need an agent to get an LPG license?', a: 'No. OGRA publishes its application form, checklist, fees and process chart on ogra.org.pk, and its LPG department answers queries on 051-9108890-98 or infolpg@ogra.org.pk. Marketing companies appoint distributors directly, and NEPSA takes applications on its own e-portal. Nobody can sell you a licence or guarantee approval; pay official fees only to OGRA or NEPSA.' },
+];
+
 const articleContent: Record<string, React.ReactNode> = {
+
+  /* ── ARTICLE: How to Get an LPG License in Pakistan ── */
+  'how-to-get-lpg-license-in-pakistan': (
+    <>
+      <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
+        <p className="font-black text-white text-base mb-1">Quick Answer</p>
+        <p className="text-green-100 text-sm leading-relaxed">How do you get an LPG license in Pakistan? First decide which business you are licensing. <strong className="text-white">A storage and filling plant, an LPG auto refuelling station or an LPG bowser is licensed by OGRA</strong>, and only a company registered with SECP can apply, under the LPG (Production and Distribution) Rules, 2001. A plant application costs a <strong className="text-white">non-refundable Rs 500,000</strong>, needs at least 50 metric tons of storage and also needs an explosives licence, an EPA NOC and a district NOC before it can operate. <strong className="text-white">A gas shop or gas agency does not get its own OGRA licence</strong>: it is appointed as an authorised distributor by an OGRA-licensed LPG marketing company, which must register it with OGRA. No agent is needed for any of these steps.</p>
+      </div>
+
+      <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
+          <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          Key Takeaways
+        </p>
+        <ul className="space-y-2.5">
+          {[
+            'OGRA licenses LPG production and air-mix plants, storage and filling plants, auto refuelling stations and bowsers; only an SECP-registered company can apply',
+            'A storage and filling plant application carries a non-refundable Rs 500,000 processing fee plus a Rs 25,000 site-specific construction licence fee, paid by pay order or bank draft to OGRA',
+            'Plants need at least 50 metric tons of storage, no homes or shops within 100 metres of the site, and a bank certificate showing at least US$0.35 million',
+            'Before a plant can operate it also needs an explosives licence, an EPA NOC, a district NOC, insurance and a third-party inspection against NFPA-58',
+            'A gas shop or agency is appointed by an OGRA-licensed LPG marketing company; the LPG Policy 2024 says unregistered distributors may not sell',
+            'Storing or filling gas cylinders is also licensed by NEPSA (the former Department of Explosives) through its e-portal, using forms such as GC-03',
+          ].map((point) => (
+            <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
+              <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p>Most people searching for an LPG licence want either to open a gas shop or to build something bigger, such as a filling plant or an LPG station. The paperwork for the two is completely different, and some people pay a middleman for an &quot;OGRA licence&quot; for a small shop, when OGRA does not license individual shops at all.</p>
+
+      <p>This guide sets out which licence fits which business, who grants it, what it costs and the exact steps. If you want to sell cylinders rather than gas, see our guide to <Link href="/become-waa-composite-cylinder-dealer-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">becoming a WAA Technologies composite cylinder dealer</Link>. For the wider rules on cylinders themselves, read <Link href="/ogra-rules-lpg-cylinders-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA rules for LPG cylinders</Link>, and for the size of the opportunity, our overview of the <Link href="/lpg-industry-pakistan-market-size-future-outlook" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG industry in Pakistan</Link>.</p>
+
+      <p>Everything below was checked on 9 December 2026 against OGRA&apos;s <a href="https://www.ogra.org.pk/download/316?lang=en" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Guide Book for Grant of Licenses in LPG Sector</a> (the mandatory criteria dated 20 February 2024), OGRA&apos;s <a href="https://www.ogra.org.pk/download/321?lang=en" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">FAQ on LPG licences</a>, its <a href="https://www.ogra.org.pk/download/15236" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">licensing process and timeline chart</a>, the Petroleum Division&apos;s <a href="https://petroleum.gov.pk/SiteImage/Misc/files/Revised%20LPG%20Policy-2024_dated-03012024.pdf" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Pakistan LPG Policy 2024</a> and the website of the <a href="https://www.doe.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">National Explosives and Petroleum Safety Agency (NEPSA)</a>. Fees and rules can change, so confirm the current version with OGRA before you pay anything.</p>
+
+      <h2>Which LPG Licence Do You Actually Need?</h2>
+
+      <p>Find your business in the table first. Each row is a different route with a different authority.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Your business</th>
+              <th className="p-3 text-left font-bold">Who authorises it</th>
+              <th className="p-3 text-left font-bold">Key conditions (official source)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Gas shop, gas agency or LPG distributor selling filled cylinders', 'An OGRA-licensed LPG marketing company appoints you; it must register you with OGRA. NEPSA licenses cylinder storage where required.', 'LPG Policy 2024: the marketing company is responsible for safety at your outlet, and unregistered distributors may not sell. No decanting.'],
+              ['LPG storage and filling plant (your own brand)', 'OGRA (construction licence, then operating licence), plus an explosives licence', 'SECP company; Rs 500,000 processing fee; at least 50 MT storage; no homes or shops within 100 m; NFPA-58'],
+              ['LPG auto refuelling station', 'OGRA, applied for by a company that already holds an LPG marketing licence', 'Rs 100,000 fee; road at least 60 ft wide; not in a residential or congested area; storage of no more than 10 MT'],
+              ['LPG road bowser', 'OGRA licence; the bowser also needs valid licence or certification from the Chief Inspector of Explosives/OGRA', 'OGRA publishes a list of registered bowsers and an SOP for filling them'],
+              ['Cylinder, tank or other LPG equipment manufacturer', 'Registration with OGRA as an authorised manufacturer of LPG equipment', 'OGRA publishes the requirements and the list of authorised manufacturers on its LPG page'],
+            ].map(([business, who, conditions]) => (
+              <tr key={business} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{business}</td>
+                <td className="p-3 text-muted">{who}</td>
+                <td className="p-3 text-muted">{conditions}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>According to OGRA&apos;s FAQ, OGRA regulates the sector under the OGRA Ordinance 2002 and the LPG Rules, 2001, and only a company <strong>registered with the Securities and Exchange Commission of Pakistan (SECP)</strong> can apply for its licences. A sole proprietor with a shop is not on that list, which is why a shop follows the distributor route.</p>
+
+      <h2>How Do I Get a Licence for an LPG Shop or Gas Agency?</h2>
+
+      <p>A shop or agency becomes legal by being appointed as an <strong>authorised distributor of an OGRA-licensed LPG marketing company</strong>. Under the Pakistan LPG Policy 2024, the marketing company, as OGRA&apos;s licensee, is responsible for safety at its distributors&apos; outlets and must get its distributors registered with OGRA; &quot;no sales shall be allowed by any un-registered Distributors&quot;. OGRA&apos;s mandatory criteria say the same about safety at distributors&apos; premises.</p>
+
+      <p>OGRA publishes a <a href="https://www.ogra.org.pk/download/12667" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">list of distributors of LPG marketing companies</a> (the version on its site is dated 5 September 2025 and runs to more than 6,200 numbered entries). For each distributor it shows the company, agency name, date of authorisation, city, address, contact person and whether the outlet meets the minimum safety and operational requirements. Use it to check any agency before you deal with it.</p>
+
+      <h3>How to apply as an LPG distributor — step by step</h3>
+
+      <ol>
+        <li><strong>Choose a licensed LPG marketing company.</strong> OGRA&apos;s <a href="https://www.ogra.org.pk/download/15090" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Detail of LPG Marketing Companies</a> (dated 5 November 2026) lists each company&apos;s address, phone numbers, brand, plant locations and licence validity. Shortlist companies with a valid licence and a plant close enough to supply you.</li>
+        <li><strong>Contact the company directly.</strong> Use the address and phone number in OGRA&apos;s list or on the company&apos;s own website, not a number from a social media post. Ask for its distributor application and its written list of documents and premises requirements, because OGRA does not publish a separate distributor checklist.</li>
+        <li><strong>Prepare your premises details.</strong> Have the exact address with district, road and nearest police station, the quantity of LPG in kg you plan to keep, your ownership or rent documents and the number of any licence already held for the premises. NEPSA&apos;s storage form asks for these details.</li>
+        <li><strong>Check the NEPSA storage licence.</strong> Ask the marketing company whether the quantity you will store needs a licence from NEPSA under the Mineral and Industrial Gases Safety Rules, 2010, and apply on NEPSA&apos;s e-portal if it does (details in the NEPSA section below).</li>
+                <li><strong>Get the appointment in writing.</strong> Keep the signed authorisation that names your agency, address and the date of authorisation, and ask the company to confirm when it has registered you with OGRA. In time, check that your agency appears on OGRA&apos;s distributor list.</li>
+        <li><strong>Operate within the rules.</strong> Sell only the company&apos;s cylinders, never decant gas from one cylinder to another, and never refill another company&apos;s cylinders. Both are prohibited under OGRA&apos;s criteria, except for cross-filling under a hospitality agreement between companies that has been reported to OGRA.</li>
+      </ol>
+
+      <p>The marketing company sets its own commercial terms, such as deposits and minimum orders. Get them in writing and compare more than one company.</p>
+
+      <h2>How Do I Get an OGRA Licence for an LPG Storage and Filling Plant?</h2>
+
+      <p>This is the route for a company that wants to fill and market LPG under its own brand. OGRA&apos;s mandatory criteria (as on 20 February 2024) set the requirements below.</p>
+
+      <h3>Who can apply and what the site needs</h3>
+      <ul>
+        <li><strong>The applicant:</strong> a company whose memorandum of association covers LPG business, applying on the Appendix II form of the LPG Rules, 2001, which asks for the last three years&apos; audited reports, all directors and their shareholding, and a capital cost breakdown.</li>
+        <li><strong>Financial competence:</strong> a certificate from a bank in Pakistan, in OGRA&apos;s set wording, showing a balance equal to or more than <strong>US$0.35 million</strong> and the capacity to invest up to <strong>US$0.5 million</strong>.</li>
+        <li><strong>Feasibility:</strong> a projected cash flow, a project feasibility, and details of the consultant who will build the plant and the staff who will run it.</li>
+        <li><strong>Location:</strong> not in a residential or commercial area, with <strong>no residential or commercial building within 100 metres</strong> at the first site inspection, and reachable by bowsers and heavy vehicles.</li>
+        <li><strong>Capacity:</strong> storage of at least <strong>50 metric tons</strong>. OGRA&apos;s FAQ confirms that a storage and filling plant should not be smaller than this.</li>
+        <li><strong>Site papers:</strong> land or lease documents, a stamp-paper undertaking that the site is undisputed and outside residential and commercial areas, and a district NOC before construction.</li>
+        <li><strong>Cylinders:</strong> at least 1,500 cylinders before operations start, rising to 3,500 cylinders or 50,000 kg of cylinder capacity before the first periodic inspection, all made by OGRA-authorised LPG equipment manufacturers.</li>
+      </ul>
+
+      <h3>What it costs in official fees</h3>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Fee</th>
+              <th className="p-3 text-left font-bold">Amount</th>
+              <th className="p-3 text-left font-bold">When and how</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Processing fee, LPG storage and filling plant', 'Rs 500,000 (non-refundable, per site)', 'With the application, by pay order or bank draft in favour of OGRA, payable at Islamabad'],
+              ['Site-specific construction licence', 'Rs 25,000', 'After OGRA\'s third-party inspector has verified the site'],
+              ['Application, LPG auto refuelling station', 'Rs 100,000 (non-refundable)', 'With the Appendix III application, by pay order or bank draft in favour of OGRA'],
+            ].map(([fee, amount, how]) => (
+              <tr key={fee} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{fee}</td>
+                <td className="p-3 text-muted">{amount}</td>
+                <td className="p-3 text-muted">{how}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>These are only the regulator&apos;s fees, which OGRA reviews every five years. Land, tanks, filling equipment, fire-fighting systems and cylinders are separate costs for your feasibility study.</p>
+
+      <h3>How to apply to OGRA — step by step</h3>
+
+      <ol>
+        <li><strong>Register the company with SECP</strong> and make sure its memorandum of association covers LPG business.</li>
+        <li><strong>Download the official papers.</strong> The guide book with the Appendix II form is on OGRA&apos;s <a href="https://www.ogra.org.pk/ease-of-doing-business-3" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Ease of Doing Business page</a>, together with the LPG checklist and FAQs. The lists of licensed companies, approved third-party inspectors and authorised equipment manufacturers are on OGRA&apos;s <a href="https://www.ogra.org.pk/lpg-7" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG department page</a>.</li>
+        <li><strong>Secure a site that meets the 100-metre rule</strong> and bowser access, and get the land or lease papers in order.</li>
+        <li><strong>Prepare the file:</strong> the completed form, the bank&apos;s financial competence certificate, the feasibility and cash flow, technical competence details and the stamp-paper undertaking.</li>
+        <li><strong>Submit with the Rs 500,000 pay order or bank draft</strong> in favour of the Oil and Gas Regulatory Authority, payable at Islamabad.</li>
+        <li><strong>Answer OGRA&apos;s queries.</strong> OGRA examines the file, sends back any shortcomings, then appoints a third-party inspector to verify the site.</li>
+        <li><strong>Receive the construction licence</strong> once the inspection is satisfactory and the Rs 25,000 fee is paid. It is valid for two years. Get the district NOC before you start building.</li>
+        <li><strong>Build to NFPA-58</strong>, the US National Fire Protection Association standard that OGRA&apos;s criteria apply to LPG plants.</li>
+        <li><strong>Collect the operating approvals:</strong> an explosives licence from the Chief Inspector of Explosives, an NOC from the Environmental Protection Agency, an NOC from the district authorities, and insurance against loss and damage to public life and property.</li>
+        <li><strong>Request the pre-commissioning inspection.</strong> After a satisfactory third-party inspection against NFPA-58, the Authority decides on the marketing and operating licence. That licence runs for up to 15 years, with compliance re-checked every three years by OGRA&apos;s inspectors.</li>
+      </ol>
+
+      <h2>What Does NEPSA (the Former Department of Explosives) License?</h2>
+
+      <p>NEPSA&apos;s official website states that, with the approval of the federal government, the Department of Explosives has been renamed the <strong>National Explosives and Petroleum Safety Agency (NEPSA)</strong>. Licences under the Petroleum Rules, 1937, the Carbide of Calcium Rules, 1937 and the <strong>Mineral and Industrial Gases Safety Rules, 2010</strong> are applied for online at <a href="https://eportal.doe.gov.pk/login" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">eportal.doe.gov.pk</a>, where you register an account with your email address. Explosives Rules licences use a separate portal.</p>
+
+      <p>The form for gas cylinders is <a href="https://www.doe.gov.pk/SiteImage/Downloads/Application%20Form%20GC-03.docx" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Form GC-03</a>: an application for the grant, amendment or renewal of a licence to fill and/or store compressed gas in cylinders, which names liquefied petroleum gas as one of the gases covered. It asks for:</p>
+
+      <ul>
+        <li>the name in which the licence is wanted, and the applicant&apos;s business and full postal address;</li>
+        <li>where the gas will be stored or filled: province, district, town or village, survey number and road, nearest police station and railway station;</li>
+        <li>each gas to be stored and, for LPG, the quantity in kg;</li>
+        <li>any gas already stored on the premises, and the number and holder of any licence already held there.</li>
+      </ul>
+
+      <p>For a plant, OGRA requires the explosives licence before the operating licence. For a shop, whether a NEPSA licence is needed depends on what and how much you store, so confirm it with NEPSA and your marketing company. Under the LPG Policy 2024, the explosives authority also inspects marketing companies and distributors and reports to OGRA every quarter.</p>
+
+      <h2>How Long Does It Take, and How Long Does a Licence Last?</h2>
+
+      <p>OGRA&apos;s process chart gives each stage a target of 3 to 15 working days: examination of the application, notice of shortcomings, appointment of a third-party inspector, the inspector&apos;s report, the Authority&apos;s decision and its issue. The same stages apply to the operating licence. Time spent fixing shortcomings is the applicant&apos;s, so a complete file saves months.</p>
+
+      <p>OGRA&apos;s FAQ says construction licences are granted for two years, extendable to 15 years. Transfers need OGRA&apos;s approval under a published procedure (rule 11 of the LPG Rules, 2001). For any question about a pending case, OGRA&apos;s process chart gives its LPG contact as <strong>051-9108890-98</strong> and <strong>infolpg@ogra.org.pk</strong>.</p>
+
+      <h2>Common Mistakes That Stall an LPG Licence</h2>
+
+      <ul>
+        <li><strong>Applying for the wrong licence.</strong> A shop owner chasing a plant licence, or a company applying for an auto refuelling station without the marketing licence the Appendix III form requires.</li>
+        <li><strong>Buying land before checking the 100-metre rule</strong> and bowser access.</li>
+        <li><strong>A bank certificate in the wrong wording.</strong> OGRA prescribes the exact text.</li>
+        <li><strong>Starting work before the NOCs.</strong> The district NOC must come before construction, and the explosives licence and EPA NOC before operation.</li>
+        <li><strong>Buying cylinders from unauthorised makers.</strong> Plant licensees must use OGRA-authorised manufacturers and send OGRA a cylinder inventory before 31 December each year.</li>
+        <li><strong>Treating decanting as normal business.</strong> It is prohibited, and it is the quickest way to lose a shop, a registration or a licence.</li>
+      </ul>
+
+      <h3>Before you apply: a short checklist</h3>
+      <ul>
+        <li>I know which licence my business needs (shop, plant, station, bowser or manufacturer).</li>
+        <li>For a plant or station: the company is SECP-registered, the site meets the distance and access rules, and the bank certificate uses OGRA&apos;s wording.</li>
+        <li>I have the current form and checklist from ogra.org.pk, not a third-party site.</li>
+        <li>Fees will be paid only by pay order or bank draft to OGRA, or through NEPSA&apos;s portal.</li>
+        <li>For a shop: I have the marketing company&apos;s written requirements and will receive a signed authorisation.</li>
+      </ul>
+
+      <h2>Scam Warning: Nobody Can Sell You an OGRA Licence</h2>
+
+      <p>You do not need an agent or middleman for any LPG licence. OGRA publishes its forms, checklists, fees and contact details. Marketing companies appoint their own distributors, and NEPSA takes applications on its own portal. Anyone who offers a &quot;guaranteed&quot; licence, or asks for cash to put your name on OGRA&apos;s distributor list, is selling something that is not theirs to sell. Pay official fees only in the way OGRA or NEPSA states and keep every receipt. Nobody can promise approval; a complete, honest file is what improves your chances.</p>
+
+      <p>Running a shop without authorisation is a real risk. The Associated Press of Pakistan <a href="https://www.app.com.pk/domestic/civil-defence-seals-15-shops-over-illegal-lpg-decanting/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">reported on 30 September 2026</a> that Civil Defence sealed 15 shops at Chowk Bhagat on Lahore Road in Sargodha for illegal LPG decanting and refilling, on the deputy commissioner&apos;s directions. In an earlier crackdown in Lahore, <a href="https://pakobserver.net/21-shops-sealed-197-lpg-cylinders-confiscated/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Pakistan Observer reported</a> that the district administration sealed 21 shops and two mini petrol pumps and confiscated 197 LPG cylinders and 12 decanting machines. If you see decanting near you, you can report it, and our guide to the <Link href="/ogra-lpg-price-complaint-number-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA complaint process</Link> shows how to file a complaint with OGRA.</p>
+
+      <h2>Where Composite Cylinders Fit for a New LPG Business</h2>
+
+      <p>Customers judge a new agency by the safety of the cylinders it sells. WAA Technologies Pvt Ltd, based in Gujranwala, Punjab, Pakistan, makes 5 kg and 10 kg composite LPG cylinders certified to ISO 11119-3 and BS EN 14427:2022, as stated on our <Link href="/our-products-and-advantages" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">products page</Link>. Their translucent body lets a customer see the gas level; our guide on <Link href="/how-to-check-lpg-cylinder-expiry-date-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to check an LPG cylinder&apos;s expiry date</Link> covers the markings buyers look for.</p>
+
+      <p>If you want to sell composite cylinders, contact WAA directly on WhatsApp at +92 341 4999998, call +92 423 781 5533 or read <Link href="/become-waa-composite-cylinder-dealer-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to become a WAA Technologies dealer</Link>. No agent is involved, and WAA confirms requirements and terms with each applicant directly.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      {lpgLicenceFaqs.map(({ q, a }) => (
+        <div key={q}>
+          <h3>{q}</h3>
+          <p>{a}</p>
+        </div>
+      ))}
+    </>
+  ),
 
   /* ── ARTICLE: What to Do If a Gas Cylinder Catches Fire at Home ── */
   'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': (
@@ -2546,7 +2766,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <p>You need a retail shop or dedicated storage space in the area you want to serve. Location matters commercially: visible, accessible premises close to the households, restaurants and food businesses you plan to supply will turn stock over faster than a hard-to-reach address.</p>
 
       <h3>Business Registration &amp; Documents</h3>
-      <p>Applicants need valid business registration for their shop or company, plus the documents WAA&apos;s sales team requests during application. WAA cylinders are distributed through OGRA-licensed dealers, so ask early which licence or approval applies to your premises and business type. The regulator&apos;s framework is published on the <a href="https://www.ogra.org.pk" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA website</a>, and our list of <Link href="/ogra-licensed-lpg-cylinder-manufacturers-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA-compliant supply</Link> shows what licensed LPG cylinder manufacturing looks like in Pakistan.</p>
+      <p>Applicants need valid business registration for their shop or company, plus the documents WAA&apos;s sales team requests during application. WAA cylinders are distributed through OGRA-licensed dealers, so ask early which licence or approval applies to your premises and business type. Our step-by-step guide on <Link href="/how-to-get-lpg-license-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to get an LPG license in Pakistan</Link> explains which approvals OGRA and NEPSA grant and which a shop or agency does not need to seek itself. The regulator&apos;s framework is published on the <a href="https://www.ogra.org.pk" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA website</a>, and our list of <Link href="/ogra-licensed-lpg-cylinder-manufacturers-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA-compliant supply</Link> shows what licensed LPG cylinder manufacturing looks like in Pakistan.</p>
 
       <h3>Initial Investment &amp; Stock</h3>
       <p>Dealers place an initial stock order before they start selling. The size of that order, and therefore the total investment, depends on your city, premises and the cylinder sizes you plan to stock, so no single figure applies to every dealer and WAA confirms it during application. For planning scale, the retail prices of the cylinders you would stock run from roughly Rs. 7,000–9,000 for a 5 kg to Rs. 10,000–14,000 for a 12 kg — see our <Link href="/composite-lpg-cylinder-price-pakistan-2025" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">cylinder pricing</Link> guide. Dealer pricing is provided to approved applicants.</p>
@@ -7012,6 +7232,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
 // ── Per-article word counts for JSON-LD ──────────────────────────────────────
 const wordCounts: Record<string, number> = {
+  'how-to-get-lpg-license-in-pakistan': 3123,
   'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': 3120,
   'lpg-cylinder-sizes-in-pakistan': 3106,
   '45-4-kg-cylinder-price-pakistan': 3017,
@@ -7062,6 +7283,7 @@ const wordCounts: Record<string, number> = {
 
 // ── FAQPage schema data for People Also Ask / AI answer extraction ────────────
 const faqData: Record<string, { q: string; a: string }[]> = {
+  'how-to-get-lpg-license-in-pakistan': lpgLicenceFaqs,
   'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': [
     { q: 'What should I do if my gas cylinder catches fire at home?', a: 'If the flame is small and only at the valve, regulator or hose, and you can reach the cylinder safely, protect your hand with a thick wet cloth and turn the valve off clockwise or switch the regulator off. If you cannot reach it safely, or anything else is burning, get everyone out and call Rescue 1122 or your fire brigade from outside, saying an LPG cylinder is involved. Do not throw water at it, move it, or put out the gas flame while gas is still flowing.' },
     { q: 'Can I put water on a gas cylinder fire?', a: 'No. Throwing water at the flame does not stop the gas and can spread the fire, and OSHA warns that water must never be used on burning oil or live electrical equipment, both common in kitchens. The only way to stop a cylinder fire is to cut off the gas by closing the valve, if that is safe. Cooling a cylinder with a water spray is a job for trained firefighters, not for a household with a bucket.' },
