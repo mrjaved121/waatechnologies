@@ -43,6 +43,20 @@ export function metaDescriptionFor(post: Post): string {
 const allPostsRaw: Post[] = [
   // ── BLOG POSTS ──────────────────────────────────────────────────────────────
 
+  // ── City buying guide ────────────────────────────────────────────────────────
+  {
+    slug: 'gas-cylinder-price-in-sialkot',
+    title: 'Gas Cylinder Price in Sialkot (December 2026) — LPG Refill Rate, Fiber Cylinders and Where to Buy',
+    seoTitle: 'Gas Cylinder Price in Sialkot: December 2026 LPG Rates',
+    metaDescription: 'Gas cylinder price in Sialkot this week: official PBS rates for the 11.67 kg LPG cylinder, the December OGRA change, fiber cylinder prices and how to buy.',
+    date: 'Dec 16, 2026',
+    category: 'WAATechCylinders',
+    type: 'blog',
+    readingTime: '15 min read',
+    tags: ['gas-cylinder-price-in-sialkot', 'lpg-gas-price-in-sialkot-today', 'fiber-gas-cylinder-sialkot', 'sialkot', 'lpg-price-december-2026', 'composite-lpg-cylinders', 'waa-technologies'],
+    excerpt: 'Gas cylinder price in Sialkot for December 2026: the official PBS weekly rate for a filled 11.67 kg LPG cylinder, why OGRA no longer sets a consumer price, composite fiber cylinder prices, the Sialkot dealer and a step-by-step way to check any quote.',
+  },
+
   // ── Business / Licensing ─────────────────────────────────────────────────────
   {
     slug: 'how-to-get-lpg-license-in-pakistan',

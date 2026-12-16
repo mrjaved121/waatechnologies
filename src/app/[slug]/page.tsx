@@ -105,7 +105,256 @@ const lpgLicenceFaqs: { q: string; a: string }[] = [
   { q: 'Do I need an agent to get an LPG license?', a: 'No. OGRA publishes its application form, checklist, fees and process chart on ogra.org.pk, and its LPG department answers queries on 051-9108890-98 or infolpg@ogra.org.pk. Marketing companies appoint distributors directly, and NEPSA takes applications on its own e-portal. Nobody can sell you a licence or guarantee approval; pay official fees only to OGRA or NEPSA.' },
 ];
 
+// FAQ for the Sialkot gas cylinder price guide — shared by the visible FAQ section and the FAQPage schema
+const sialkotPriceFaqs: { q: string; a: string }[] = [
+  { q: 'What is the gas cylinder price in Sialkot today?', a: 'In the Pakistan Bureau of Statistics price survey for the week ended 10 December 2026, a filled 11.67 kg LPG cylinder in Sialkot cost between Rs 5,602 and Rs 5,835, with an average of Rs 5,756.28. That works out to roughly Rs 480 to Rs 500 per kg of gas. The price is collected from shops each week, so check the newest PBS weekly SPI annexure on pbs.gov.pk before you buy.' },
+  { q: 'Does OGRA still fix the LPG consumer price for December 2026?', a: 'No consumer price was on OGRA\'s website when we checked on 16 December 2026. OGRA\'s notification dated 30 November 2026 sets only an LPG producer price of Rs 211,964.15 per metric ton from 1 December 2026, with levies, duties and taxes added at government rates. Daily Pakistan reported that final consumer prices are now to be set by PSO and SSGC.' },
+  { q: 'Where can I buy a composite fiber gas cylinder in Sialkot?', a: 'WAA Technologies lists one authorised dealer in Sialkot on its authorised dealers page: Bilal Express Link, Abbot Road, Sialkot, phone 0321 6144858. You can also order directly on the WAA Technologies WhatsApp number, +92 3414999998. No agent or middleman is needed, and you should never send an advance payment to a number found only on social media.' },
+  { q: 'What is the price of a fiber gas cylinder in Sialkot?', a: 'WAA Technologies\' list prices on its shop page are Rs 8,000 for the 5 kg composite cylinder and Rs 11,000 for the 10 kg composite cylinder, which comes in four colours. These are prices for the empty cylinder; the LPG fill is bought separately. Confirm the current price and any delivery charge with the Sialkot dealer before you pay.' },
+  { q: 'How do I know if a Sialkot gas shop is overcharging me?', a: 'Divide the price by the kilograms of gas and compare it with the latest PBS weekly figure for Sialkot, which was about Rs 480 to Rs 500 per kg in the week ended 10 December 2026. Ask the shop to weigh the cylinder in front of you and subtract the stamped empty weight. If you are overcharged, complain first to the LPG marketing company, then through OGRA\'s online complaint system.' },
+];
+
 const articleContent: Record<string, React.ReactNode> = {
+
+  /* ── ARTICLE: Gas Cylinder Price in Sialkot ── */
+  'gas-cylinder-price-in-sialkot': (
+    <>
+      <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
+        <p className="font-black text-white text-base mb-1">Quick Answer</p>
+        <p className="text-green-100 text-sm leading-relaxed">What is the gas cylinder price in Sialkot? In the Pakistan Bureau of Statistics (PBS) weekly price survey for the week ended <strong className="text-white">10 December 2026</strong>, a filled <strong className="text-white">11.67 kg LPG cylinder in Sialkot cost Rs 5,602 to Rs 5,835, with an average of Rs 5,756.28</strong>, which is about <strong className="text-white">Rs 480 to Rs 500 per kg</strong> of gas. OGRA no longer published a consumer price for December 2026: its 30 November notification sets only a producer price. For a lightweight composite (fiber) cylinder, WAA Technologies lists the <strong className="text-white">5 kg at Rs 8,000 and the 10 kg at Rs 11,000</strong> (empty cylinder, gas bought separately), sold in Sialkot through its authorised dealer on Abbot Road. No agent is needed to buy either.</p>
+      </div>
+
+      <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
+          <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          Key Takeaways
+        </p>
+        <ul className="space-y-2.5">
+          {[
+            'PBS recorded a Sialkot price of Rs 5,602 (lowest), Rs 5,756.28 (average) and Rs 5,835 (highest) for a filled 11.67 kg LPG cylinder in the week ended 10 December 2026',
+            'The Sialkot price was practically unchanged from the week ended 3 December 2026, when PBS recorded an average of Rs 5,756.14',
+            'Nationally, PBS says LPG rose 1.96% in the week and 61.89% compared with the same week of 2025',
+            'OGRA\'s December 2026 notification sets only a producer price of Rs 211,964.15 per metric ton; levies, duties and taxes are added on top',
+            'WAA Technologies composite cylinders cost Rs 8,000 (5 kg) and Rs 11,000 (10 kg) as empty cylinders; the Sialkot dealer is Bilal Express Link, Abbot Road, 0321 6144858',
+            'Check any Sialkot gas agency on OGRA\'s list of authorised LPG distributors before buying, and never pay an advance to an unknown number',
+          ].map((point) => (
+            <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
+              <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p>Ask three gas shops in Sialkot for a cylinder price this week and you may get three different answers. Part of the reason is that the way LPG prices are set in Pakistan changed in December 2026, and part is that a &quot;gas cylinder price&quot; can mean three different things: the price of a refill, the price of a filled cylinder with a new shell, or the price of the empty cylinder itself. This guide separates them, gives you the latest official figure for Sialkot, and shows you how to check a quote yourself before you pay.</p>
+
+      <p>If you are still deciding which size to buy, start with our guide to <Link href="/lpg-cylinder-sizes-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG cylinder sizes in Pakistan</Link>. If you live in another city, our city guides for <Link href="/composite-lpg-cylinder-lahore" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Lahore</Link> and <Link href="/composite-lpg-cylinder-islamabad" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Islamabad and Rawalpindi</Link> list the dealers there.</p>
+
+      <p>Every figure below was checked on 16 December 2026 against the PBS <a href="https://www.pbs.gov.pk/weekly-sensitive-price-indicator-spi-for-the-week-ended-on-10-12-2026-2/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Weekly Sensitive Price Indicator for the week ended 10 December 2026</a> and its city-wise annexure, OGRA&apos;s <a href="https://www.ogra.org.pk/lpg-producer-prices" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG producer price notification for December 2026</a>, OGRA&apos;s <a href="https://www.ogra.org.pk/lpg-notified-prices" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG notified prices page</a>, and WAA Technologies&apos; own <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">shop</Link> and <Link href="/authorized-dealers" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">authorised dealers</Link> pages. Prices move every week, so use the steps in this guide to check the newest numbers yourself.</p>
+
+      <h2>What Is the Gas Cylinder Price in Sialkot This Week?</h2>
+
+      <p>The most reliable public price for Sialkot comes from the Pakistan Bureau of Statistics. Every week PBS collects shop prices for 51 essential items in 17 cities, and Sialkot is one of them. LPG is recorded as a filled <strong>&quot;LPG 11.67 kg Cylinder&quot;</strong>, which is the common domestic cylinder most households in Sialkot use.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Sialkot, filled 11.67 kg LPG cylinder</th>
+              <th className="p-3 text-left font-bold">Lowest</th>
+              <th className="p-3 text-left font-bold">Average</th>
+              <th className="p-3 text-left font-bold">Highest</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Week ended 10 December 2026', 'Rs 5,602', 'Rs 5,756.28', 'Rs 5,835'],
+              ['Week ended 3 December 2026', 'Rs 5,601.60', 'Rs 5,756.14', 'Rs 5,835'],
+              ['Price per kg (10 December figures)', 'about Rs 480', 'about Rs 493', 'about Rs 500'],
+            ].map(([row, low, avg, high]) => (
+              <tr key={row} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{row}</td>
+                <td className="p-3 text-muted">{low}</td>
+                <td className="p-3 text-muted">{avg}</td>
+                <td className="p-3 text-muted">{high}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Source: PBS city-wise annexure for the weeks ended <a href="https://www.pbs.gov.pk/weekly-sensitive-price-indicator-spi-for-the-week-ended-on-10-12-2026-2/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">10 December 2026</a> and <a href="https://www.pbs.gov.pk/weekly-sensitive-price-indicator-spi-for-the-week-ended-on-03-12-2026/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">3 December 2026</a>. The per-kg figures are our own calculation (price divided by 11.67 kg) and are rounded.</p>
+
+      <p>Two things stand out. First, the Sialkot price barely moved between the two weeks, even though PBS&apos;s national summary for the week ended 10 December shows LPG up 1.96% across the country. Second, the gap between the cheapest and the dearest shop PBS surveyed in Sialkot was Rs 233 per cylinder. That gap is why it pays to check a quote rather than accept the first price you hear.</p>
+
+      <p>Over a longer period the change is much bigger. PBS reports that LPG was <strong>61.89% more expensive</strong> than in the same week of 2025, one of the largest year-on-year increases of any item it tracks. If your last refill was a year ago, expect a much higher bill now.</p>
+
+      <h3>How does Sialkot compare with nearby cities?</h3>
+
+      <p>The same PBS annexure gives the average filled 11.67 kg cylinder price in other cities for the week ended 10 December 2026:</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">City</th>
+              <th className="p-3 text-left font-bold">Average price, filled 11.67 kg cylinder</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Islamabad', 'Rs 6,293.68'],
+              ['Rawalpindi', 'Rs 6,202.94'],
+              ['Gujranwala', 'Rs 5,835'],
+              ['Sialkot', 'Rs 5,756.28'],
+              ['Multan', 'Rs 5,677.26'],
+              ['Faisalabad', 'Rs 5,600'],
+              ['Lahore', 'Rs 5,556.85'],
+              ['Karachi', 'Rs 5,197.86'],
+            ].map(([city, price]) => (
+              <tr key={city} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{city}</td>
+                <td className="p-3 text-muted">{price}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Sialkot sits in the middle of the Punjab range: about Rs 200 above Lahore and about Rs 80 below Gujranwala, where every shop PBS surveyed charged Rs 5,835. Driving to another city to save a couple of hundred rupees rarely makes sense once fuel and time are counted, but the table is useful if a Sialkot shop quotes you far above the Islamabad level. That is a sign to ask questions.</p>
+
+      <h2>Why Is There No OGRA Price for December 2026?</h2>
+
+      <p>For years, Sialkot buyers could check a single official ceiling: OGRA&apos;s monthly consumer price for LPG per kg and for a domestic cylinder. That changed this month. OGRA&apos;s <a href="https://www.ogra.org.pk/download/19199" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">notification dated 30 November 2026</a> sets only an <strong>LPG producer price of Rs 211,964.15 per metric ton</strong> (for a 40% propane and 60% butane mix), effective from 1 December 2026, and says levies, duties and taxes apply on top at the rates the government prescribes. It cites guidelines for LPG pricing from the Petroleum Division dated 5 and 27 November 2026.</p>
+
+      <p>When we checked OGRA&apos;s <a href="https://www.ogra.org.pk/lpg-notified-prices" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG Notified Prices page</a> on 16 December 2026, the newest consumer notification listed was for November 2026. <a href="https://en.dailypakistan.com.pk/01-Dec-2026/ogra-no-longer-authorized-to-set-lpg-prices-for-consumers-in-pakistan" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Daily Pakistan reported on 1 December 2026</a>, citing sources, that OGRA&apos;s role has been limited to the producer price and that Pakistan State Oil (PSO) and Sui Southern Gas Company (SSGC) are to set the final consumer price.</p>
+
+      <p>What this means for you in Sialkot:</p>
+
+      <ul>
+        <li><strong>Do not trust a shop that quotes an &quot;OGRA rate&quot; for December.</strong> OGRA has not published a December consumer rate. Ask the shop where its price comes from.</li>
+        <li><strong>The PBS weekly figure is now your best public benchmark</strong> for what Sialkot shops are actually charging.</li>
+        <li><strong>A producer price per metric ton is not a shop price.</strong> It leaves out levies, taxes, transport, filling and the distributor&apos;s margin, so do not divide it by 1,000 and expect to pay that per kg.</li>
+      </ul>
+
+      <p>Our earlier guide to the <Link href="/lpg-price-pakistan-november-2026-ogra" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG price in Pakistan for November 2026</Link> explains how the old monthly OGRA rate worked, which is still useful context for reading older receipts.</p>
+
+      <h2>Refill, New Cylinder or Composite Cylinder: What Are You Paying For?</h2>
+
+      <p>Before you compare prices, be clear about what is in the quote. Most arguments at the counter happen because the buyer and the shop mean different things.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">What you ask for</th>
+              <th className="p-3 text-left font-bold">What the price should cover</th>
+              <th className="p-3 text-left font-bold">Where to check it</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Refill or exchange of a domestic cylinder', 'Only the gas (about 11.67 kg in the PBS survey)', 'PBS weekly SPI annexure, Sialkot column'],
+              ['New filled steel cylinder', 'The gas plus the cylinder shell or a security deposit for it', 'Ask the agency for the gas and the cylinder or deposit as separate lines in writing'],
+              ['WAA composite (fiber) cylinder', 'The empty cylinder only: Rs 8,000 for 5 kg, Rs 11,000 for 10 kg', 'WAA Technologies shop page and the Sialkot authorised dealer'],
+              ['Delivery to your door', 'A separate charge, if the seller offers delivery', 'Ask before you order; get it in the written quote'],
+            ].map(([ask, covers, check]) => (
+              <tr key={ask} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{ask}</td>
+                <td className="p-3 text-muted">{covers}</td>
+                <td className="p-3 text-muted">{check}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>A smaller cylinder will cost less per fill, but not less per kg. Using the Sialkot rate of about Rs 480 to Rs 500 per kg recorded by PBS, a full 10 kg of gas would come to roughly Rs 4,800 to Rs 5,000, and 5 kg to roughly Rs 2,400 to Rs 2,500. These are our estimates from the PBS figure, not prices any shop is bound by, so ask for the per-kg rate when you refill.</p>
+
+      <h2>Where Can I Buy a Composite Fiber Gas Cylinder in Sialkot?</h2>
+
+      <p>WAA Technologies Pvt Ltd, based in Gujranwala, Punjab, Pakistan, makes 5 kg and 10 kg composite LPG cylinders certified to ISO 11119-3 and BS EN 14427:2022, as stated on our <Link href="/our-products-and-advantages" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">products page</Link>. The body is translucent, so you can see how much gas is left without lifting or shaking the cylinder, and it does not rust.</p>
+
+      <p>In Sialkot you have two direct routes:</p>
+
+      <ul>
+        <li><strong>Authorised dealer in Sialkot:</strong> Bilal Express Link, Abbot Road, Sialkot. Phone <strong>0321 6144858</strong>. This is the Sialkot dealer listed on our <Link href="/authorized-dealers" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">authorised dealers page</Link>.</li>
+        <li><strong>Order directly from WAA Technologies:</strong> WhatsApp <strong>+92 3414999998</strong> or call the head office on (+92) 42 37815533. Both numbers are on our <Link href="/contact-us" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">contact page</Link>. The <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">shop page</Link> has an order button that opens WhatsApp with the product already named.</li>
+      </ul>
+
+      <p>The prices on the shop page are <strong>Rs 8,000 for the 5 kg</strong> cylinder and <strong>Rs 11,000 for the 10 kg</strong> cylinder, which comes in four colours. Those prices are for the empty cylinder; the LPG is bought separately. Delivery options and charges to Sialkot are not published, so ask the dealer or the WhatsApp team before you order. PSO&apos;s own LPG home delivery form, for comparison, currently offers delivery only in Karachi, Lahore and listed areas of Islamabad and Rawalpindi, and Sialkot is not on its list.</p>
+
+      <p>Is a composite cylinder worth the extra cost over a steel one? It depends on how you use gas. Our <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">steel vs composite comparison</Link> sets out the trade-offs in cost, weight and safety.</p>
+
+      <h2>How to Buy a Gas Cylinder in Sialkot at a Fair Price — Step by Step</h2>
+
+      <p>These steps work whether you are refilling an old cylinder, buying a new steel one, or buying a composite cylinder. You do not need an agent or middleman at any stage.</p>
+
+      <ol>
+        <li><strong>Check this week&apos;s Sialkot price.</strong> Open the <a href="https://www.pbs.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">PBS website</a> and click the newest &quot;Weekly Sensitive Price Indicator (SPI)&quot; release, published every week. Download the &quot;SPI Annexure&quot; file, find the row <strong>&quot;LPG 11.67 kg Cylinder&quot;</strong> and read the three numbers (MIN, AVG, MAX) under <strong>Sialkot (04)</strong>. Write down the average.</li>
+        <li><strong>Work out the per-kg rate.</strong> Divide the average by 11.67. In the week ended 10 December 2026 that gave about Rs 493 per kg. Multiply by the size of your cylinder to know roughly what a full refill should cost.</li>
+        <li><strong>Choose the right size.</strong> A family that cooks every day will refill a small cylinder very often; a household using gas as a backup during low-pressure hours may prefer a lighter cylinder. Our <Link href="/lpg-cylinder-sizes-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">cylinder size guide</Link> helps you decide.</li>
+        <li><strong>Check the seller.</strong> For a refill or a new steel cylinder, look up the agency on OGRA&apos;s <a href="https://www.ogra.org.pk/download/12667" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">list of distributors of LPG marketing companies</a>. It names each agency, its marketing company, city, district, address and contact number; there are dozens of entries for Sialkot district, including agencies in Sialkot city, Daska, Sambrial and Pasrur. For a WAA composite cylinder, use the dealer or numbers above.</li>
+        <li><strong>Get a written quote.</strong> Ask for the gas, the cylinder or deposit, and any delivery charge as separate lines. A WhatsApp message from the shop&apos;s own number is enough. Have your address and phone number ready if you want delivery.</li>
+        <li><strong>Weigh the cylinder in front of you.</strong> Ask the shop to put the filled cylinder on its scale. The gas you are paying for is the gross weight minus the empty (tare) weight marked on the cylinder. Our guide to <Link href="/how-to-check-lpg-cylinder-expiry-date-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">checking an LPG cylinder&apos;s markings and expiry date</Link> shows where to look.</li>
+        <li><strong>Inspect before you leave.</strong> Check that the valve has a seal, that the body has no deep dents, cracks or heavy rust, and that the test date is valid. At home, check the connection with soapy water, never with a flame. Our step-by-step guide to <Link href="/how-to-safely-connect-lpg-cylinder-regulator-at-home" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">connecting an LPG regulator safely</Link> covers this.</li>
+        <li><strong>Keep the receipt and complain if needed.</strong> If you were overcharged or short-weighted, complain first to the LPG marketing company named on the cylinder, then through OGRA&apos;s <a href="https://www.ogra.org.pk/lodge-complaints" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">online complaint system</a>. Our guide to the <Link href="/ogra-lpg-price-complaint-number-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA LPG price complaint process</Link> explains what to include.</li>
+      </ol>
+
+      <p>After you act: a refill is usually done while you wait; a composite cylinder ordered from the dealer or on WhatsApp is confirmed by the seller, who will tell you the delivery or collection arrangement and the total. If a complaint is lodged with OGRA, its online system gives you a way to track the complaint.</p>
+
+      <div className="not-prose bg-amber-50 border-l-4 border-amber-500 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-amber-900 text-base mb-2">Scam warning</p>
+        <p className="text-sm text-amber-900 leading-relaxed">Social media posts offering &quot;cheap fiber cylinders&quot; or &quot;OGRA-rate gas&quot; with advance payment are a common trick. Buy only from an agency on OGRA&apos;s distributor list, from the WAA Technologies dealer listed on our website, or through the WhatsApp number on our contact page. Nobody needs to be paid a commission to get you a cylinder, a refill or a dealership.</p>
+      </div>
+
+      <h2>Tips to Pay Less for LPG in Sialkot This Winter</h2>
+
+      <p>You cannot control the market price, but you can control how much gas you use and how much of it you pay for.</p>
+
+      <ul>
+        <li><strong>Compare two or three agencies.</strong> PBS found a Rs 233 gap between the cheapest and dearest Sialkot shops it surveyed in the same week.</li>
+        <li><strong>Refill by weight, not by guess.</strong> If you exchange a cylinder that still has gas in it, you lose that gas. With a translucent composite cylinder you can see the level and refill only when it is low; our guide on <Link href="/how-to-check-gas-level-composite-cylinder" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">checking the gas level in a composite cylinder</Link> explains how.</li>
+        <li><strong>Keep the flame weak problem in mind.</strong> On cold Sialkot mornings the flame can drop even when the cylinder is not empty, and some people refill early by mistake. Read <Link href="/how-to-stop-gas-cylinder-freezing-in-winter-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">why a gas cylinder &quot;freezes&quot; in winter and the safe fix</Link> before you buy gas you do not need.</li>
+        <li><strong>Cover pots and match the burner to the pot.</strong> A lid and a burner flame that stays under the base of the pot waste less gas on every meal.</li>
+        <li><strong>Fix small leaks straight away.</strong> A hiss or gas smell near the regulator is wasted money as well as a danger. Turn the cylinder off, open windows and test with soapy water.</li>
+        <li><strong>Plan heater use carefully.</strong> Gas heaters use a lot of LPG and need ventilation; our <Link href="/lpg-gas-heater-safety-tips-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG gas heater safety tips</Link> cover both cost and carbon monoxide risk.</li>
+      </ul>
+
+      <h3>Common mistakes that cost Sialkot buyers money</h3>
+
+      <ul>
+        <li>Accepting a December &quot;OGRA rate&quot; that does not exist.</li>
+        <li>Paying for a &quot;new cylinder&quot; without asking whether the price is the shell, a deposit or both.</li>
+        <li>Not watching the weighing, or not knowing the tare weight of your own cylinder.</li>
+        <li>Sending an advance to a seller found only on social media.</li>
+        <li>Refilling from an unlisted shop that decants gas from one cylinder into another, which is unsafe. Our guide on <Link href="/how-to-get-lpg-license-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how LPG agencies are licensed</Link> explains who may fill cylinders.</li>
+      </ul>
+
+      <h3>Quick checklist before you pay</h3>
+
+      <ul>
+        <li>I know this week&apos;s PBS Sialkot average and my per-kg rate.</li>
+        <li>The agency is on OGRA&apos;s distributor list, or it is the WAA authorised dealer.</li>
+        <li>I have the quote in writing, with gas, cylinder or deposit and delivery shown separately.</li>
+        <li>I watched the cylinder being weighed and checked the seal, body and test date.</li>
+        <li>I kept the receipt.</li>
+      </ul>
+
+      <h2>What About Commercial Cylinders for Sialkot Shops and Restaurants?</h2>
+
+      <p>PBS tracks only the domestic 11.67 kg cylinder, so there is no official Sialkot figure for the 45.4 kg commercial cylinder. Use the same method: ask for the per-kg rate in writing and compare it with the domestic per-kg rate in the PBS sheet, since the gas inside is the same. Our guide to the <Link href="/45-4-kg-cylinder-price-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">45.4 kg cylinder price</Link> explains how to read a commercial quote. Restaurants that want a lighter cylinder for a second cooking station or a food cart can ask the Sialkot dealer about the 10 kg composite cylinder; our article on <Link href="/why-restaurants-switching-composite-lpg-cylinders-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">why restaurants use composite cylinders</Link> covers the business case.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      {sialkotPriceFaqs.map(({ q, a }) => (
+        <div key={q}>
+          <h3>{q}</h3>
+          <p>{a}</p>
+        </div>
+      ))}
+    </>
+  ),
 
   /* ── ARTICLE: How to Get an LPG License in Pakistan ── */
   'how-to-get-lpg-license-in-pakistan': (
@@ -2233,7 +2482,7 @@ const articleContent: Record<string, React.ReactNode> = {
         </ul>
       </div>
 
-      <p>Every month, millions of Pakistani households that cook with LPG wait for one number: the price OGRA notifies for the coming month. For November 2026 that number has gone up again, just as winter pushes demand higher and piped gas pressure drops in many cities. This guide explains the official November rate, how OGRA builds the price, what a refill of your own cylinder should cost, why some shops are charging much more, and what the proposed change to LPG pricing could mean. If you are new to LPG, our guide on <Link href="/how-to-refill-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to refill a composite LPG cylinder safely</Link> covers the refill process itself, and our <Link href="/winter-gas-shortage-pakistan-2025-prepare-your-home" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">winter gas shortage guide</Link> explains how to prepare your home for the cold months.</p>
+      <p>Every month, millions of Pakistani households that cook with LPG wait for one number: the price OGRA notifies for the coming month. For November 2026 that number has gone up again, just as winter pushes demand higher and piped gas pressure drops in many cities. This guide explains the official November rate, how OGRA builds the price, what a refill of your own cylinder should cost, why some shops are charging much more, and what the proposed change to LPG pricing could mean. If you are new to LPG, our guide on <Link href="/how-to-refill-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to refill a composite LPG cylinder safely</Link> covers the refill process itself, and our <Link href="/winter-gas-shortage-pakistan-2025-prepare-your-home" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">winter gas shortage guide</Link> explains how to prepare your home for the cold months. From December 2026 OGRA sets only a producer price; for what shops are charging now in one Punjab city, see our guide to the <Link href="/gas-cylinder-price-in-sialkot" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder price in Sialkot</Link>.</p>
 
       <p>All official figures below come from OGRA&apos;s own <a href="https://ogra.org.pk/lpg-notified-prices" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG notified prices page</a> and its notification dated 31 October 2026. Last updated: November 2026. Prices change monthly, so always confirm the current rate on OGRA&apos;s website.</p>
 
@@ -5579,7 +5828,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>Lahore LPG Refill Network</h2>
 
-      <p>OGRA-licensed LPG filling stations in Lahore refill composite cylinders at the same per-kg rate as steel cylinders — there is no price difference. Major refilling networks operating in Lahore include Shell Gas, Total Parco, HASCOL, and independent OGRA-licensed LPG retailers. Your WAA Technologies dealer can advise on the nearest and most reliable refilling station for your area of Lahore. Many dealers also offer home delivery of filled cylinders directly to your address.</p>
+      <p>OGRA-licensed LPG filling stations in Lahore refill composite cylinders at the same per-kg rate as steel cylinders — there is no price difference. Major refilling networks operating in Lahore include Shell Gas, Total Parco, HASCOL, and independent OGRA-licensed LPG retailers. Your WAA Technologies dealer can advise on the nearest and most reliable refilling station for your area of Lahore. Many dealers also offer home delivery of filled cylinders directly to your address. Buying in Sialkot instead? Our guide to the <Link href="/gas-cylinder-price-in-sialkot" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder price in Sialkot</Link> lists the WAA dealer there and this week&apos;s official LPG rate.</p>
 
       <h2>Frequently Asked Questions for Lahore</h2>
 
@@ -7232,6 +7481,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
 // ── Per-article word counts for JSON-LD ──────────────────────────────────────
 const wordCounts: Record<string, number> = {
+  'gas-cylinder-price-in-sialkot': 3072,
   'how-to-get-lpg-license-in-pakistan': 3123,
   'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': 3120,
   'lpg-cylinder-sizes-in-pakistan': 3106,
@@ -7283,6 +7533,7 @@ const wordCounts: Record<string, number> = {
 
 // ── FAQPage schema data for People Also Ask / AI answer extraction ────────────
 const faqData: Record<string, { q: string; a: string }[]> = {
+  'gas-cylinder-price-in-sialkot': sialkotPriceFaqs,
   'how-to-get-lpg-license-in-pakistan': lpgLicenceFaqs,
   'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': [
     { q: 'What should I do if my gas cylinder catches fire at home?', a: 'If the flame is small and only at the valve, regulator or hose, and you can reach the cylinder safely, protect your hand with a thick wet cloth and turn the valve off clockwise or switch the regulator off. If you cannot reach it safely, or anything else is burning, get everyone out and call Rescue 1122 or your fire brigade from outside, saying an LPG cylinder is involved. Do not throw water at it, move it, or put out the gas flame while gas is still flowing.' },
