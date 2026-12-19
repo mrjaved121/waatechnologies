@@ -11,6 +11,7 @@ const REDIRECTED = new Set([
   'waatechnologies-blast-proof-cylinder-outdoor-camping-safety',
   'waatechnologies-blast-proof-cylinder-public-event-safety',
   'waatechnologies-blast-proof-cylinders-busy-restaurant-safety',
+  'preventing-tragedy-waatechnologies-blast-proof-cylinder-lahore',
 ]);
 // Fixed date: avoids stamping every static page "today" on each build (Google discounts that). Bump when pages really change.
 const now = new Date('2026-11-04');

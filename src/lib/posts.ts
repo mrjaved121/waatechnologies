@@ -869,7 +869,7 @@ const allPostsRaw: Post[] = [
     category: 'WAATechCylinders',
     type: 'blog',
     tags: ['blast-proof-technology', 'how-blast-proof-technology-works', 'blast-proof-lpg-cylinders'],
-    excerpt: 'A technical explanation of how composite winding technology achieves true blast-proof performance — and why it is fundamentally different from steel cylinder safety claims.',
+    excerpt: 'A technical explanation of how composite winding technology is designed to vent gas rather than burst, as tested under EN 14427 — and why it is fundamentally different from steel cylinder safety claims.',
   },
   {
     slug: 'benefits-of-blast-proof-lpg-cylinders-household-safety',
@@ -1051,6 +1051,8 @@ export const RETIRED_SLUGS = new Set<string>([
   'waatechnologies-blast-proof-cylinder-outdoor-camping-safety',
   'waatechnologies-blast-proof-cylinder-public-event-safety',
   'waatechnologies-blast-proof-cylinders-busy-restaurant-safety',
+  // Unnamed story with no date or source (audit, Dec 2026): retired until a named, consenting customer is available.
+  'preventing-tragedy-waatechnologies-blast-proof-cylinder-lahore',
 ]);
 
 export const allPosts: Post[] = allPostsRaw.filter((p) => !RETIRED_SLUGS.has(p.slug));

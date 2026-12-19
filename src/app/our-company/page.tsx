@@ -79,7 +79,7 @@ export default function OurCompanyPage() {
               {
                 icon: Target,
                 title: 'Our Mission',
-                desc: 'To pioneer technological innovation, enforce safety imperatives, and strengthen national energy security through blast-proof fiber composite LPG cylinders made in Pakistan.',
+                desc: 'To pioneer technological innovation, enforce safety imperatives, and strengthen national energy security through fiber composite LPG cylinders made in Pakistan, designed to vent gas rather than burst and tested to EN 14427.',
               },
             ].map((card) => (
               <div key={card.title} className="bg-tint rounded-2xl p-6 border border-line">

@@ -13,8 +13,11 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: 'OAI-SearchBot', allow: '/' },     // OpenAI SearchGPT
       { userAgent: 'Google-Extended', allow: '/' },   // Google Gemini / AI Overviews
       { userAgent: 'PerplexityBot', allow: '/' },     // Perplexity AI
-      { userAgent: 'anthropic-ai', allow: '/' },      // Anthropic / Claude
-      { userAgent: 'Claude-Web', allow: '/' },        // Claude web-browsing
+      { userAgent: 'ClaudeBot', allow: '/' },         // Anthropic / Claude
+      { userAgent: 'Claude-SearchBot', allow: '/' },  // Claude search results
+      { userAgent: 'Claude-User', allow: '/' },       // Claude fetching a page for a user
+      { userAgent: 'anthropic-ai', allow: '/' },      // Anthropic (older name)
+      { userAgent: 'Claude-Web', allow: '/' },        // Claude web-browsing (older name)
       { userAgent: 'cohere-ai', allow: '/' },         // Cohere AI
       { userAgent: 'Applebot-Extended', allow: '/' }, // Apple Intelligence
       { userAgent: 'FacebookBot', allow: '/' },       // Meta AI

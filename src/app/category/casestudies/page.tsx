@@ -6,7 +6,7 @@ import { ArrowRight, MapPin, Calendar } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Case Studies',
   description:
-    'Real-world case studies showing how WAATechnologies\' blast-proof composite cylinders have prevented accidents and protected lives across Pakistan, from Karachi to Lahore.',
+    'Case studies of WAATechnologies composite LPG cylinders in use in Pakistan, certified to ISO 11119-3 and EN 14427.',
   alternates: { canonical: 'https://waatechnologies.com/category/casestudies' },
 };
 
@@ -19,15 +19,6 @@ const caseStudies = [
     excerpt: 'A Karachi warehouse storing LPG experienced multiple incidents with rusted steel cylinders. After switching to WAA composite cylinders, zero corrosion-related incidents occurred over 12 months — even in the humid coastal environment.',
     icon: '🏭',
     outcome: 'Zero incidents in 12 months',
-  },
-  {
-    title: 'Preventing Tragedy in a Residential Area: How WAATechnologies\' Blast-Proof Cylinder Avoided a Catastrophe',
-    slug: 'preventing-tragedy-waatechnologies-blast-proof-cylinder-lahore',
-    date: 'Nov 6, 2024',
-    location: 'Lahore',
-    excerpt: 'In a dense residential neighbourhood in Lahore, a kitchen fire tested WAA\'s cylinder under real-world conditions. The composite cylinder did not explode — confirming the non-blast design performs exactly as certified.',
-    icon: '🏠',
-    outcome: 'No explosion — family safe',
   },
 ];
 
