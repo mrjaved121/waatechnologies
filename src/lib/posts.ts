@@ -43,6 +43,20 @@ export function metaDescriptionFor(post: Post): string {
 const allPostsRaw: Post[] = [
   // ── BLOG POSTS ──────────────────────────────────────────────────────────────
 
+  // ── Safety ───────────────────────────────────────────────────────────────────
+  {
+    slug: 'gas-cylinder-leakage-what-to-do-pakistan',
+    title: 'Gas Cylinder Leakage: What to Do, Repair and Complaint Number in Pakistan',
+    seoTitle: 'Gas Cylinder Leakage: What to Do, Repair and Who to Call',
+    metaDescription: 'Gas cylinder leakage: what to do in the first two minutes, how to find the leak with soapy water, what you can repair, and the numbers to call in Pakistan.',
+    date: 'Dec 23, 2026',
+    category: 'WAATechCylinders',
+    type: 'blog',
+    readingTime: '16 min read',
+    tags: ['gas-cylinder-leakage-what-to-do', 'gas-cylinder-leakage-complaint-number', 'gas-cylinder-leakage-repair', 'lpg-leak-soapy-water-test', 'rescue-1122', 'lpg-safety-pakistan', 'composite-lpg-cylinders', 'waa-technologies'],
+    excerpt: 'Gas cylinder leakage: what to do in the first two minutes, how to find the leak safely with the soapy water test, which hose and regulator repairs you can do yourself, when the valve or cylinder must go back to the LPG company, and who to call in Pakistan: Rescue 1122, your supplier and OGRA.',
+  },
+
   // ── City buying guide ────────────────────────────────────────────────────────
   {
     slug: 'gas-cylinder-price-in-sialkot',

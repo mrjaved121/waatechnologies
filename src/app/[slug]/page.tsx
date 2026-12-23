@@ -114,7 +114,278 @@ const sialkotPriceFaqs: { q: string; a: string }[] = [
   { q: 'How do I know if a Sialkot gas shop is overcharging me?', a: 'Divide the price by the kilograms of gas and compare it with the latest PBS weekly figure for Sialkot, which was about Rs 480 to Rs 500 per kg in the week ended 10 December 2026. Ask the shop to weigh the cylinder in front of you and subtract the stamped empty weight. If you are overcharged, complain first to the LPG marketing company, then through OGRA\'s online complaint system.' },
 ];
 
+// FAQ for the gas cylinder leakage guide — shared by the visible FAQ section and the FAQPage schema
+const cylinderLeakFaqs: { q: string; a: string }[] = [
+  { q: 'What should I do first if my gas cylinder is leaking?', a: 'Do not light anything and do not switch any light, fan or appliance on or off. If you can reach the cylinder safely, turn its valve off clockwise or switch the regulator off. Open doors and windows, get everyone outside and keep the cylinder upright. If the smell does not fade, or you cannot reach the valve, call Rescue 1122 from outside and tell them an LPG cylinder is leaking.' },
+  { q: 'What is the complaint number for a gas cylinder leakage in Pakistan?', a: 'There is no single national LPG leakage number. For an emergency, call 1122, which Rescue 1122\'s official website lists as its emergency number. For a leaking cylinder or valve, call the LPG company or distributor that supplied it and ask for a replacement. If the seller refuses, OGRA\'s toll-free number for complaints about the LPG sector is 0800-77733, on working days from 9 am to 5 pm.' },
+  { q: 'How can I check if my gas cylinder is leaking?', a: 'Mix a few drops of washing-up liquid with water and brush or spray it on the valve, the regulator joint and both ends of the hose while the gas is on and every burner is off. Growing bubbles show a leak. Calor and Energy Safe Victoria both recommend this soapy water test, and both say never to use a flame to look for a leak.' },
+  { q: 'Can I repair a leaking gas cylinder valve myself?', a: 'No. The only fix a household should attempt is a loose connection on its side of the valve: switch the gas off, refit the regulator or tighten the hose clip, and test again with soapy water. A leak from the valve spindle, the valve body or the cylinder itself is a job for the LPG company. The UK Health and Safety Executive says to call the LPG supplier for a leak at a cylinder and to let only trained people work on an installation.' },
+  { q: 'Is 1199 the number for an LPG cylinder leak?', a: '1199 is the number shown at the top of the official websites of SNGPL and SSGC, the two Sui gas companies. Both companies run the piped natural gas network, so 1199 is the number to try for a leak from a Sui gas pipe or meter. An LPG cylinder is not part of that network, so for a cylinder leak call the LPG supplier, and call 1122 in an emergency.' },
+  { q: 'Can I keep using a cylinder that leaked once?', a: 'Only if the leak was at a loose or damaged hose or regulator, you replaced the faulty part, and a new soapy water test shows no bubbles. If the leak came from the valve or the cylinder body, or the cylinder is dented, corroded or past its test date, stop using it. Energy Safe Victoria says not to use leaking, damaged or corroded LPG cylinders.' },
+];
+
 const articleContent: Record<string, React.ReactNode> = {
+
+  /* ── ARTICLE: Gas Cylinder Leakage — What to Do, Repair and Complaint Number ── */
+  'gas-cylinder-leakage-what-to-do-pakistan': (
+    <>
+      <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
+        <p className="font-black text-white text-base mb-1">Quick Answer</p>
+        <p className="text-green-100 text-sm leading-relaxed">What should you do if your gas cylinder is leaking? <strong className="text-white">Do not light anything and do not touch any electric switch.</strong> If you can reach the cylinder safely, <strong className="text-white">turn the valve off clockwise</strong> or switch the regulator off, open doors and windows, and take everyone outside. If the smell does not fade or you cannot reach the valve, call <strong className="text-white">Rescue 1122</strong> from outside and say an LPG cylinder is leaking. Find the leak later with <strong className="text-white">soapy water, never a flame</strong>. A loose hose or regulator is the only thing to fix yourself; a leak from the valve or the cylinder goes back to the LPG supplier. If the seller refuses to help, OGRA&apos;s toll-free complaint number for the LPG sector is <strong className="text-white">0800-77733</strong>.</p>
+      </div>
+
+      <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
+          <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          Key Takeaways
+        </p>
+        <ul className="space-y-2.5">
+          {[
+            'A gas cylinder leak needs three things at once: no flame or spark, the valve closed if you can reach it safely, and fresh air',
+            'The UK Health and Safety Executive says LPG is heavier than air, so it sinks and can collect at floor level, in drains and in low spaces',
+            'Find a leak with soapy water brushed on the joints; Calor and Energy Safe Victoria both say never to search for a leak with a flame',
+            'The HSE says leaks can occur from valves and pipe connections, so check the valve, the regulator and the hose joints first',
+            'A cracked hose or a faulty regulator can be replaced; a leaking valve or cylinder must go back to the LPG company, not to a roadside repair shop',
+            'Rescue 1122 lists 1122 as its emergency number; OGRA lists 0800-77733 for public complaints about the LPG sector',
+            'Keep the receipt and the seller\'s name: without them, a complaint about a leaking cylinder is hard to follow up',
+          ].map((point) => (
+            <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
+              <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p>A gas cylinder leakage usually announces itself in one of three ways: a smell in the kitchen when nothing is cooking, a hissing sound near the regulator, or a flame that suddenly looks weak because gas is escaping before it reaches the burner. Each of them needs the same calm routine, and the first two minutes matter most.</p>
+
+      <p>Below: what to do, how to find the leak, what you may repair yourself, and who to call, using only numbers confirmed on official websites. If gas has already caught fire, follow our guide on <Link href="/what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">what to do if a gas cylinder catches fire at home</Link>.</p>
+
+      <p>Sources, checked on 23 December 2026: the UK Health and Safety Executive (HSE) guidance on small-scale LPG cylinders (via <a href="https://eastcambs.gov.uk/sites/default/files/2024-09/Small%20scale%20use%20of%20LPG%20cyclinders%20advice%20notes.pdf" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">East Cambridgeshire District Council</a>), the LPG supplier <a href="https://calor.co.uk/gas-bottles/advice/emergencies" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Calor</a> and <a href="https://www.calorgas.ie/calor-life/cylinder-tips-and-safety---2019" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Calor Ireland</a>, <a href="https://www.energysafe.vic.gov.au/know-the-drill" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Energy Safe Victoria</a> and the <a href="https://www.qld.gov.au/emergency/safety/home/gas/gas-safety" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Queensland Government</a>, plus <a href="https://www.rescue.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Rescue 1122</a> and <a href="https://www.ogra.org.pk/contact-us" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA&apos;s Contact Us page</a>. No guide can make gas risk-free.</p>
+
+      <h2>Gas Cylinder Leakage: What to Do in the First Two Minutes</h2>
+
+            <ol>
+        <li><strong>Stop every source of ignition.</strong> Do not strike a match, use a lighter, light the stove or smoke. The HSE and Queensland&apos;s gas safety page both say not to switch lights or electrical equipment on or off, because a switch can spark.</li>
+        <li><strong>Close the gas, if you can reach it safely.</strong> Turn the cylinder valve clockwise until it stops, or switch the regulator off. The HSE says to do this only if you can approach the cylinder safely.</li>
+        <li><strong>Let fresh air in.</strong> Open doors and windows. The HSE notes that LPG is heavier than air and sinks to the floor. Do not switch on an exhaust fan.</li>
+        <li><strong>Get everyone out.</strong> Children and elderly relatives first.</li>
+        <li><strong>Call for help from outside if the smell stays.</strong> If the valve will not close, the smell does not fade, or someone feels unwell, call <strong>1122</strong> from outside. Say an LPG cylinder is leaking and give the address and a landmark.</li>
+        <li><strong>Warn the neighbours.</strong> The HSE notes that LPG can flow along the ground and collect in drains and cellars.</li>
+        <li><strong>Wait before going back.</strong> Return only when the smell has gone, then find the leak with the soapy water test below.</li>
+      </ol>
+
+      <p>One thing not to do: do not carry a leaking cylinder through the house to get it out. Calor says to move a portable cylinder to a safe place only if possible; in most homes that means passing a stove or heater. If the valve is closed, leave the cylinder where it is.</p>
+
+      <h2>Signs Your Gas Cylinder Is Leaking</h2>
+
+      <p>Calor says leaks may be identified by smell, noise or frost at the source, by soapy water or by a gas detector. Common signs:</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">What you notice</th>
+              <th className="p-3 text-left font-bold">What it often means</th>
+              <th className="p-3 text-left font-bold">What to do</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['A strong smell of gas with everything switched off', 'Gas escaping at the valve, regulator or hose', 'Valve off if safe, ventilate, everyone out, then soapy water test'],
+              ['A hiss near the top of the cylinder', 'A larger leak, often at the valve or a loose regulator', 'Same as above; if it will not stop, call 1122 from outside'],
+              ['Frost or a cold, wet patch on the valve or hose joint', 'Gas escaping fast enough to chill the metal', 'Do not touch it bare-handed; liquid LPG can cause cold burns'],
+              ['A faint smell only when cooking', 'A small leak at the hose clip or stove connection', 'Switch off, then test the joints with soapy water'],
+            ].map(([see, meaning, act]) => (
+              <tr key={see} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{see}</td>
+                <td className="p-3 text-muted">{meaning}</td>
+                <td className="p-3 text-muted">{act}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>The HSE guidance says LPG has no smell of its own but will normally have an odour added to help detect leaks, so trust your nose. Calor Ireland puts it simply: &quot;If you suspect a leak, trust your nose.&quot; If anyone at home smells gas, act on it. For danger signs on the cylinder itself, see our guide to <Link href="/gas-cylinder-warning-signs-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder warning signs</Link>.</p>
+
+      <h2>How to Find a Gas Leak Safely: the Soapy Water Test</h2>
+
+      <p>Once the room has aired and the smell has gone, find exactly where the gas is escaping. Energy Safe Victoria and Calor both describe the same test, and both say never to search for a leak with a flame.</p>
+
+      <p>You need water with a few drops of dishwashing liquid, and a brush or spray bottle.</p>
+
+      <ol>
+        <li>Make sure every burner, the heater and the geyser are switched off, and that no flame is burning anywhere in the room.</li>
+        <li>Open the cylinder valve, so the hose and regulator are under pressure. If the smell comes back strongly as soon as you open it, close it again and treat the valve as the leak point.</li>
+        <li>Brush or spray the soapy water on each joint in turn: the valve outlet where the regulator fits, the regulator body, the hose end at the regulator, the full length of the hose, and the hose end at the stove.</li>
+        <li>Watch each joint closely. Energy Safe Victoria says bubbles will form if gas is escaping. A leak shows as bubbles that grow or keep forming; a few bubbles from the brush that pop and stop are not a leak.</li>
+        <li>If you see bubbles, close the valve at once and note exactly where they were.</li>
+      </ol>
+
+      <p>Do this test every time you change the cylinder or the hose, as Energy Safe Victoria advises. Our guide to <Link href="/how-to-safely-connect-lpg-cylinder-regulator-at-home" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">connecting an LPG regulator safely at home</Link> shows how to fit the regulator correctly in the first place.</p>
+
+      <h2>Where Is the Leak? A Quick Diagnosis Table</h2>
+
+      <p>Where the bubbles appear decides who fixes it:</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Leak point</th>
+              <th className="p-3 text-left font-bold">Likely cause</th>
+              <th className="p-3 text-left font-bold">Who fixes it</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Where the regulator clips or screws onto the valve', 'Regulator not seated properly, or a worn or missing sealing washer', 'You: switch off, refit the regulator, test again. If it still bubbles, return the cylinder'],
+              ['Hose end at the regulator or the stove', 'Loose or missing hose clip, or a hose pushed on too short', 'You: refit the hose fully and tighten the clip, then test again'],
+              ['Along the hose itself', 'Cracked, perished or chewed rubber', 'You: replace the hose. Never tape over a crack'],
+              ['The regulator body', 'A faulty regulator', 'Replace the regulator with one made for your cylinder type'],
+              ['Around the valve spindle or the valve body', 'A faulty cylinder valve', 'The LPG company only. Close the valve and return the cylinder'],
+              ['The cylinder wall, the base or a weld', 'A damaged or corroded cylinder', 'Stop using it. Return it to the LPG company'],
+            ].map(([point, cause, who]) => (
+              <tr key={point} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{point}</td>
+                <td className="p-3 text-muted">{cause}</td>
+                <td className="p-3 text-muted">{who}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Gas Cylinder Leakage Repair: What You Can and Cannot Fix</h2>
+
+      <h3>Repairs you can do yourself</h3>
+
+      <p>Parts between the valve outlet and the stove are household equipment:</p>
+
+      <ul>
+        <li><strong>Refitting the regulator.</strong> With the valve closed, refit it until it locks fully, then test again.</li>
+        <li><strong>Tightening or replacing hose clips.</strong> Push the hose fully onto the nozzle and tighten the clip. Energy Safe Victoria&apos;s advice after a failed test is to check the hose and make sure the connections are tight.</li>
+        <li><strong>Replacing the hose.</strong> Calor Ireland says to replace any cracked or frayed hose immediately, and Energy Safe Victoria says not to use a barbecue with a cracked or perished hose until the hose has been replaced. Buy a hose made for LPG. The HSE says hoses should be protected against damage and properly supported.</li>
+        <li><strong>Replacing the regulator.</strong> Calor Ireland says to always use regulators designed for your specific cylinder type.</li>
+      </ul>
+
+      <p>After any of these, open the valve and repeat the soapy water test before you light a burner. Energy Safe Victoria says that if bubbles still form after you have checked the hose and connections, the cylinder or hose may need replacing.</p>
+
+      <h3>Repairs you must not do</h3>
+
+      <ul>
+        <li><strong>Do not open, tighten, re-seal or replace the cylinder valve.</strong> The HSE says to let only trained, competent people work on an installation, and Queensland says only a licensed gasfitter can do gas work.</li>
+        <li><strong>Do not use tape, glue, soap or putty to seal a leak</strong> at the valve or on the cylinder.</li>
+        <li><strong>Do not hammer a stuck valve</strong> or use a long spanner to force it. The HSE notes that the valve at the top is the part of a cylinder most vulnerable to impact.</li>
+        <li><strong>Do not let a roadside shop &quot;fix&quot; the valve</strong> or transfer gas from your leaking cylinder into another one. Decanting gas from one cylinder to another is prohibited in Pakistan, as our guide on <Link href="/how-to-get-lpg-license-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how LPG sellers are licensed</Link> explains.</li>
+      </ul>
+
+      <h3>When to replace the valve or the whole cylinder</h3>
+
+      <p>Take the cylinder back, with the valve closed, if any of these is true:</p>
+
+      <ul>
+        <li>Bubbles appear at the valve spindle or valve body, even with the regulator removed and the valve closed.</li>
+        <li>The valve will not close fully.</li>
+        <li>The cylinder is dented, bulging, badly rusted, or has damage around the base or the neck. Energy Safe Victoria says not to use leaking, damaged or corroded cylinders.</li>
+        <li>The test date stamped on it is out of date. Energy Safe Victoria advises using only cylinders tested within the last 10 years; Pakistani cylinders carry their own markings, and our guide on <Link href="/how-to-check-lpg-cylinder-expiry-date-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to check an LPG cylinder&apos;s expiry date</Link> shows how to read them.</li>
+      </ul>
+
+      <p>Only the LPG company or manufacturer should replace a valve. For a household, the practical step is to exchange the cylinder.</p>
+
+      <h2>Gas Cylinder Leakage Complaint Number: Who to Call in Pakistan</h2>
+
+      <p>There is no single national helpline for LPG cylinder leaks. Every number below is from the organisation&apos;s own website, checked on 23 December 2026.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Situation</th>
+              <th className="p-3 text-left font-bold">Who to contact</th>
+              <th className="p-3 text-left font-bold">Number or route</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Leak you cannot stop, strong smell that will not clear, someone unwell, or fire', 'Rescue 1122 (or your local fire brigade where Rescue 1122 does not cover fires)', '1122, as listed on rescue.gov.pk'],
+              ['Leaking valve or cylinder, after the emergency is over', 'The LPG company or distributor that sold or filled the cylinder', 'The number on your receipt, the cylinder label or the company\'s own website'],
+              ['Seller refuses to replace a leaking cylinder, sells a substandard cylinder, or short-fills', 'OGRA (Oil and Gas Regulatory Authority)', 'Toll-free 0800-77733, Monday to Friday, 9 am to 5 pm, or the online complaint system at complaint.ogra.org.pk'],
+              ['Leak from a Sui gas pipe or meter (not a cylinder)', 'SNGPL or SSGC', '1199, shown on both companies\' official websites'],
+              ['A WAA composite cylinder', 'WAA Technologies Pvt Ltd', 'Phone +92 42 37815533 or WhatsApp +92 341 4999998, as listed on our contact page'],
+            ].map(([situation, who, how]) => (
+              <tr key={situation} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{situation}</td>
+                <td className="p-3 text-muted">{who}</td>
+                <td className="p-3 text-muted">{how}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Rescue 1122&apos;s website says it handles fires and hazardous material incidents. Where it does not provide fire cover, save your local fire brigade&apos;s number; we have not printed city numbers we could not confirm. For a faulty cylinder, the HSE says to call the LPG supplier: in Pakistan, the OGRA-licensed company named on the cylinder or the distributor that sold it. Our list of <Link href="/ogra-licensed-lpg-cylinder-manufacturers-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA-licensed LPG cylinder manufacturers</Link> helps you check who made it.</p>
+
+      <h3>OGRA if the seller will not help</h3>
+
+      <p>OGRA&apos;s Contact Us page lists <strong>0800-77733</strong> as its toll-free number for the general public for complaints about the CNG, LPG and oil sectors. Its hours are Monday to Friday, 9:00 am to 5:00 pm. You can also use OGRA&apos;s <a href="https://complaint.ogra.org.pk/complaint" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">online complaint system</a>, linked from its <a href="https://www.ogra.org.pk/lodge-complaints" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Lodge Complaints page</a>. The form asks for your CNIC, the company or dealer and copies of documents. OGRA is a regulator, not an emergency service. For the full process, see our <Link href="/ogra-lpg-price-complaint-number-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OGRA LPG complaint guide</Link>.</p>
+
+      <h3>1199 is for Sui gas, not LPG cylinders</h3>
+
+      <p>1199 is shown at the top of the official websites of <a href="https://www.sngpl.com.pk/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">SNGPL</a> and <a href="https://www.ssgc.com.pk/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">SSGC</a>, the companies that run the piped natural gas network. Use it for a Sui gas pipe or meter, not a cylinder.</p>
+
+      <h2>What to Prepare Before You Complain</h2>
+
+      <ul>
+        <li>The seller&apos;s name, shop address and phone number</li>
+        <li>The receipt or bill, with the date</li>
+        <li>A short video of the soapy water test showing where the bubbles form</li>
+        <li>Photos of any damage, rust or dents</li>
+        <li>Your CNIC, which OGRA&apos;s online form asks for</li>
+      </ul>
+
+      <p>Keep the cylinder closed, upright and outdoors in a shaded, ventilated place, as the HSE and Calor Ireland advise, until it is exchanged.</p>
+
+      <h2>Common Mistakes That Turn a Leak Into an Accident</h2>
+
+      <ul>
+        <li><strong>Checking for a leak with a matchstick or lighter</strong> instead of soapy water.</li>
+        <li><strong>Switching on the light or the exhaust fan</strong> to clear the smell.</li>
+        <li><strong>Laying the cylinder on its side.</strong> The HSE guidance says to keep cylinders upright and properly secured.</li>
+        <li><strong>Keeping the cylinder in a closed cabinet or under the stove</strong>, where leaking gas collects. See our guide to <Link href="/how-to-store-lpg-cylinder-safely-home-pakistan-ogra-rules" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">storing an LPG cylinder safely at home</Link>.</li>
+        <li><strong>Leaving the cylinder valve open when nobody is using the gas</strong>, so a slow leak can run for hours.</li>
+        <li><strong>Buying an unmarked cylinder or a refill from a decanting shop</strong>, with no company to return it to.</li>
+      </ul>
+
+      <h2>Gas Leak Prevention Checklist</h2>
+
+      <ul>
+        <li>Soapy water test on every joint after each cylinder or hose change, as Energy Safe Victoria advises, and whenever anyone smells gas.</li>
+        <li>Hose and regulator inspected regularly for wear and cracks, as Calor Ireland advises; a cracked or frayed hose replaced at once.</li>
+        <li>Cylinder valve closed at night and when you leave home for long.</li>
+        <li>Cylinder upright, in a ventilated place, away from the stove, heaters and electric sockets.</li>
+        <li>Test date on the cylinder checked; out-of-date cylinders returned.</li>
+        <li>1122 saved in every phone, plus your LPG supplier&apos;s number.</li>
+        <li>Everyone at home knows the valve closes clockwise.</li>
+      </ul>
+
+      <h2>Does a Composite Cylinder Leak Less?</h2>
+
+      <p>The HSE notes that leaks can occur from valves and pipe connections, and those parts need the same care on any cylinder, steel or composite. The body is where a composite cylinder differs. WAA Technologies Pvt Ltd, based in Gujranwala, Punjab, Pakistan, makes composite LPG cylinders certified to ISO 11119-3 and BS EN 14427:2022. As stated on our <Link href="/our-products-and-advantages" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">products page</Link>, the cylinders have no welded joints or seams, which minimises the risk of leakage, and every cylinder is hydrostatically pressure-tested and air-leak tested at the factory before dispatch.</p>
+
+      <p>This design does not replace the soapy water test or a sound hose and regulator. Our <Link href="/are-composite-lpg-cylinders-safe-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">composite cylinder safety guide</Link> explains the design. Buy directly on our <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">shop page</Link>, on WhatsApp at +92 341 4999998, or through an <Link href="/authorized-dealers" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">authorised dealer</Link>. <strong>Scam warning:</strong> do not send advance payments to social media sellers promising &quot;leak-proof&quot; or &quot;blast-proof&quot; cylinders, and check that any cylinder you buy carries the manufacturer&apos;s markings.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      {cylinderLeakFaqs.map(({ q, a }) => (
+        <div key={q}>
+          <h3>{q}</h3>
+          <p>{a}</p>
+        </div>
+      ))}
+    </>
+  ),
 
   /* ── ARTICLE: Gas Cylinder Price in Sialkot ── */
   'gas-cylinder-price-in-sialkot': (
@@ -600,7 +871,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <p>It usually starts small: a ring of flame around the regulator instead of the burner, or a hose catching behind a heater that has run all evening. In those first seconds most people freeze or make it worse: they throw water, drag the cylinder outside or blow at the flame.</p>
 
-      <p>This guide tells you what to do, in order, so you can decide in seconds whether to shut the gas off or get your family out, plus the right extinguisher, burn first aid and what to do afterwards. If you smell gas but nothing is burning, our <Link href="/lpg-gas-heater-safety-tips-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG gas heater safety guide</Link> has the leak routine, and our list of <Link href="/gas-cylinder-warning-signs-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder warning signs</Link> shows what to look for before a leak turns into a fire. To understand why a heated steel cylinder can burst, read <Link href="/why-lpg-cylinders-explode-pakistan-how-to-prevent" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">why LPG cylinders explode</Link>.</p>
+      <p>This guide tells you what to do, in order, so you can decide in seconds whether to shut the gas off or get your family out, plus the right extinguisher, burn first aid and what to do afterwards. If you smell gas but nothing is burning, follow our step-by-step guide on <Link href="/gas-cylinder-leakage-what-to-do-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">what to do about a gas cylinder leakage</Link>; our <Link href="/lpg-gas-heater-safety-tips-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG gas heater safety guide</Link> covers heaters, and our list of <Link href="/gas-cylinder-warning-signs-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder warning signs</Link> shows what to look for before a leak turns into a fire. To understand why a heated steel cylinder can burst, read <Link href="/why-lpg-cylinders-explode-pakistan-how-to-prevent" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">why LPG cylinders explode</Link>.</p>
 
       <p>The steps below were checked on 7 December 2026 against the emergency advice of the LPG supplier <a href="https://calor.co.uk/gas-bottles/advice/emergencies" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Calor</a>, the UK Health and Safety Executive&apos;s guidance on small-scale LPG cylinders (reproduced by <a href="https://eastcambs.gov.uk/sites/default/files/2024-09/Small%20scale%20use%20of%20LPG%20cyclinders%20advice%20notes.pdf" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">East Cambridgeshire District Council</a>), the caterers&apos; association <a href="https://www.ncass.org.uk/lpg-safety-in-the-spotlight-what-to-do-in-a-gas-emergency/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">NCASS</a>, a home safety guide published by <a href="https://www.onmanorama.com/food/features/2025/10/27/gas-leak-emergency-procedure.html" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Onmanorama</a>, the US workplace safety agency <a href="https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">OSHA</a> for extinguishers, and the <a href="https://www.nhs.uk/conditions/burns-and-scalds/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">NHS</a> for burns. Pakistani context comes from <a href="https://www.rescue.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Rescue 1122</a> and reporting in Daily Times, The Express Tribune and The News. Firefighters on the scene always have the final word.</p>
 
@@ -7481,6 +7752,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
 // ── Per-article word counts for JSON-LD ──────────────────────────────────────
 const wordCounts: Record<string, number> = {
+  'gas-cylinder-leakage-what-to-do-pakistan': 3160,
   'gas-cylinder-price-in-sialkot': 3072,
   'how-to-get-lpg-license-in-pakistan': 3123,
   'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': 3120,
@@ -7533,6 +7805,7 @@ const wordCounts: Record<string, number> = {
 
 // ── FAQPage schema data for People Also Ask / AI answer extraction ────────────
 const faqData: Record<string, { q: string; a: string }[]> = {
+  'gas-cylinder-leakage-what-to-do-pakistan': cylinderLeakFaqs,
   'gas-cylinder-price-in-sialkot': sialkotPriceFaqs,
   'how-to-get-lpg-license-in-pakistan': lpgLicenceFaqs,
   'what-to-do-if-gas-cylinder-catches-fire-at-home-pakistan': [
