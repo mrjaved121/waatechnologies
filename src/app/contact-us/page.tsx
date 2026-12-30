@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: 'What sizes are available?',
-    a: 'We currently offer 5 kg, 10 kg, and 12 kg composite LPG cylinders in multiple colours — Cerulean Blue, Tiger Orange, and Yellow.',
+    a: 'We make composite LPG cylinders in two sizes: 5 kg (Rs 8,000, blue) and 10 kg (Rs 11,000, in yellow, cerulean blue, tiger orange or traditional blue). Prices are manufacturer list prices checked on 30 December 2026.',
   },
   {
     q: 'How long is the lifespan of a WAA cylinder?',
