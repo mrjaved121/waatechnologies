@@ -5,7 +5,7 @@ import { Layers, Zap, Shield, Microscope, Cog, CheckCircle2 } from 'lucide-react
 export const metadata: Metadata = {
   title: 'Our Technology',
   description:
-    'Discover WAATechnologies\' proprietary composite cylinder winding technology. ISO 11119-3 and EN 14427-2022 certified filament winding process for non-blast LPG cylinders.',
+    'How WAA makes composite LPG cylinders: glass fibre wound over an HDPE liner, resin-cured and hydro-tested. Certified to ISO 11119-3 and EN 14427:2022.',
   alternates: { canonical: 'https://waatechnologies.com/our-technology' },
 };
 
@@ -96,7 +96,7 @@ export default function OurTechnologyPage() {
             <div className="flex flex-col gap-4">
               {[
                 { label: 'Weight', steel: 'Heavy — ~14 kg empty for a 10 kg cylinder', composite: 'Light — ~5.5 kg empty for a 10 kg (24 L) cylinder' },
-                { label: 'Blast Risk', steel: 'High — metallic shrapnel on failure', composite: 'Zero — non-blast, non-fragmentation' },
+                { label: 'Blast Risk', steel: 'High — metallic shrapnel on failure', composite: 'Designed to vent gas rather than burst, tested to EN 14427' },
                 { label: 'Corrosion', steel: 'Rusts over time', composite: 'Never corrodes — HDPE + fibreglass' },
                 { label: 'Lifespan', steel: '~10 years', composite: '20+ years, 12,000 cycles' },
                 { label: 'UV Resistance', steel: 'Degrades in sunlight', composite: 'HDPE UV-stabilised outer layer' },
