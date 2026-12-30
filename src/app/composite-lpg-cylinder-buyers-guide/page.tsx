@@ -6,7 +6,7 @@ import { ArrowRight, CheckCircle2 } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Composite LPG Cylinder Buyer\'s Guide for Pakistan',
   description:
-    'What a composite LPG cylinder is, how it differs from steel, sizes and prices in Pakistan, how to spot a genuine WAATechnologies cylinder, and where to buy, refill and exchange.',
+    'Composite LPG cylinder buyer\'s guide: how it differs from steel, sizes and prices in Pakistan, spotting a genuine WAA cylinder, and where to buy and refill.',
   alternates: { canonical: 'https://waatechnologies.com/composite-lpg-cylinder-buyers-guide' },
   openGraph: {
     title: 'Composite LPG Cylinder Buyer\'s Guide for Pakistan',
