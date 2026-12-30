@@ -114,6 +114,17 @@ const sialkotPriceFaqs: { q: string; a: string }[] = [
   { q: 'How do I know if a Sialkot gas shop is overcharging me?', a: 'Divide the price by the kilograms of gas and compare it with the latest PBS weekly figure for Sialkot, which was about Rs 480 to Rs 500 per kg in the week ended 10 December 2026. Ask the shop to weigh the cylinder in front of you and subtract the stamped empty weight. If you are overcharged, complain first to the LPG marketing company, then through OGRA\'s online complaint system.' },
 ];
 
+// FAQ for the LPG cylinder weight guide — shared by the visible FAQ section and the FAQPage schema
+const cylinderWeightFaqs: { q: string; a: string }[] = [
+  { q: 'What is the weight of an LPG cylinder in Pakistan with gas?', a: 'Add the gas to the empty weight. A WAA Technologies 10 kg composite cylinder weighs about 15.5 kg full (5.5 kg empty plus 10 kg of gas), and a WAA 5 kg cylinder about 8.5 kg. A steel cylinder of 10 kg capacity weighs about 24 kg full. For an 11.8 kg steel cylinder, add 11.8 kg to the tare weight stamped on its collar, because empty weights differ between makers.' },
+  { q: 'What is the weight of an empty 11.8 kg gas cylinder?', a: 'There is no single figure. Neither Parco Pearl Gas nor PSO publishes an empty weight for its 11.8 kg cylinder, and steel cylinders of one size can differ by a few kilograms between makers. The empty (tare) weight is stamped on the metal collar around the valve, often after the letters TW. Read it from your own cylinder, or ask the seller to weigh it empty before filling.' },
+  { q: 'How do I check if my gas cylinder is fully filled?', a: 'Weigh it after filling, with the regulator off, on a scale you have checked against a known weight. Subtract the tare weight stamped on the cylinder. The result should equal the size you paid for, such as 11.8 kg or 10 kg. Do this at the shop or at the door before you pay; PSO says it takes no complaints once delivery is complete.' },
+  { q: 'What does TW mean on a gas cylinder?', a: 'TW stands for tare weight: the weight of the empty cylinder with its valve and other fixed parts, without any gas. It is usually stamped into the collar or neck ring. Subtract it from the scale reading to find how much gas is inside. If the stamp is worn or painted over, ask the seller to weigh the cylinder empty in front of you.' },
+  { q: 'How can I tell how much gas is left in my cylinder?', a: 'Weigh the cylinder with the valve closed and the regulator removed, then subtract the tare weight. A WAA 10 kg cylinder reading 10.5 kg has about 5 kg left, roughly half. Weighing on the same day each week also shows how much gas your home uses. WAA composite cylinders are translucent, so you can also see the LPG level against the light.' },
+  { q: 'Is a composite cylinder lighter than a steel one?', a: 'Yes. According to WAA Technologies\' technology page, a steel cylinder of 10 kg capacity weighs about 14 kg empty and a WAA composite cylinder of the same capacity about 5.5 kg. Full, that is about 24 kg against about 15.5 kg. Both hold the same 10 kg of gas, so a refill costs the same per kg; the difference is what you carry.' },
+  { q: 'Where can I complain about an underweight LPG cylinder?', a: 'First show the seller your scale reading and the tare weight. If that fails, contact the LPG company named on the cylinder, then OGRA on its toll-free number 0800-77733, Monday to Friday, 9 am to 5 pm, or its online complaint portal. Under the LPG Rules 2001, LPG must be measured on a correct meter or weighbridge, and measurement disputes go to OGRA.' },
+];
+
 // FAQ for the gas cylinder leakage guide — shared by the visible FAQ section and the FAQPage schema
 const cylinderLeakFaqs: { q: string; a: string }[] = [
   { q: 'What should I do first if my gas cylinder is leaking?', a: 'Do not light anything and do not switch any light, fan or appliance on or off. If you can reach the cylinder safely, turn its valve off clockwise or switch the regulator off. Open doors and windows, get everyone outside and keep the cylinder upright. If the smell does not fade, or you cannot reach the valve, call Rescue 1122 from outside and tell them an LPG cylinder is leaking.' },
@@ -125,6 +136,279 @@ const cylinderLeakFaqs: { q: string; a: string }[] = [
 ];
 
 const articleContent: Record<string, React.ReactNode> = {
+
+  /* ── ARTICLE: LPG Cylinder Weight in Pakistan, With and Without Gas ── */
+  'lpg-cylinder-weight-in-pakistan': (
+    <>
+      <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
+        <p className="font-black text-white text-base mb-1">Quick Answer</p>
+        <p className="text-green-100 text-sm leading-relaxed">How much does an LPG cylinder weigh in Pakistan, with and without gas? The size on the cylinder (<strong className="text-white">5, 10, 11.8, 15 or 45.4 kg</strong>) is the gas inside. The weight <strong className="text-white">without gas</strong> is the empty or tare weight, stamped on the cylinder, often as &quot;TW&quot;. The weight <strong className="text-white">with gas</strong> is tare weight plus gas weight. A WAA 10 kg composite cylinder weighs about <strong className="text-white">5.5 kg empty and 15.5 kg full</strong>; a WAA 5 kg about 3.5 kg empty and 8.5 kg full. A steel cylinder of the same 10 kg capacity weighs about 14 kg empty, about 24 kg full. Steel 11.8 kg cylinders vary by maker, so read the tare weight on yours and weigh every refill.</p>
+      </div>
+
+      <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
+        <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
+          <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          Key Takeaways
+        </p>
+        <ul className="space-y-2.5">
+          {[
+            'WAA composite cylinders: about 3.5 kg empty (5 kg size) and about 5.5 kg empty (10 kg size), so about 8.5 kg and 15.5 kg full',
+            'Tare weights of steel cylinders differ between makers and even between cylinders of the same size, so use the number stamped on your own cylinder',
+            'The LPG Rules 2001 say LPG supplied to a consumer must be measured by a correct meter or weighbridge (rule 19), and breaches can be fined up to Rs 500,000 (rule 29)',
+            'At PPGL\'s listed refill price of Rs 5,350 for 11.8 kg (checked 30 December 2026), every kilogram missing from a fill costs you about Rs 453',
+            'Weigh the cylinder at the shop or the door, before you pay; PSO says it takes no complaints once delivery is complete',
+            'OGRA takes LPG complaints on its toll-free number 0800-77733 (Monday to Friday, 9 am to 5 pm) and its online complaint portal',
+          ].map((point) => (
+            <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
+              <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p>Most people only think about their LPG cylinder&apos;s weight when they carry it upstairs or when it runs out too soon. The second is the expensive one. A cylinder that comes back from the shop a kilogram light looks exactly like a full one. The only way to know is a scale and two numbers, the tare weight and the gas weight.</p>
+
+      <p>This guide gives the weight of each common cylinder size with and without gas, shows where the empty weight is written, and walks you through checking a refill in under two minutes. It does not repeat which size to buy; our guide to <Link href="/lpg-cylinder-sizes-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG cylinder sizes in Pakistan</Link> covers that. If you are choosing between materials, see our <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">steel vs composite LPG cylinder comparison</Link>.</p>
+
+      <p>Sources checked on 30 December 2026: the <a href="https://www.ogra.org.pk/download/3571" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG (Production and Distribution) Rules, 2001</a> on OGRA&apos;s website, OGRA&apos;s <a href="https://www.ogra.org.pk/contact-us" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Contact Us page</a>, Parco Pearl Gas&apos;s <a href="https://eshop.ppgl.com.pk/products/11-8kg-gas-cylinder" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">11.8 kg cylinder page</a>, PSO&apos;s <a href="https://psopk.com/en/fuels/gaseous-fuels/order-form-lpg" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG order form</a>, a <a href="https://profit.pakistantoday.com.pk/2021/03/19/ogra-warns-lpg-profiteers-of-stern-action" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Profit report of OGRA&apos;s advice on weighing</a>, and two foreign references on tare weight: <a href="https://elgas.com.au/elgas-knowledge-hub/residential-lpg/8-5kg-gas-bottle-weight-full-45kg-weigh-full" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Elgas</a> (Australia) and a <a href="https://www.nist.gov/publications/2022-ncwm-nist-national-survey-20-lb-lpg-propane-cylinders" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">NIST cylinder survey</a> (United States). WAA weights come from our own product specifications.</p>
+
+      <h2>LPG Cylinder Weight in Pakistan With and Without Gas</h2>
+
+      <p>Every cylinder has three weights. The <strong>gas weight</strong> is the size printed on it. The <strong>tare weight</strong> is the cylinder alone, with its valve, and no gas. The <strong>full (gross) weight</strong> is the two added together. The table gives the figures that have been published; where no maker publishes a figure, it shows how to work it out from your own cylinder.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Cylinder</th>
+              <th className="p-3 text-left font-bold">Gas inside</th>
+              <th className="p-3 text-left font-bold">Weight without gas (tare)</th>
+              <th className="p-3 text-left font-bold">Weight with gas (full)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['WAA 5 kg composite', '5 kg', 'About 3.5 kg', 'About 8.5 kg'],
+              ['WAA 10 kg composite', '10 kg', 'About 5.5 kg', 'About 15.5 kg'],
+              ['Steel cylinder, 10 kg capacity', '10 kg', 'About 14 kg (WAA technology page comparison)', 'About 24 kg'],
+              ['Steel 11.8 kg domestic', '11.8 kg', 'Stamped on the cylinder; varies by maker', 'Stamped tare + 11.8 kg'],
+              ['15 kg domestic', '15 kg', 'Stamped on the cylinder', 'Stamped tare + 15 kg'],
+              ['45.4 kg commercial', '45.4 kg', 'Stamped on the cylinder', 'Stamped tare + 45.4 kg'],
+            ].map(([cyl, gas, tare, full]) => (
+              <tr key={cyl} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{cyl}</td>
+                <td className="p-3 text-muted">{gas}</td>
+                <td className="p-3 text-muted">{tare}</td>
+                <td className="p-3 text-muted">{full}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Why no single figure for the 11.8 kg steel cylinder? Neither Parco Pearl Gas&apos;s 11.8 kg page nor PSO&apos;s order form publishes an empty weight, and cylinders are made by several factories to different wall thicknesses. Elgas, an Australian LPG supplier, says plainly that &quot;not all tare weights are equal, even if it is the same size gas bottle&quot;, and gives a range of 7.8 to 10.4 kg for its own 9 kg steel bottles. A spread of more than 2.5 kg within one size is why a number copied from the internet is useless for checking your refill. The number stamped on your cylinder is the one that counts.</p>
+
+      <h2>What Is Tare Weight and Where Is It Written?</h2>
+
+      <p>Tare weight is the weight of the empty cylinder together with the parts permanently fixed to it, mainly the valve. On steel cylinders it is usually stamped into the metal collar or neck ring around the valve, often after the letters <strong>TW</strong> or the words &quot;tare weight&quot;, as Elgas describes. You will often find the test date and the maker&apos;s marks on the same collar; our guide on <Link href="/how-to-check-lpg-cylinder-expiry-date-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to check an LPG cylinder&apos;s expiry date</Link> explains those markings.</p>
+
+      <p>OGRA expects the number to be readable. In March 2021, according to <a href="https://profit.pakistantoday.com.pk/2021/03/19/ogra-warns-lpg-profiteers-of-stern-action" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Profit</a>, OGRA directed LPG companies and distributors to keep accurate weighing scales and to make sure cylinder markings are &quot;clearly readable&quot;, and its spokesman advised consumers to check the quantity as the total weight of the filled cylinder minus the empty weight &quot;as is mentioned on each cylinder&quot;.</p>
+
+      <h3>When the tare weight cannot be trusted</h3>
+
+      <p>The stamped figure was right when the cylinder was made. Years of use can change it: rust eats steel away, layers of paint add weight, and a replaced valve may weigh more or less than the original. A large United States survey by NIST found that only 32.0% of used 20 lb propane cylinders, and 44.3% of new ones, met the tare weight requirements in force at the time. That is a US finding, not a Pakistani one, but it shows that stamped and real tare weights can drift apart.</p>
+
+      <ul>
+        <li><strong>Stamp worn, painted over or missing:</strong> ask the seller to weigh the cylinder empty before filling, in front of you, and write the figure on your receipt.</li>
+        <li><strong>Heavy rust or dents:</strong> do not just adjust the numbers. A badly corroded cylinder should go back to the LPG company for inspection.</li>
+      </ul>
+
+      <h2>How to Work Out LPG Cylinder Weight With Gas in kg</h2>
+
+      <p>The arithmetic is one line:</p>
+
+      <p><strong>Weight with gas = tare weight + gas size.</strong> &nbsp; <strong>Gas inside = scale reading − tare weight.</strong></p>
+
+      <p>Three worked examples, using figures from the table:</p>
+
+      <ol>
+        <li><strong>WAA 10 kg composite, full.</strong> 5.5 kg tare + 10 kg gas = about 15.5 kg on the scale.</li>
+        <li><strong>WAA 5 kg composite, full.</strong> 3.5 kg tare + 5 kg gas = about 8.5 kg on the scale.</li>
+        <li><strong>An 11.8 kg steel cylinder stamped with a tare weight of, say, 15 kg</strong> (an example only; read your own). 15 kg + 11.8 kg = 26.8 kg when full. If your scale shows 25.8 kg, about 1 kg of gas is missing.</li>
+      </ol>
+
+      <h2>How to Check a Refill Is Full: Step by Step</h2>
+
+      <p>What to prepare: a digital scale that reads to 0.1 kg (a bathroom scale will do for a 5 or 10 kg cylinder; a luggage or platform scale is easier for heavier ones), your phone camera, and your receipt.</p>
+
+      <ol>
+        <li><strong>Read the tare weight on your cylinder</strong> and write it in your phone. Do this once, at home.</li>
+        <li><strong>Check your scale.</strong> Weigh something whose weight you know, such as a sealed 5 kg bag of flour or a 1.5 litre bottle of water (about 1.5 kg), so you know your scale is not off.</li>
+        <li><strong>Close the valve and fit the safety cap</strong> before the cylinder is moved.</li>
+        <li><strong>Watch the shop or plant scale.</strong> Ask for the cylinder to be weighed on the counter scale after filling, with nothing else on the platform and no hand resting on the cylinder.</li>
+        <li><strong>Subtract.</strong> Scale reading minus tare weight should equal the size you paid for: 5, 10, 11.8, 15 or 45.4 kg.</li>
+        <li><strong>Photograph the display</strong> with the cylinder on it, and keep the receipt with the date and the weight sold.</li>
+        <li><strong>Do a leak check</strong> with soapy water on the valve once the regulator is fitted; a cylinder that loses gas will soon read light. Our <Link href="/gas-cylinder-leakage-what-to-do-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">gas cylinder leakage guide</Link> shows the test.</li>
+        <li><strong>For home delivery, weigh at the door.</strong> PSO&apos;s order form says the customer must check the cylinder is in good condition and that once delivery is complete it will not take complaints, replace cylinders or accept returns. Weigh it before the rider leaves.</li>
+        <li><strong>If it is short, say so politely and show the numbers.</strong> Ask for a top-up from the company&apos;s own filling point or a refund for the missing kilograms. Do not accept a top-up poured from another cylinder at the shop.</li>
+      </ol>
+
+      <h2>How to Find Out How Much Gas Is Left</h2>
+
+      <p>The same scale tells you when to order the next refill. Weigh the cylinder with the valve closed and the regulator removed, then subtract the tare weight. If a 10 kg WAA cylinder reads 9.5 kg, about 4 kg of gas is left (9.5 − 5.5), which is roughly 40% of a full fill.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Scale reading (WAA 10 kg)</th>
+              <th className="p-3 text-left font-bold">Gas left</th>
+              <th className="p-3 text-left font-bold">Roughly</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['15.5 kg', '10 kg', 'Full'],
+              ['13 kg', '7.5 kg', 'Three quarters'],
+              ['10.5 kg', '5 kg', 'Half'],
+              ['8 kg', '2.5 kg', 'A quarter: order a refill'],
+              ['5.5 kg', 'None', 'Empty'],
+            ].map(([reading, left, rough]) => (
+              <tr key={reading} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{reading}</td>
+                <td className="p-3 text-muted">{left}</td>
+                <td className="p-3 text-muted">{rough}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>Do the same with a steel cylinder using its stamped tare weight. If you weigh on the same day each week, the drop also tells you how much gas your home uses, which is the figure you need to decide whether to change size. A WAA composite cylinder adds a shortcut: as our <Link href="/our-products-and-advantages" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">products page</Link> states, its translucent body lets you see the LPG level against the light, so you can check without lifting it. The scale is still the way to check a refill.</p>
+
+      <h2>What a Short Fill Costs You</h2>
+
+      <p>A missing kilogram is easy to miss and adds up fast. Parco Pearl Gas&apos;s online shop listed an 11.8 kg refill at <strong>Rs 5,350</strong> when we checked on 30 December 2026, plus service and platform charges at checkout. That is about Rs 453 per kg of gas (5,350 ÷ 11.8). Prices change, so use your own seller&apos;s rate in the same sum.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">Gas missing per refill</th>
+              <th className="p-3 text-left font-bold">Lost per refill (at about Rs 453/kg)</th>
+              <th className="p-3 text-left font-bold">Lost over 12 refills</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['0.5 kg', 'About Rs 227', 'About Rs 2,720'],
+              ['1 kg', 'About Rs 453', 'About Rs 5,440'],
+              ['2 kg', 'About Rs 907', 'About Rs 10,880'],
+            ].map(([missing, per, year]) => (
+              <tr key={missing} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{missing}</td>
+                <td className="p-3 text-muted">{per}</td>
+                <td className="p-3 text-muted">{year}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>A family short-filled by 1 kg every month loses roughly the price of one whole refill a year. Weighing takes two minutes.</p>
+
+      <h2>Steel vs Composite: Empty Weight Compared</h2>
+
+      <p>For the same 10 kg of gas, the cylinder you carry weighs very different amounts. According to our <Link href="/our-technology" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">technology page</Link>, a steel cylinder of that capacity weighs about 14 kg empty and a WAA composite cylinder about 5.5 kg.</p>
+
+      <div className="not-prose overflow-x-auto mb-6">
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-green-700 text-white">
+              <th className="p-3 text-left font-bold">10 kg capacity</th>
+              <th className="p-3 text-left font-bold">Empty</th>
+              <th className="p-3 text-left font-bold">Full</th>
+              <th className="p-3 text-left font-bold">Share of the load that is cylinder</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ['Steel', 'About 14 kg', 'About 24 kg', 'About 58%'],
+              ['WAA composite', 'About 5.5 kg', 'About 15.5 kg', 'About 35%'],
+            ].map(([type, empty, full, share]) => (
+              <tr key={type} className="border-b border-line even:bg-tint">
+                <td className="p-3 font-semibold text-ink">{type}</td>
+                <td className="p-3 text-muted">{empty}</td>
+                <td className="p-3 text-muted">{full}</td>
+                <td className="p-3 text-muted">{share}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>With steel, more than half of what you lift is metal. That matters most for an elderly person, a flat on the third floor, or a restaurant worker swapping cylinders several times a day. The lighter cylinder does not hold more gas: a refill costs the same per kg either way. WAA Technologies Pvt Ltd, based in Gujranwala, Punjab, Pakistan, makes its 5 kg and 10 kg composite cylinders to ISO 11119-3 and BS EN 14427:2022; our comparison of <Link href="/5kg-vs-10kg-composite-lpg-cylinder" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">5 kg vs 10 kg composite cylinders</Link> helps you pick between the two.</p>
+
+      <h2>What the Rules Say About Weight, and Where to Complain</h2>
+
+      <p>The <a href="https://www.ogra.org.pk/download/3571" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG (Production and Distribution) Rules, 2001</a>, as published by OGRA with amendments up to October 2017, cover this directly:</p>
+
+      <ul>
+        <li><strong>Rule 19 (Measurement):</strong> the quantity of LPG supplied to a consumer &quot;shall be ascertained by means of a correct meter or weighbridge&quot;, and OGRA or its authorised person may check the correctness of meters, weighbridges and containers.</li>
+        <li><strong>Rule 21 (Disputes):</strong> disputes over measurement, rates and charges of a licensee are referred to OGRA, whose decision is final.</li>
+        <li><strong>Rule 29 (Penalty):</strong> a breach of the rules can be punished with a fine of up to Rs 500,000 for every breach.</li>
+      </ul>
+
+      <p>Local administrations act on weight complaints too. In July 2026, <a href="https://www.urdupoint.com/en/pakistan/dera-admin-launches-crackdown-on-lpg-violatio-2227860.html" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">UrduPoint reported</a> that the Dera Ismail Khan district administration inspected LPG plants and shops after public complaints of underweight cylinders, to make sure 11.8 kg domestic cylinders reach consumers in full.</p>
+
+      <h3>Who to contact, in order</h3>
+
+      <ol>
+        <li><strong>The seller, on the spot</strong>, with your scale reading and the tare weight.</li>
+        <li><strong>The LPG company</strong> whose name is on the cylinder. PSO lists 021-111 111 776 on its order form.</li>
+        <li><strong>OGRA:</strong> toll-free <strong>0800-77733</strong> for CNG, LPG and oil complaints, Monday to Friday, 9:00 am to 5:00 pm, according to its <a href="https://www.ogra.org.pk/contact-us" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Contact Us page</a>, or the <a href="https://complaint.ogra.org.pk/complaint" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">online complaint portal</a>.</li>
+        <li><strong>Your district administration</strong> (the Assistant Commissioner&apos;s office) if a shop keeps selling short.</li>
+      </ol>
+
+      <p>Prepare the seller&apos;s name and address, the date, the price paid, the weight sold, the tare weight and a photo of the scale. Complaining is free; you do not need an agent.</p>
+
+      <h2>Common Mistakes When Weighing a Cylinder</h2>
+
+      <ul>
+        <li><strong>Forgetting the regulator.</strong> Weighing with the regulator or hose still attached adds their weight. Take them off, or weigh them once and subtract.</li>
+        <li><strong>Using a figure from the internet</strong> instead of the tare weight stamped on your cylinder.</li>
+        <li><strong>Weighing on a soft surface.</strong> A carpet or uneven floor gives a wrong reading; use a hard, flat floor.</li>
+        <li><strong>Checking after the rider has left.</strong> Weigh at the door; PSO says it accepts no complaints after delivery.</li>
+        <li><strong>Laying the cylinder on its side</strong> to fit it on the scale. Keep it upright.</li>
+        <li><strong>Accepting a &quot;top-up&quot; poured from another cylinder.</strong> Decanting at a shop is dangerous; our <Link href="/lpg-cylinder-sizes-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">cylinder sizes guide</Link> explains the rule against it.</li>
+      </ul>
+
+      <h2>Refill Weight Checklist</h2>
+
+      <ul>
+        <li>Tare weight read from the collar and saved in your phone</li>
+        <li>Scale checked against a known weight</li>
+        <li>Regulator and hose removed before weighing</li>
+        <li>Scale reading minus tare equals the size you paid for</li>
+        <li>Photo of the scale display and the receipt kept</li>
+        <li>Valve, body and test date checked for damage and expiry</li>
+        <li>Soapy water leak test done after connecting</li>
+        <li>OGRA 0800-77733 saved in case the seller will not put it right</li>
+      </ul>
+
+      <p>If you are moving to a lighter cylinder, you can order WAA composite cylinders on our <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">shop page</Link> or through an <Link href="/authorized-dealers" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">authorised dealer</Link>, directly, with no middleman.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      {cylinderWeightFaqs.map(({ q, a }) => (
+        <div key={q}>
+          <h3>{q}</h3>
+          <p>{a}</p>
+        </div>
+      ))}
+    </>
+  ),
 
   /* ── ARTICLE: Gas Cylinder Leakage — What to Do, Repair and Complaint Number ── */
   'gas-cylinder-leakage-what-to-do-pakistan': (
@@ -1153,7 +1437,7 @@ const articleContent: Record<string, React.ReactNode> = {
         <li><strong>Water capacity.</strong> The internal volume in litres, used by engineers and filling plants. A WAA 10 kg cylinder is 24 litres and a 5 kg cylinder is 12 litres. LPG is lighter than water, and space must be left for the liquid to expand, which is why a 24-litre cylinder holds 10 kg of gas, not 24 kg.</li>
       </ul>
 
-      <p>So a full cylinder weighs the tare weight plus the gas. A full WAA 10 kg cylinder is therefore roughly 15.5 kg on the scale, and a full WAA 5 kg cylinder roughly 8.5 kg. If the scale shows less than tare plus gas after a refill, you did not get a full fill.</p>
+      <p>So a full cylinder weighs the tare weight plus the gas. A full WAA 10 kg cylinder is therefore roughly 15.5 kg on the scale, and a full WAA 5 kg cylinder roughly 8.5 kg. If the scale shows less than tare plus gas after a refill, you did not get a full fill. Our guide to <Link href="/lpg-cylinder-weight-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG cylinder weight with and without gas</Link> shows where the tare weight is stamped and how to check a refill step by step.</p>
 
       <h2>How to Choose and Buy the Right Size — Step by Step</h2>
 
@@ -7752,6 +8036,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
 // ── Per-article word counts for JSON-LD ──────────────────────────────────────
 const wordCounts: Record<string, number> = {
+  'lpg-cylinder-weight-in-pakistan': 2962,
   'gas-cylinder-leakage-what-to-do-pakistan': 3160,
   'gas-cylinder-price-in-sialkot': 3072,
   'how-to-get-lpg-license-in-pakistan': 3123,
@@ -7805,6 +8090,7 @@ const wordCounts: Record<string, number> = {
 
 // ── FAQPage schema data for People Also Ask / AI answer extraction ────────────
 const faqData: Record<string, { q: string; a: string }[]> = {
+  'lpg-cylinder-weight-in-pakistan': cylinderWeightFaqs,
   'gas-cylinder-leakage-what-to-do-pakistan': cylinderLeakFaqs,
   'gas-cylinder-price-in-sialkot': sialkotPriceFaqs,
   'how-to-get-lpg-license-in-pakistan': lpgLicenceFaqs,

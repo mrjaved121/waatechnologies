@@ -14,5 +14,5 @@ Rules for every item (owner, 20 Dec 2026, the same on all his websites):
 
 ## Queue
 - [x] gas cylinder leakage: what to do, repair and complaint number (est. KD under 15). Also: gas cylinder leakage complaint number, gas cylinder leakage repair. Immediate steps, how to find a leak safely, who to call (only numbers from official pages opened in the run), when to replace the valve or the cylinder. Link the 7 Dec cylinder fire post; do not repeat it.
-- [ ] lpg cylinder weight in pakistan, with and without gas (est. KD under 10). Also: lpg cylinder weight with gas in kg. Tare weight marking, full weight by size, how to check you got the full fill on a scale, steel vs composite empty weight (WAA weights only from WAA's own product pages). Link lpg-cylinder-sizes-in-pakistan; do not repeat it.
+- [x] lpg cylinder weight in pakistan, with and without gas (est. KD under 10). Also: lpg cylinder weight with gas in kg. Tare weight marking, full weight by size, how to check you got the full fill on a scale, steel vs composite empty weight (WAA weights only from WAA's own product pages). Link lpg-cylinder-sizes-in-pakistan; do not repeat it.
 - [ ] lpg gas price in faisalabad today (est. KD under 10). Also: lpg cylinder price in faisalabad. The same approach as the Sialkot post, with that month's OGRA notification; link gas-cylinder-price-in-sialkot.

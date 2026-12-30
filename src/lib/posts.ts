@@ -43,6 +43,20 @@ export function metaDescriptionFor(post: Post): string {
 const allPostsRaw: Post[] = [
   // ── BLOG POSTS ──────────────────────────────────────────────────────────────
 
+  // ── Buying Guide ─────────────────────────────────────────────────────────────
+  {
+    slug: 'lpg-cylinder-weight-in-pakistan',
+    title: 'LPG Cylinder Weight in Pakistan — With and Without Gas, Tare Weight and How to Check a Full Fill',
+    seoTitle: 'LPG Cylinder Weight in Pakistan: With and Without Gas',
+    metaDescription: 'LPG cylinder weight in Pakistan with and without gas: tare weights, full weights by size, where TW is stamped and how to check a refill is full on a scale.',
+    date: 'Dec 30, 2026',
+    category: 'WAATechCylinders',
+    type: 'blog',
+    readingTime: '15 min read',
+    tags: ['lpg-cylinder-weight-in-pakistan', 'lpg-cylinder-weight-with-gas', 'lpg-cylinder-tare-weight', 'gas-cylinder-weight-check', 'lpg-buying-guide-pakistan', 'composite-lpg-cylinders', 'waa-technologies'],
+    excerpt: 'LPG cylinder weight in Pakistan with and without gas: empty (tare) and full weights for 5, 10, 11.8, 15 and 45.4 kg cylinders, where the TW figure is stamped, how to check on a scale that a refill is full, what a short fill costs and where to complain.',
+  },
+
   // ── Safety ───────────────────────────────────────────────────────────────────
   {
     slug: 'gas-cylinder-leakage-what-to-do-pakistan',
