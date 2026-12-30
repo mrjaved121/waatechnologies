@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { allPosts, isTagPage, postsForTag } from '@/lib/posts';
+import { PRICES_CHECKED_ISO } from '@/lib/products';
 
 // Built once into a static file (the site is a static export).
 export const dynamic = 'force-static';
@@ -27,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/composite-lpg-cylinder-buyers-guide`,  lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/authorized-dealers`,                 lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/waa-tech-stores`,                    lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${base}/shop`,                               lastModified: now, changeFrequency: 'weekly',  priority: 0.9 },
+    { url: `${base}/shop`,                               lastModified: new Date(PRICES_CHECKED_ISO), changeFrequency: 'weekly',  priority: 0.9 },
     { url: `${base}/blog`,                               lastModified: now, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${base}/category/casestudies`,               lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/category/waatechcylinders`,          lastModified: now, changeFrequency: 'weekly',  priority: 0.65 },
@@ -92,7 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticPages,
     ...productSlugs.map((slug) => ({
       url: `${base}/product/${slug}`,
-      lastModified: now,
+      lastModified: new Date(PRICES_CHECKED_ISO),
       changeFrequency: 'monthly' as const,
       priority: 0.85,
     })),
@@ -100,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${base}/${post.slug}`,
       // Real publish date, not build time — an always-"now" lastModified gives
       // Google no genuine freshness signal and gets discounted over time.
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.updated ?? post.date),
       changeFrequency: 'monthly' as const,
       priority: post.type === 'case-study' ? 0.7 : deepBlogSlugs.has(post.slug) ? 0.95 : 0.75,
     })),
