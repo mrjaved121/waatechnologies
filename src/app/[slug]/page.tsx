@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: 'WAATechnologies',
       locale: 'en_PK',
       publishedTime: new Date(post.date).toISOString(),
-      modifiedTime: new Date(post.date).toISOString(),
+      modifiedTime: new Date(post.updated ?? post.date).toISOString(),
       authors: ['WAATechnologies Pvt Ltd'],
       tags: post.tags,
       // images intentionally omitted: opengraph-image.tsx in this segment generates
@@ -3010,6 +3010,10 @@ const articleContent: Record<string, React.ReactNode> = {
   /* ── ARTICLE: LPG Price in Pakistan November 2026 ── */
   'lpg-price-pakistan-november-2026-ogra': (
     <>
+      <div className="not-prose bg-amber-50 border-l-4 border-amber-500 rounded-r-2xl p-5 mb-6">
+        <p className="font-black text-ink text-base mb-1">Update, 30 December 2026: OGRA no longer sets a consumer price</p>
+        <p className="text-ink text-sm leading-relaxed">November 2026 was the last month in which OGRA fixed a maximum consumer price for LPG. Under the government&apos;s revised LPG pricing policy, OGRA&apos;s notification for December 2026 set only the <strong>producer price, Rs 211,964 per tonne</strong>, effective 1 December 2026; the consumer price is now set by PSO and SSGC for their own sales and by other marketing companies for theirs (<a href="https://en.dailypakistan.com.pk/?p=352024" target="_blank" rel="noopener noreferrer" className="text-green-700 underline">Daily Pakistan report</a>). The November figures below remain correct for November. For what a cylinder and its first fill cost now, see the <Link href="/composite-lpg-cylinder-price-pakistan-2025" className="text-green-700 underline">composite cylinder price guide</Link>.</p>
+      </div>
       <div className="not-prose bg-brand text-white rounded-2xl p-5 mb-8">
         <p className="font-black text-white text-base mb-1">Quick Answer</p>
         <p className="text-green-100 text-sm leading-relaxed">What is the LPG price in Pakistan in November 2026? OGRA has set the maximum LPG consumer price at <strong className="text-white">Rs&nbsp;294.08 per kg</strong> and <strong className="text-white">Rs&nbsp;3,470.09 for an 11.8 kg domestic cylinder</strong>, effective from 1 November 2026. That is <strong className="text-white">Rs&nbsp;14.74 per kg</strong> and <strong className="text-white">Rs&nbsp;173.86 per 11.8 kg cylinder</strong> more than October 2026 (Rs&nbsp;279.34 per kg). The notified figure is a ceiling for the whole supply chain, so no producer, marketer or distributor may legally charge more, although they may charge less.</p>
@@ -3427,11 +3431,11 @@ const articleContent: Record<string, React.ReactNode> = {
             {[
               ['Non-Blast Certified', '✅ Yes (ISO 11119-3)', '❌ No', '❌ No', '❌ No'],
               ['Corrosion', '✅ Cannot corrode', '⚠️ Rusts', '⚠️ Rusts', '⚠️ Rusts'],
-              ['Weight (10kg filled)', '✅ ~18–20 kg', '❌ ~28–32 kg', '❌ ~28–32 kg', '❌ ~28–32 kg'],
+              ['Weight (10kg filled)', '✅ ~15.5 kg', '❌ ~24 kg', '❌ ~24 kg', '❌ ~24 kg'],
               ['Gas Level Visible', '✅ Translucent body', '❌ Opaque', '❌ Opaque', '❌ Opaque'],
               ['Service Life', '✅ 20+ years', '⚠️ 8–12 years', '⚠️ 8–12 years', '⚠️ 8–12 years'],
               ['Hydrotest Required', '✅ No (ISO rated)', '⚠️ Every 5 years', '⚠️ Every 5 years', '⚠️ Every 5 years'],
-              ['Upfront Price (10kg)', '⚠️ Rs. 9,000–12,000', '✅ Rs. 3,000–5,000', '✅ Rs. 3,500–5,500', '✅ Rs. 2,500–4,500'],
+              ['Upfront Price (10kg)', '⚠️ Rs 11,000 (WAA list price)', '✅ Rs. 3,000–5,000', '✅ Rs. 3,500–5,500', '✅ Rs. 2,500–4,500'],
               ['5-Year Total Cost', '✅ Lower (no hydrotest, no replacement)', '⚠️ Higher (hydrotest + likely replacement)', '⚠️ Higher', '⚠️ Highest (cheapest replaced most often)'],
               ['Made in Pakistan', '✅ Yes (Gujranwala)', '✅ Distributed locally', '✅ Distributed locally', '✅ Yes'],
             ].map(([feat, ...vals]) => (
@@ -3448,7 +3452,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>Price vs Value — The 2026 Calculation</h2>
 
-      <p>The most common objection to WAA Technologies composite cylinders is upfront price. At Rs. 9,000–12,000 for a 10 kg cylinder, the purchase price is 2–3× a domestic steel cylinder. But purchase price is not total cost. A <Link href="/traditional-steel-gola-vs-fiber-lpg-cylinder-cost-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">full 5-year cost comparison</Link> looks very different:</p>
+      <p>The most common objection to WAA Technologies composite cylinders is upfront price. At Rs 11,000 for a 10 kg cylinder (WAA list price, 30 December 2026), the purchase price is well above a domestic steel cylinder. But purchase price is not total cost. A <Link href="/traditional-steel-gola-vs-fiber-lpg-cylinder-cost-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">full 5-year cost comparison</Link> looks very different:</p>
 
       <div className="not-prose grid md:grid-cols-2 gap-4 mb-6">
         <div className="bg-tint rounded-2xl p-5 border border-line">
@@ -3546,7 +3550,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <ul>
         <li><strong>Safety.</strong> WAA composite LPG cylinders are jointless and non-blast by design, which matters to households and commercial kitchens alike.</li>
-        <li><strong>Weight.</strong> A 10 kg composite cylinder weighs about 18–20 kg filled versus 28–30 kg for steel, and its translucent body lets customers see the gas level.</li>
+        <li><strong>Weight.</strong> A WAA 10 kg composite cylinder weighs about 15.5 kg filled versus about 24 kg for steel of the same capacity, and its translucent body lets customers see the gas level.</li>
         <li><strong>Commercial demand.</strong> Restaurants, food trucks and caterers are switching because non-blast, ISO-certified cylinders reduce risk in busy kitchens.</li>
         <li><strong>Regulation.</strong> OGRA is tightening hydrotest enforcement on steel cylinders, which pushes buyers toward certified alternatives.</li>
       </ul>
@@ -3658,7 +3662,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <div className="not-prose bg-brand-dark rounded-2xl p-5 mb-8 text-white">
         <p className="text-amber-400 font-black text-xs uppercase tracking-widest mb-2">Quick Answer</p>
         <p className="text-lg font-bold leading-snug mb-3">5kg or 10kg composite LPG cylinder — which should you buy?</p>
-        <p className="text-slate-300 text-sm leading-relaxed">For most Pakistani households of <strong className="text-white">2–4 people</strong>, a <strong className="text-white">5 kg composite LPG cylinder</strong> is the right size — a full cylinder typically lasts <strong className="text-white">15–20 days</strong> of normal cooking and is light enough (≈5.5 kg empty) to carry to a filling station without help. Choose a <strong className="text-white">10 kg composite cylinder</strong> for a family of <strong className="text-white">4–6 people</strong>, heavier daily cooking, or a small restaurant — it lasts <strong className="text-white">3–5 weeks</strong> per fill, so you refill less often even though the cylinder itself is heavier and costs more upfront.</p>
+        <p className="text-slate-300 text-sm leading-relaxed">For most Pakistani households of <strong className="text-white">2–4 people</strong>, a <strong className="text-white">5 kg composite LPG cylinder</strong> is the right size — a full cylinder typically lasts <strong className="text-white">15–20 days</strong> of normal cooking and is light enough (about 3.5 kg empty) to carry to a filling station without help. Choose a <strong className="text-white">10 kg composite cylinder</strong> for a family of <strong className="text-white">4–6 people</strong>, heavier daily cooking, or a small restaurant — it lasts <strong className="text-white">3–5 weeks</strong> per fill, so you refill less often even though the cylinder itself is heavier and costs more upfront.</p>
       </div>
 
       <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
@@ -3696,7 +3700,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <p>A full 5 kg composite cylinder typically lasts <strong>15–20 days</strong> — about 2–3 weeks — for a household of 2–4 people cooking two to three meals a day on a single burner. Usage varies with the number of burners running and how much of the cooking is gas-heavy (frying, tandoor-style roti, long simmers) versus quick reheating.</p>
 
       <h3>Weight, Portability, Price</h3>
-      <p>The WAA Technologies 5 kg composite cylinder weighs approximately <strong>5.5 kg empty</strong> and around <strong>10–11 kg filled</strong> — light enough for most adults to carry unassisted, up stairs, or on a motorbike to a filling station. It is priced at approximately <strong>Rs. 7,000–9,000</strong> for the empty cylinder, with a refill costing roughly <strong>Rs. 1,500–2,000</strong>, for a first-time total of about <strong>Rs. 8,500–11,000</strong>.</p>
+      <p>The WAA Technologies 5 kg composite cylinder weighs about <strong>3.5 kg empty</strong> and about <strong>8.5 kg filled</strong> — light enough for most adults to carry unassisted, up stairs, or on a motorbike to a filling station. Its list price is <strong>Rs 8,000</strong> for the empty cylinder (was Rs 8,500; checked 30 December 2026). A full 5 kg fill costs about <strong>Rs 2,265</strong> at Parco Pearl Gas&apos;s listed refill rate of Rs 5,350 per 11.8 kg (about Rs 453 per kg, checked 30 December 2026), so a first-time total of roughly <strong>Rs 10,300</strong>. Refill prices change and differ by seller, so ask your dealer for the rate per kg.</p>
 
       <h2>10kg Composite LPG Cylinder — Who It&apos;s For</h2>
 
@@ -3704,7 +3708,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <p>A full 10 kg composite cylinder is the most popular size in Pakistan and typically lasts <strong>3–5 weeks</strong> for a family of 4–6 people cooking three meals daily. For lighter or backup-only use, the same cylinder can stretch to 4–7 weeks.</p>
 
       <h3>Weight, Refill Savings, Price</h3>
-      <p>A 10 kg composite cylinder weighs approximately <strong>8–10 kg empty</strong> and <strong>18–20 kg filled</strong> — noticeably heavier than the 5 kg but still around 40% lighter than an equivalent steel cylinder. It costs approximately <strong>Rs. 9,000–12,000</strong> empty, with a refill costing roughly <strong>Rs. 3,000–4,000</strong>, for a first-time total of about <strong>Rs. 12,000–16,000</strong>. Per kilogram of gas, the fill cost is identical to the 5 kg — the saving comes from fewer refill trips, not a cheaper rate.</p>
+      <p>A 10 kg composite cylinder weighs about <strong>5.5 kg empty</strong> and about <strong>15.5 kg filled</strong> — heavier than the 5 kg, but WAA&apos;s technology page puts a steel cylinder of the same capacity at about 14 kg empty and 24 kg full. Its list price is <strong>Rs 11,000</strong> empty (checked 30 December 2026). A full 10 kg fill costs about <strong>Rs 4,530</strong> at the same Parco Pearl Gas rate, so a first-time total of roughly <strong>Rs 15,500</strong>. Per kilogram of gas, the fill cost is identical to the 5 kg — the saving comes from fewer refill trips, not a cheaper rate.</p>
 
       <h2>5kg vs 10kg Composite Cylinder — Side-by-Side Comparison</h2>
 
@@ -3719,12 +3723,12 @@ const articleContent: Record<string, React.ReactNode> = {
           </thead>
           <tbody>
             {[
-              ['Empty weight', '≈5.5 kg', '≈8–10 kg'],
-              ['Filled weight', '≈10–11 kg', '≈18–20 kg'],
+              ['Empty weight', 'About 3.5 kg', 'About 5.5 kg'],
+              ['Filled weight', 'About 8.5 kg', 'About 15.5 kg'],
               ['Typical gas duration', '15–20 days (2–3 weeks)', '3–5 weeks'],
               ['Refills per month (approx.)', '1.5–2', '0.75–1'],
-              ['Cylinder price (empty)', 'Rs. 7,000–9,000', 'Rs. 9,000–12,000'],
-              ['Refill cost', 'Rs. 1,500–2,000', 'Rs. 3,000–4,000'],
+              ['Cylinder price (empty, list price 30 Dec 2026)', 'Rs 8,000', 'Rs 11,000'],
+              ['Refill cost (estimate at about Rs 453/kg, 30 Dec 2026)', 'About Rs 2,265', 'About Rs 4,530'],
               ['Best for', 'Singles, couples, small families, apartments', 'Families of 4–6, restaurants, food trucks'],
             ].map(([spec, five, ten]) => (
               <tr key={spec} className="border-b border-line even:bg-tint">
@@ -3772,7 +3776,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <p>Yes. Every WAA Technologies composite cylinder, regardless of size, is jointless, non-blast by design, and certified to ISO 9001:2015 and BS EN 14427:2022. Size affects gas capacity and weight only — not the safety rating or certification.</p>
 
       <h3>Which size is easier to carry?</h3>
-      <p>The 5 kg cylinder, at approximately 5.5 kg empty, is significantly lighter and easier to carry than the 10 kg — a practical advantage for elderly users, upper-floor apartments, or anyone without help lifting a filled cylinder.</p>
+      <p>The 5 kg cylinder, at about 3.5 kg empty (8.5 kg full), is significantly lighter and easier to carry than the 10 kg — a practical advantage for elderly users, upper-floor apartments, or anyone without help lifting a filled cylinder.</p>
     </>
   ),
 
@@ -4362,7 +4366,7 @@ const articleContent: Record<string, React.ReactNode> = {
         <ul className="space-y-2.5">
           {[
             'Composite cylinders are 100% non-blast — they physically cannot explode and project shrapnel. Steel cylinders can and do.',
-            'Composite cylinders weigh 50% less filled — a 10 kg composite cylinder weighs ~18 kg filled vs ~28 kg for steel',
+            'Composite cylinders are much lighter — a WAA 10 kg composite cylinder weighs about 15.5 kg filled vs about 24 kg for steel of the same capacity',
             'Composite cylinders show the gas level through the translucent body — steel cylinders require lifting and guessing',
             'Composite cylinders last 20+ years with zero maintenance — steel requires hydrotest every 5 years and replacement every 8–12 years',
             'Over 10 years, composite total cost of ownership is lower than steel despite the higher upfront price',
@@ -4389,7 +4393,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>2. Weight: Handling in Everyday Pakistani Life</h2>
 
-      <p>A filled 12 kg steel LPG cylinder weighs approximately 30–32 kg. A filled 12 kg WAA composite cylinder weighs approximately 18–20 kg. The weight difference — approximately 12 kg, or about 40% — is significant in the practical context of Pakistani household life, where cylinders are carried up stairs, moved between rooms, handled by women and older family members, and changed by whoever is home when the gas runs out.</p>
+      <p>According to WAA&apos;s technology page, a steel cylinder of 10 kg capacity weighs about 14 kg empty and about 24 kg full; a WAA 10 kg composite cylinder weighs about 5.5 kg empty and about 15.5 kg full. The difference — about 8.5 kg on every full cylinder — is significant in the practical context of Pakistani household life, where cylinders are carried up stairs, moved between rooms, handled by women and older family members, and changed by whoever is home when the gas runs out.</p>
 
       <p>In commercial settings — restaurant kitchens, hotel cooking facilities, wedding catering — the weight difference is even more operationally significant. Kitchen staff may change cylinders multiple times per day. The composite cylinder&apos;s lighter weight <Link href="/composite-cylinders-reduce-lifting-injuries-restaurants-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">reduces physical strain and lifting injuries</Link>, lowers the probability of dropping accidents that damage valves, and makes it practical for a single person to manage cylinder changes without assistance.</p>
 
@@ -4421,12 +4425,12 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>6. Purchase Price vs Total Cost of Ownership</h2>
 
-      <p>A standard 12 kg steel LPG cylinder purchased from an authorised Pakistani dealer costs approximately Rs. 4,000–6,000 (2025 prices). A WAA Technologies 12 kg composite cylinder costs approximately Rs. 10,000–14,000 (2025 prices). On purchase price alone, steel is significantly cheaper.</p>
+      <p>A WAA Technologies 10 kg composite cylinder has a list price of Rs 11,000 (checked 30 December 2026). New steel cylinder prices vary by maker and seller, and many households get a steel cylinder on a deposit or exchange basis, so there is no single figure to compare; on purchase price alone, steel is usually cheaper.</p>
 
       <p>However, over a 10-year ownership period:</p>
       <ul>
-        <li>A steel cylinder requires 1–2 hydrotests (Rs. 500–800 each) and will likely need replacement once or twice (Rs. 4,000–6,000 per replacement)</li>
-        <li>A composite cylinder requires no hydrotest and no replacement — it will still be within its rated service life at year 10</li>
+        <li>A steel cylinder must be hydrotested every 5 years under OGRA rules and is more likely to need replacing as it corrodes</li>
+        <li>A WAA composite cylinder is rated for 20+ years and 12,000 cycles, so it should still be within its rated service life at year 10; ask your LPG company what periodic inspection it applies</li>
         <li>The composite cylinder&apos;s gas level visibility eliminates accidental over-ordering of refills, saving an estimated 2–4 unnecessary refill deliveries per year</li>
       </ul>
 
@@ -4447,15 +4451,14 @@ const articleContent: Record<string, React.ReactNode> = {
           </thead>
           <tbody>
             {[
-              ['Blast / explosion risk', '⚠️ Yes (BLEVE possible)', '✅ Zero (non-blast certified)'],
-              ['Weight (12 kg filled)', '~30–32 kg', '~18–20 kg'],
+              ['Blast / explosion risk', '⚠️ Yes (BLEVE possible)', '✅ Designed to vent rather than burst (EN 14427)'],
+              ['Weight (10 kg capacity, filled)', '~24 kg', '~15.5 kg'],
               ['Gas level visible?', '❌ No', '✅ Yes (translucent body)'],
               ['Corrosion', '⚠️ Rusts over time', '✅ Cannot corrode'],
               ['Service life', '8–12 years typical', '20+ years rated'],
-              ['Hydrotest required?', '✅ Every 5 years', '❌ Not required'],
-              ['Purchase price (12 kg)', 'Rs. 4,000–6,000', 'Rs. 10,000–14,000'],
-              ['10-yr total ownership cost', 'Rs. 12,000–20,000+', 'Rs. 10,000–14,000'],
-              ['ISO certification', 'PS 4922', 'ISO 11119-3 / EN 14427'],
+              ['Hydrotest', 'Every 5 years (OGRA)', 'Ask your LPG company'],
+              ['Purchase price (10 kg)', 'Varies by maker and seller', 'Rs 11,000 (WAA list price)'],
+                            ['ISO certification', 'PS 4922', 'ISO 11119-3 / EN 14427'],
               ['UV resistant', '⚠️ Paint degrades', '✅ UV-stabilised HDPE'],
             ].map(([feature, steel, composite]) => (
               <tr key={feature} className="border-b border-line even:bg-tint">
@@ -4746,21 +4749,21 @@ const articleContent: Record<string, React.ReactNode> = {
     </>
   ),
 
-  /* ── ARTICLE: Composite LPG Cylinder Price Pakistan 2025 ── */
+  /* ── ARTICLE: Composite LPG Cylinder Price Pakistan (URL kept from 2025; facts updated 30 Dec 2026) ── */
   'composite-lpg-cylinder-price-pakistan-2025': (
     <>
       <div className="not-prose bg-tint border-l-4 border-green-900 rounded-r-2xl p-5 mb-8">
         <p className="font-black text-brand text-base mb-3 flex items-center gap-2">
           <svg className="w-5 h-5 text-brand shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-          2025 Price Summary
+          Quick answer (prices checked 30 December 2026)
         </p>
         <ul className="space-y-2.5">
           {[
-            '5 kg composite cylinder: Rs. 7,000–9,000 (empty cylinder only — LPG fill purchased separately)',
-            '10 kg composite cylinder: Rs. 9,000–12,000 (most popular size for Pakistani households)',
-            '12 kg composite cylinder: Rs. 10,000–14,000 (larger households and light commercial use)',
-            'LPG refill price is the same for composite as for steel — the cylinder type does not affect refill cost',
-            'Total cost of ownership over 10 years is comparable to or lower than steel when hydrotest and replacement costs are factored in',
+            'WAA 5 kg composite (fiber) cylinder: Rs 8,000 list price (was Rs 8,500), empty cylinder only',
+            'WAA 10 kg composite cylinder: Rs 11,000 list price, in yellow, cerulean blue, tiger orange or traditional blue; all colours cost the same',
+            'WAA makes two sizes, 5 kg and 10 kg. There is no WAA 12 kg composite cylinder',
+            'The gas is extra and is sold by weight at the same price per kg as for steel: about Rs 2,265 for a 5 kg fill and Rs 4,530 for 10 kg at Parco Pearl Gas\'s listed rate (estimate)',
+            'Since December 2026 OGRA notifies only the LPG producer price; PSO, SSGC and other marketing companies set the consumer price',
           ].map((point) => (
             <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
               <span className="text-brand font-black mt-0.5 shrink-0">✓</span>
@@ -4770,27 +4773,26 @@ const articleContent: Record<string, React.ReactNode> = {
         </ul>
       </div>
 
-      <p>The most common first question Pakistani households ask about composite LPG cylinders is: how much does it cost? It is a fair question and a practical one — household budgets in Pakistan are real, and a cylinder purchase competes with dozens of other needs. This complete 2025 price guide covers the purchase price for each WAA Technologies cylinder size, the LPG refill pricing that applies regardless of cylinder type, a full 10-year cost comparison between <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">composite and steel</Link>, what is included in the purchase price, and where to buy composite cylinders across Pakistan&apos;s major cities.</p>
+      <p>A composite LPG cylinder from WAA Technologies costs <strong>Rs 8,000 for the 5 kg size</strong> and <strong>Rs 11,000 for the 10 kg size</strong>. Those are the manufacturer&apos;s list prices for the empty cylinder, checked on 30 December 2026; your authorised dealer confirms the final price, the first gas fill and delivery before you pay. This guide sets out what each size costs, what the first fill adds, how refill prices work now that OGRA no longer fixes a consumer price, and how to decide between 5 kg and 10 kg. It replaces the price ranges this page gave earlier in the year.</p>
 
-      <h2>Composite LPG Cylinder Prices in Pakistan — 2025</h2>
+      <h2>Composite LPG Cylinder Price in Pakistan Today</h2>
 
-      <p>All prices below are indicative 2025 prices at authorised WAA Technologies dealers. Actual prices vary by city, dealer, and any current promotions. LPG fill is purchased separately from the cylinder itself — the prices below are for the empty cylinder only.</p>
+      <p>WAA lists one price per size. The 10 kg cylinder comes in four colours at the same price (yellow, cerulean blue, tiger orange and traditional blue); the 5 kg comes in blue. You can see and order them on the <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">fiber cylinder price page</Link>.</p>
 
       <div className="not-prose overflow-x-auto mb-6">
         <table className="w-full text-sm border-collapse">
           <thead>
             <tr className="bg-brand-dark text-white">
               <th className="text-left p-3 font-bold">Size</th>
-              <th className="text-center p-3 font-bold">Cylinder Price (Empty)</th>
-              <th className="text-center p-3 font-bold">LPG Fill Cost (approx.)</th>
-              <th className="text-center p-3 font-bold">Total First-Time Cost</th>
+              <th className="text-center p-3 font-bold">Cylinder price (empty)</th>
+              <th className="text-center p-3 font-bold">First 5 or 10 kg fill (estimate)</th>
+              <th className="text-center p-3 font-bold">First-time total (estimate)</th>
             </tr>
           </thead>
           <tbody>
             {[
-              ['5 kg', 'Rs. 7,000–9,000', 'Rs. 1,500–2,000', 'Rs. 8,500–11,000'],
-              ['10 kg', 'Rs. 9,000–12,000', 'Rs. 3,000–4,000', 'Rs. 12,000–16,000'],
-              ['12 kg', 'Rs. 10,000–14,000', 'Rs. 3,600–4,800', 'Rs. 13,600–18,800'],
+              ['5 kg', 'Rs 8,000', 'About Rs 2,265', 'About Rs 10,265'],
+              ['10 kg', 'Rs 11,000', 'About Rs 4,530', 'About Rs 15,530'],
             ].map(([size, price, fill, total]) => (
               <tr key={size} className="border-b border-line even:bg-tint">
                 <td className="p-3 font-bold text-slate-800">{size}</td>
@@ -4803,31 +4805,32 @@ const articleContent: Record<string, React.ReactNode> = {
         </table>
       </div>
 
-      <h2>How Does This Compare to Steel Cylinder Prices?</h2>
+      <p>The fill estimate uses the refill price Parco Pearl Gas listed for an 11.8 kg cylinder on 30 December 2026, Rs 5,350, which works out at about Rs 453 per kg. It is a worked example, not a quote: your dealer&apos;s rate per kg decides the real figure, and LPG prices move every month.</p>
 
-      <p>A standard steel LPG cylinder of equivalent size costs approximately Rs. 3,500–6,000 at authorised Pakistani dealers in 2025. Composite cylinders are therefore approximately 2–2.5 times more expensive on purchase price. This price premium reflects the higher manufacturing cost of the composite construction — the HDPE liner, glass fibre winding, and precision valve assembly — and the certification testing cost that ISO 11119-3 and EN 14427-2022 compliance requires.</p>
+      <h2>What Does the Price Include?</h2>
 
-      <p>For a household making a one-time purchase decision on a monthly budget, this price difference is real and consequential. For a household doing a full lifecycle analysis of what the cylinder will actually cost over the 10–15 years they will own it, the picture changes significantly.</p>
+      <p>The list price is for a new, empty cylinder with its valve fitted. The gas is paid for separately, by weight, when the cylinder is first filled. Delivery is arranged through your nearest authorised dealer, usually within 2 to 6 days, and payment is made to the dealer when the order is confirmed. A regulator and pipe are not part of the cylinder price; if you are switching from steel, check that your existing domestic regulator is in good condition, and see our guide on <Link href="/how-to-safely-connect-lpg-cylinder-regulator-at-home" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">how to connect an LPG cylinder regulator safely</Link>.</p>
 
-      <h2>10-Year Total Cost of Ownership: Composite vs Steel</h2>
+      <h2>Why Is a Composite Cylinder More Expensive Than Steel?</h2>
+
+      <p>A composite cylinder is built in four layers instead of one steel shell: an HDPE liner that holds the gas, glass fibre filaments wound over it on CNC machines, a thermoset resin that bonds the fibres, and a UV-stabilised outer casing. Every WAA cylinder is hydro-tested to 1.5 times its 20 bar working pressure and leak-tested before dispatch, and the design is certified to ISO 11119-3 and BS EN 14427:2022. That material and testing cost is where the price difference comes from. What you get for it:</p>
 
       <div className="not-prose overflow-x-auto mb-6">
         <table className="w-full text-sm border-collapse">
           <thead>
             <tr className="bg-slate-800 text-white">
-              <th className="text-left p-3 font-bold">Cost Element</th>
-              <th className="text-center p-3 font-bold">Steel Cylinder (10 kg)</th>
-              <th className="text-center p-3 font-bold">Composite Cylinder (10 kg)</th>
+              <th className="text-left p-3 font-bold">10 kg capacity</th>
+              <th className="text-center p-3 font-bold">Steel cylinder</th>
+              <th className="text-center p-3 font-bold">WAA composite cylinder</th>
             </tr>
           </thead>
           <tbody>
             {[
-              ['Initial purchase', 'Rs. 4,500', 'Rs. 10,500'],
-              ['Year 5 hydrotest', 'Rs. 700', 'Rs. 0 (not required)'],
-              ['Cylinder replacement (Yr 8–10)', 'Rs. 4,500–5,000', 'Rs. 0 (still in service)'],
-              ['Replacement hydrotest (Yr 5 of new cylinder)', 'Rs. 700', 'Rs. 0'],
-              ['LPG refills (same for both)', 'Same', 'Same'],
-              ['Total 10-year hardware cost', 'Rs. 10,400–10,900', 'Rs. 10,500'],
+              ['Empty weight', 'About 14 kg', 'About 5.5 kg'],
+              ['Full weight', 'About 24 kg', 'About 15.5 kg'],
+              ['Rust', 'Rusts over time', 'Cannot rust (HDPE and glass fibre)'],
+              ['Gas level', 'Weigh it to know', 'Visible through the translucent body'],
+              ['Rated service life', 'About 10 years', '20+ years / 12,000 cycles'],
             ].map(([element, steel, composite]) => (
               <tr key={element} className="border-b border-line even:bg-tint">
                 <td className="p-3 font-medium text-slate-800">{element}</td>
@@ -4839,42 +4842,56 @@ const articleContent: Record<string, React.ReactNode> = {
         </table>
       </div>
 
-      <p>The 10-year total cost is essentially equal between steel and composite for a typical household — and this comparison does not include the additional value of composite&apos;s operational advantages (level visibility, lighter weight) or the safety value of non-blast construction, which is not a quantifiable cost saving until a blast event occurs — at which point it becomes the most important difference imaginable.</p>
+      <p>Weights and service life are from WAA&apos;s <Link href="/our-technology" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">technology page</Link>. Steel cylinder prices are not listed here because they vary widely by maker, size and whether the cylinder is new or exchanged, and we have no single official figure to quote. For the full comparison, including cost over the years, read <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">steel vs composite LPG cylinder in Pakistan</Link>.</p>
 
-      <h2>Which Size Is Right for Your Household?</h2>
+      <h2>Does a Composite Cylinder Cost More to Refill?</h2>
 
-      <p><strong>5 kg composite cylinder</strong> — ideal for: single-person households or couples; apartments where storage space is limited; households that already have piped gas but want an LPG backup for outages; travel, camping, or use at a second property.</p>
+      <p>No. LPG is sold by weight, so 10 kg of gas costs the same whether it goes into a steel or a composite cylinder. What a composite cylinder changes is that you can check you got it: the translucent body shows the gas level, and because the empty weight is low and printed in the specifications (about 3.5 kg for the 5 kg size, about 5.5 kg for the 10 kg), a quick weighing tells you whether a refill was short. Our <Link href="/lpg-cylinder-weight-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG cylinder weight guide</Link> shows the two-minute check.</p>
 
-      <p><strong>10 kg composite cylinder</strong> — the most popular size in Pakistan, suitable for: a family of 4–6 people cooking three meals daily; typical Pakistani household usage lasting 3–5 weeks between refills; balanced between purchase price and fill frequency.</p>
+      <h2>Who Sets the LPG Price in Pakistan Now?</h2>
 
-      <p>For a full side-by-side breakdown of gas duration, weight, and price for these two sizes, see our <Link href="/5kg-vs-10kg-composite-lpg-cylinder" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">5kg vs 10kg composite cylinder comparison guide</Link>.</p>
+      <p>Until November 2026, OGRA fixed a maximum consumer price for LPG every month, per kg and for the 11.8 kg domestic cylinder. That changed in December 2026. Under the government&apos;s revised LPG pricing policy, OGRA&apos;s notification for December fixed only the <strong>producer price, Rs 211,964 per tonne</strong>, effective 1 December 2026, and the consumer price is now set by Pakistan State Oil (PSO) and Sui Southern Gas Company (SSGC) for their own sales, with other marketing companies setting theirs, as <a href="https://en.dailypakistan.com.pk/?p=352024" target="_blank" rel="noopener noreferrer" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">Daily Pakistan reported</a>. In practice that means refill prices can differ more between cities and sellers than before. Ask your seller for the rate per kg, and compare it with the latest notice on OGRA&apos;s website. Our <Link href="/lpg-price-pakistan-november-2026-ogra" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">November 2026 LPG price breakdown</Link> shows the last month with an OGRA consumer price.</p>
 
-      <p><strong>12 kg composite cylinder</strong> — suitable for: larger families of 7+ people; households that also use LPG for water heating; homes in areas with frequent gas pipeline outages where LPG is the primary fuel source; light commercial users such as small restaurants or catering operations.</p>
+      <h2>Which Size Is Right for You: 5 kg or 10 kg?</h2>
 
-      <h2>What Is Included When You Buy a WAA Technologies Composite Cylinder?</h2>
+      <p><strong>5 kg (Rs 8,000)</strong> suits single people, couples, small flats, hostels, shops with one burner, and anyone who needs a backup for gas pipeline outages or a cylinder for travel. Full, it weighs about 8.5 kg, so most people can carry it with one hand.</p>
 
-      <p>A WAA Technologies composite cylinder purchase from an authorised dealer includes: the cylinder with valve fitted; certification documentation; a safety usage guide; and optionally a matched regulator (strongly recommended, purchased separately if not included in the dealer&apos;s package). The cylinder is sold empty — LPG fill is purchased at the first refill from an OGRA-licensed filling station or delivered by your dealer.</p>
+      <p><strong>10 kg (Rs 11,000)</strong> suits family kitchens cooking two or three meals a day, small restaurants and food stalls, and homes that also run a small heater. Full, it weighs about 15.5 kg, against about 24 kg for a full steel cylinder of the same capacity. You pay more up front but make fewer refill trips; the gas costs the same per kg.</p>
 
-      <h2>Where to Buy a Composite LPG Cylinder in Pakistan</h2>
+      <p>For how long each fill lasts, see the <Link href="/5kg-vs-10kg-composite-lpg-cylinder" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">5 kg vs 10 kg composite cylinder comparison</Link>. If you were looking for a 2, 3, 4, 6 or 12 kg composite cylinder, WAA does not make those sizes; the <Link href="/lpg-cylinder-sizes-in-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">LPG cylinder sizes guide</Link> covers every size sold in Pakistan.</p>
 
-      <p>WAA Technologies composite cylinders are available through authorised dealers across Punjab (Lahore, Faisalabad, Gujranwala, Rawalpindi, Multan) and Sindh (Karachi). Visit <strong>waatechnologies.com/authorized-dealers</strong> to find the nearest authorised dealer in your city. You can also contact WAA Technologies directly at (+92) 4237815533 or visit the showroom at 172-A First Floor, Adjacent Bahria Grand Masjid, Sector E Commercial Bahria Town, Lahore.</p>
+      <h2>How to Buy at the List Price</h2>
 
-      <h2>Frequently Asked Questions About Composite Cylinder Pricing</h2>
+      <ol>
+        <li>Choose the size and colour on the <Link href="/shop" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">fiber cylinder price page</Link> and tap &quot;Order on WhatsApp&quot;, or call (+92) 42 3781 5533.</li>
+        <li>Your order goes to the nearest authorised dealer, who confirms the price, the first fill and the delivery date.</li>
+        <li>Pay the dealer when the order is confirmed.</li>
+        <li>When the cylinder arrives, weigh it: the full weight minus the empty weight should equal the gas you paid for.</li>
+      </ol>
 
-      <h3>Is the LPG refill price different for a composite cylinder than a steel cylinder?</h3>
-      <p>No. LPG refill price is determined by the weight of gas purchased (per kg rate set by OGRA) and is the same regardless of whether you have a steel or composite cylinder. The cylinder type does not affect refill cost at any OGRA-licensed filling station in Pakistan.</p>
+      <p>You can also walk into a shop from the <Link href="/authorized-dealers" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">authorised dealers list</Link>, or visit WAA&apos;s showroom at 172-A First Floor, Adjacent Bahria Grand Masjid, Sector E Commercial, Bahria Town, Lahore. Buy only from authorised dealers: under WAA&apos;s <Link href="/returns" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">returns policy</Link>, a defective or damaged cylinder reported within 30 days is replaced or refunded, but cylinders bought from unauthorised sellers are not covered.</p>
 
-      <h3>Can I buy just the cylinder and fill it later, or do I have to buy filled?</h3>
-      <p>You can buy an empty composite cylinder and fill it at any OGRA-licensed filling station. Most WAA authorised dealers will also offer the option to purchase filled, where the refill cost is included in the purchase transaction. An empty cylinder is lighter and easier to transport to the filling station. Many dealers offer free first-fill promotions — confirm with your dealer when purchasing.</p>
+      <h2>Common Mistakes When Comparing Prices</h2>
 
-      <h3>Is there a price difference between the different colours of WAA composite cylinders?</h3>
-      <p>No. WAA Technologies composite cylinders are available in multiple colours — including Cerulean Blue and Tiger Orange — at the same price point. Colour is purely aesthetic and does not affect cylinder specification, capacity, or certification.</p>
+      <ul>
+        <li><strong>Comparing a filled price with an empty one.</strong> Some sellers quote a cylinder with gas, others without. Ask which.</li>
+        <li><strong>Comparing different sizes.</strong> A &quot;fiber cylinder&quot; advertised cheaply may hold 2 or 3 kg, not 5 or 10.</li>
+        <li><strong>Ignoring certification.</strong> Ask which standard the cylinder is certified to. WAA cylinders are certified to ISO 11119-3 and BS EN 14427:2022.</li>
+        <li><strong>Not weighing the first fill.</strong> The cheapest cylinder is expensive if every refill is a kilogram short.</li>
+      </ul>
 
-      <h3>Can I get a discount on multiple cylinders or on bulk commercial orders?</h3>
-      <p>Yes. WAA Technologies and authorised dealers offer commercial pricing for bulk orders — restaurants, hotels, catering businesses, and other commercial operators purchasing multiple cylinders. Contact WAA Technologies directly at (+92) 4237815533 or through the authorised dealer in your city to discuss commercial pricing.</p>
+      <h2>Frequently Asked Questions About Composite Cylinder Prices</h2>
+
+      <h3>Is there a price difference between the colours?</h3>
+      <p>No. The 10 kg cylinder costs Rs 11,000 in yellow, cerulean blue, tiger orange and traditional blue. Colour does not change the specification, capacity or certification.</p>
+
+      <h3>Can I buy the cylinder empty and fill it later?</h3>
+      <p>Yes. The list price is for the empty cylinder. Your dealer can arrange the first fill, sold by weight, when you order.</p>
+
+      <h3>Is there a discount for restaurants or bulk orders?</h3>
+      <p>Ask. Restaurants, caterers and other businesses ordering several cylinders can contact WAA on (+92) 42 3781 5533 or through their nearest authorised dealer to discuss an order.</p>
     </>
   ),
-
   /* ── ARTICLE: How Long Does a Composite LPG Cylinder Last ── */
   'how-long-does-composite-lpg-cylinder-last-pakistan': (
     <>
@@ -5254,7 +5271,7 @@ const articleContent: Record<string, React.ReactNode> = {
           <tbody>
             {[
               ['Gas level visible?', 'No — completely opaque', 'Yes — visible through translucent HDPE wall'],
-              ['Level check method', 'Lift and estimate weight (28–30 kg)', 'Look at the cylinder — zero effort'],
+              ['Level check method', 'Lift and estimate weight (about 24 kg)', 'Look at the cylinder — zero effort'],
               ['Level check accuracy', 'Rough estimate only (±25%)', 'Visual interface line — accurate within millimetres'],
               ['Who can check the level?', 'Only adults with lifting capacity and experience', 'Anyone — no physical effort or experience required'],
               ['Emergency gas-out risk', 'High — no visible warning before empty', 'Eliminated — declining level visible weeks before empty'],
@@ -5342,11 +5359,11 @@ const articleContent: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-2.5">
           {[
-            'A filled 10 kg steel LPG cylinder weighs 28–30 kg — heavier than the maximum safe single-lift weight recommended by occupational health guidelines',
-            'A filled 12 kg steel cylinder weighs 32–34 kg — requiring two people to lift safely, yet routinely lifted solo by single kitchen staff',
+            'A filled steel cylinder of 10 kg capacity weighs about 24 kg (WAA technology page), a heavy load to lift from floor level several times a day',
+            'Larger steel cylinders used in commercial kitchens are heavier still, yet are often lifted by one person',
             'High-volume Pakistani commercial kitchens change cylinders 1–4 times per day, meaning staff may perform this heavy lift multiple times per shift',
             'Back injuries from heavy lifting are among the most common and most costly workplace injuries in Pakistan\'s hospitality sector',
-            'A WAA Technologies 10 kg composite cylinder weighs 18–20 kg when filled — 40% lighter than the steel equivalent, every single lift, every single day',
+            'A WAA Technologies 10 kg composite cylinder weighs about 15.5 kg when filled, against about 24 kg for steel of the same capacity — every single lift, every single day',
           ].map((point) => (
             <li key={point} className="flex items-start gap-2.5 text-sm text-ink">
               <span className="text-red-600 font-black mt-0.5 shrink-0">!</span>
@@ -5379,7 +5396,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <p>In every discussion about LPG cylinder safety in Pakistani restaurants, the conversation focuses almost exclusively on explosion risk. That focus is understandable — a <Link href="/why-lpg-cylinders-explode-pakistan-how-to-prevent" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">BLEVE explosion in a commercial kitchen</Link> is catastrophic. But it obscures a second, far more common category of LPG cylinder injury in Pakistan&apos;s restaurant sector: the daily, accumulating physical damage caused by repeatedly lifting and moving steel cylinders that weigh more than any single person should be lifting alone.</p>
 
-      <p>Pakistan&apos;s restaurant industry employs hundreds of thousands of kitchen workers. A significant proportion of their daily physical labour involves handling LPG cylinders — connecting them, disconnecting them, moving them within the kitchen, carrying them to and from storage, loading and unloading them from delivery vehicles. A <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">filled 10 kg steel LPG cylinder weighs 28–30 kg</Link> — roughly 40% heavier than an equivalent composite cylinder. A filled 12 kg cylinder — common in commercial kitchens — weighs 32–34 kg. These are not trivial weights. They exceed the maximum safe single-lift load recommended in occupational health guidelines, and they are lifted repeatedly by the same workers, day after day, often under time pressure during service.</p>
+      <p>Pakistan&apos;s restaurant industry employs hundreds of thousands of kitchen workers. A significant proportion of their daily physical labour involves handling LPG cylinders — connecting them, disconnecting them, moving them within the kitchen, carrying them to and from storage, loading and unloading them from delivery vehicles. A <Link href="/steel-vs-composite-lpg-cylinder-pakistan" className="text-green-700 underline decoration-green-300 underline-offset-2 hover:text-brand font-medium">filled steel cylinder of 10 kg capacity weighs about 24 kg</Link>, against about 15.5 kg for a WAA composite cylinder of the same size. The larger 11.8 kg and 45.4 kg steel cylinders used in commercial kitchens are heavier still; their empty weight is stamped on each cylinder. These are not trivial weights. They exceed the maximum safe single-lift load recommended in occupational health guidelines, and they are lifted repeatedly by the same workers, day after day, often under time pressure during service.</p>
 
       <p>The result is a persistent, largely undocumented injury burden in Pakistan&apos;s restaurant kitchen workforce: back strains, herniated discs, shoulder injuries, and drop accidents that injure feet, damage cylinder valves, and create secondary safety hazards. This guide is written for restaurant owners and kitchen managers who want to understand this injury risk, quantify it, and eliminate the majority of it through one straightforward equipment change.</p>
 
@@ -5389,8 +5406,8 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <ol>
         <li>Disconnect the regulator from the current cylinder (typically requiring a twisting motion at floor level, which involves bending at the waist with arms extended — a mechanically disadvantaged position)</li>
-        <li>Move the empty cylinder out of position (rolling or dragging 18–20 kg of dead steel weight across the kitchen floor)</li>
-        <li>Move the full cylinder into position — lifting 28–30 kg of steel from floor level, carrying it across the kitchen, and lowering it into the connection position</li>
+        <li>Move the empty cylinder out of position (rolling or dragging a heavy empty steel cylinder across the kitchen floor)</li>
+        <li>Move the full cylinder into position — lifting about 24 kg of steel from floor level, carrying it across the kitchen, and lowering it into the connection position</li>
         <li>Reconnect the regulator (again at floor level, again involving a bent-waist, extended-arm posture)</li>
       </ol>
 
@@ -5404,7 +5421,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h3>Female Kitchen Staff</h3>
 
-      <p>Pakistan&apos;s bakery sector, catering industry, and an increasing number of café and restaurant kitchens employ significant numbers of female workers. Average female lifting capacity is generally lower than average male capacity, and the 30 kg steel cylinder is at or above the maximum safe solo lift weight for most female workers. Yet in many kitchens, cylinder changes are assigned to whoever is available — regardless of the physical load involved. Female kitchen workers tasked with solo steel cylinder changes are performing a genuinely unsafe manual handling operation. A 12 kg composite cylinder at 21 kg filled is within safe single-person lifting range for most adult workers regardless of sex.</p>
+      <p>Pakistan&apos;s bakery sector, catering industry, and an increasing number of café and restaurant kitchens employ significant numbers of female workers. Average female lifting capacity is generally lower than average male capacity, and the 30 kg steel cylinder is at or above the maximum safe solo lift weight for most female workers. Yet in many kitchens, cylinder changes are assigned to whoever is available — regardless of the physical load involved. Female kitchen workers tasked with solo steel cylinder changes are performing a genuinely unsafe manual handling operation. A WAA 10 kg composite cylinder at about 15.5 kg filled is much easier for one person to handle.</p>
 
       <h3>Older Kitchen Workers</h3>
 
@@ -5416,7 +5433,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h3>Small-Framed Workers</h3>
 
-      <p>Pakistani kitchen workforces across all city types include workers from a range of body sizes and physical builds. A 28–30 kg steel cylinder represents a substantially greater proportion of body weight — and a proportionally greater biomechanical challenge — for a smaller-framed worker than for a large one. Kitchen staffing decisions are typically made on cooking skill and availability, not physical size — meaning smaller workers routinely face the same cylinder handling demands as larger ones.</p>
+      <p>Pakistani kitchen workforces across all city types include workers from a range of body sizes and physical builds. A full steel cylinder of about 24 kg represents a substantially greater proportion of body weight — and a proportionally greater biomechanical challenge — for a smaller-framed worker than for a large one. Kitchen staffing decisions are typically made on cooking skill and availability, not physical size — meaning smaller workers routinely face the same cylinder handling demands as larger ones.</p>
 
       <h2>The Two Types of Cylinder-Handling Injury</h2>
 
@@ -5434,7 +5451,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>How the 40% Weight Reduction Changes Everything</h2>
 
-      <p>WAA Technologies 10 kg composite cylinders weigh 18–20 kg when filled, compared to 28–30 kg for steel equivalents. The 12 kg composite weighs approximately 21 kg filled, compared to 32–34 kg for steel. This 10–13 kg reduction per cylinder — approximately 40% of the filled weight — changes the physical risk profile of every cylinder change in a kitchen that makes the switch.</p>
+      <p>WAA Technologies 10 kg composite cylinders weigh about 15.5 kg when filled, compared to about 24 kg for a steel cylinder of the same capacity (WAA technology page). This reduction of about 8.5 kg per cylinder — roughly a third of the filled weight — changes the physical risk profile of every cylinder change in a kitchen that makes the switch.</p>
 
       <p>Consider what a 10 kg weight reduction means in practice for the lifting biomechanics described above. The compressive force on the lumbar spine during a floor-level lift is not proportional to the load — it is multiplicative, because the spine acts as a lever. A 30% reduction in lifted load produces a disproportionately larger reduction in spinal compressive force, particularly when the load is held at arm&apos;s length. Occupational health research suggests that reducing a manual handling load from 30 kg to 20 kg can reduce the risk of lumbar injury by 40–60%, because the risk relationship between load and injury is non-linear.</p>
 
@@ -5525,9 +5542,8 @@ const articleContent: Record<string, React.ReactNode> = {
           </thead>
           <tbody>
             {[
-              ['Filled weight (10 kg)', '28–30 kg', '18–20 kg'],
-              ['Filled weight (12 kg)', '32–34 kg', '~21 kg'],
-              ['Safe for solo lift by most adults?', 'No — exceeds safe single-lift limit', 'Yes — within safe single-lift range'],
+              ['Filled weight (10 kg)', 'About 24 kg', 'About 15.5 kg'],
+                            ['Safe for solo lift by most adults?', 'No — exceeds safe single-lift limit', 'Yes — within safe single-lift range'],
               ['Safe for female staff solo?', 'No — significantly above safe limit', 'Yes — manageable solo weight'],
               ['Drop accident risk', 'High — heavy, smooth metal, round profile', 'Lower — 40% lighter, consistent HDPE grip surface'],
               ['Grip surface condition', 'Degrades with rust over time', 'Consistent HDPE surface — never rusts'],
@@ -5547,10 +5563,10 @@ const articleContent: Record<string, React.ReactNode> = {
       <h2>Frequently Asked Questions</h2>
 
       <h3>How much lighter is a WAA composite cylinder compared to a steel cylinder?</h3>
-      <p>A filled WAA Technologies 10 kg composite cylinder weighs approximately 18–20 kg, compared to 28–30 kg for a steel 10 kg cylinder — a reduction of 10–12 kg, or roughly 40%. A 12 kg composite cylinder weighs approximately 21 kg filled, compared to 32–34 kg for steel. This weight reduction applies to every lift, every cylinder change, every day — it is a permanent, compounding ergonomic benefit for every kitchen worker who handles the cylinder throughout its 20+ year service life.</p>
+      <p>A filled WAA Technologies 10 kg composite cylinder weighs about 15.5 kg, compared to about 24 kg for a steel 10 kg cylinder — a reduction of about 8.5 kg, or roughly a third. This weight reduction applies to every lift, every cylinder change, every day — it is a permanent, compounding ergonomic benefit for every kitchen worker who handles the cylinder throughout its 20+ year service life.</p>
 
       <h3>Can female kitchen staff safely handle a composite cylinder solo?</h3>
-      <p>A filled WAA Technologies 10 kg composite cylinder at 18–20 kg is within the safe single-person lifting range for most adult female workers using correct lifting technique. This compares to the steel equivalent at 28–30 kg, which exceeds safe solo lift limits for most female workers. The composite cylinder enables female kitchen staff in bakeries, catering operations, and restaurant kitchens to independently perform cylinder changes without requiring physical assistance — maintaining kitchen operational flow and removing a source of workplace inequality in task assignment.</p>
+      <p>A filled WAA Technologies 10 kg composite cylinder at about 15.5 kg is far easier to lift alone than the steel equivalent at about 24 kg. The composite cylinder enables female kitchen staff in bakeries, catering operations, and restaurant kitchens to independently perform cylinder changes without requiring physical assistance — maintaining kitchen operational flow and removing a source of workplace inequality in task assignment.</p>
 
       <h3>Does Pakistan have any workplace safety laws covering LPG cylinder handling in restaurants?</h3>
       <p>Pakistan&apos;s Factories Act 1934 and the Workmen&apos;s Compensation Act 1923 both apply to workplace injuries in commercial kitchens classified as factory or industrial premises. The Factories Act requires employers to provide safe working conditions and equipment. An employer who requires kitchen staff to repeatedly perform lifts that exceed safe manual handling limits — using unnecessarily heavy equipment when lighter alternatives exist and are commercially available — may face exposure under these statutes if a worker is injured. Switching to composite cylinders is demonstrable due diligence in providing lighter, safer handling equipment for a known heavy-lift task.</p>
@@ -5589,7 +5605,7 @@ const articleContent: Record<string, React.ReactNode> = {
         <ul className="space-y-2.5">
           {[
             'Pakistan\'s street food economy employs millions — LPG is the sole fuel for the vast majority of pushcart, stall, and food truck operations',
-            'Steel cylinders weigh 28–32 kg when filled — a serious daily burden for vendors who move their carts between locations',
+            'A filled steel cylinder of 10 kg capacity weighs about 24 kg — a serious daily burden for vendors who move their carts between locations',
             'Running out of gas mid-service is the single most costly operational failure for street vendors — composite cylinders\'  visible level eliminates it',
             'Public-space food operations carry elevated risk when steel cylinders are nearby — one explosion near a crowded stall affects dozens of bystanders',
             'WAA Technologies supplies commercial accounts with bulk pricing — contact (+92) 42 37815533 for food truck and vendor pricing',
@@ -5622,9 +5638,9 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h3>Problem 1: Weight — The Daily Physical Burden</h3>
 
-      <p>A household LPG cylinder is moved perhaps once a month, when a family member carries it to a filling station or a delivery driver drops off a new one. A street food vendor&apos;s cylinder may be moved daily. Many pushcart vendors in Lahore&apos;s Liberty Market area, Karachi&apos;s Saddar, and Islamabad&apos;s Blue Area set up their cart in the morning, operate through the day, and either take the cylinder home at night (security concern) or move it between locations as they follow customer footfall patterns. A conventional 10 kg steel cylinder weighs 28–30 kg when filled. Moving this weight daily — lifting it onto and off a cart, carrying it up stairs to a storage room, loading and unloading from a delivery vehicle — is genuinely punishing physical labour that accumulates into significant fatigue, back strain, and injury risk over weeks and months of operation.</p>
+      <p>A household LPG cylinder is moved perhaps once a month, when a family member carries it to a filling station or a delivery driver drops off a new one. A street food vendor&apos;s cylinder may be moved daily. Many pushcart vendors in Lahore&apos;s Liberty Market area, Karachi&apos;s Saddar, and Islamabad&apos;s Blue Area set up their cart in the morning, operate through the day, and either take the cylinder home at night (security concern) or move it between locations as they follow customer footfall patterns. A conventional steel cylinder of 10 kg capacity weighs about 24 kg when filled, according to WAA&apos;s technology page. Moving this weight daily — lifting it onto and off a cart, carrying it up stairs to a storage room, loading and unloading from a delivery vehicle — is genuinely punishing physical labour that accumulates into significant fatigue, back strain, and injury risk over weeks and months of operation.</p>
 
-      <p>A WAA Technologies 10 kg composite cylinder weighs 18–20 kg when filled — approximately 40% lighter. For a vendor moving a cylinder daily, this is not a minor convenience. Over the course of a week, a vendor handling a composite cylinder has lifted 70–80 kg less total weight than one handling steel. Over a year, the difference is several tonnes of avoided lifting. The physical cost to the vendor&apos;s body — and the injury risk that accompanies it — is dramatically reduced.</p>
+      <p>A WAA Technologies 10 kg composite cylinder weighs about 15.5 kg when filled, against about 24 kg for steel of the same capacity. For a vendor moving a cylinder daily, this is not a minor convenience. Lifted once a day, that is about 60 kg less over a week than with steel, and around 3 tonnes less over a year. The physical cost to the vendor&apos;s body — and the injury risk that accompanies it — is dramatically reduced.</p>
 
       <h3>Problem 2: Gas Level Blindness — Running Out Mid-Service</h3>
 
@@ -5685,7 +5701,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <p>Transitioning a food truck or street vending operation from steel to composite cylinders is straightforward. Here is the practical process:</p>
 
       <ol>
-        <li><strong>Assess your cylinder count and sizes.</strong> Most pushcart operations use one or two 10 kg cylinders. Food trucks with multiple burners may use 10 kg or 12 kg cylinders. Catering setups may use multiple 12 kg cylinders simultaneously. Your composite cylinder purchase should match your current cylinder setup — you can switch one cylinder at a time as your steel cylinders reach end of life, or switch the entire fleet at once for maximum operational benefit.</li>
+        <li><strong>Assess your cylinder count and sizes.</strong> Most pushcart operations use one or two 10 kg cylinders. Food trucks with multiple burners may run two or more 10 kg cylinders. WAA makes composite cylinders in 5 kg and 10 kg sizes only. Your composite cylinder purchase should match your current cylinder setup — you can switch one cylinder at a time as your steel cylinders reach end of life, or switch the entire fleet at once for maximum operational benefit.</li>
         <li><strong>Contact WAA Technologies for commercial pricing.</strong> WAA Technologies offers commercial pricing for food businesses purchasing multiple cylinders. Call (+92) 42 37815533 or visit the showroom at 172-A First Floor, Adjacent Bahria Grand Masjid, Sector E Commercial Bahria Town, Lahore, to discuss your requirements. Authorised dealers across Lahore, Karachi, Islamabad, and other cities can also quote commercial pricing for local food business accounts.</li>
         <li><strong>Identify your nearest OGRA-licensed LPG filling station.</strong> Your WAA composite cylinder can be refilled at any OGRA-licensed LPG filling station — the same stations that fill your current steel cylinders. There is no price difference in LPG refill cost between steel and composite. Your WAA dealer can advise on the nearest, most reliable filling station for your area.</li>
         <li><strong>Verify regulator compatibility.</strong> WAA composite cylinders use standard Pakistani domestic LPG valve fittings — the same regulators used on your current steel cylinders are compatible. You do not need to buy new regulators unless your existing ones are due for replacement anyway.</li>
@@ -5702,14 +5718,13 @@ const articleContent: Record<string, React.ReactNode> = {
               <th className="p-3 text-left font-bold">Best For</th>
               <th className="p-3 text-left font-bold">Weight (filled)</th>
               <th className="p-3 text-left font-bold">Service Duration*</th>
-              <th className="p-3 text-left font-bold">Price Range</th>
+              <th className="p-3 text-left font-bold">WAA price (30 Dec 2026)</th>
             </tr>
           </thead>
           <tbody>
             {[
-              ['5 kg', 'Chai carts, chaat stalls, light snack vendors', '~10 kg', '2–4 days', 'Rs. 7,000–9,000'],
-              ['10 kg', 'Pushcart karahi, gola kabab, biryani vendors', '~18 kg', '4–8 days', 'Rs. 9,000–12,000'],
-              ['12 kg', 'Food trucks, multi-burner stalls, event catering', '~21 kg', '5–10 days', 'Rs. 10,000–14,000'],
+              ['5 kg', 'Chai carts, chaat stalls, light snack vendors', '~8.5 kg', '2–4 days', 'Rs 8,000 (list price)'],
+              ['10 kg', 'Pushcart karahi, gola kabab, biryani vendors, food trucks', '~15.5 kg', '4–8 days', 'Rs 11,000 (list price)'],
             ].map(([size, use, weight, duration, price], i) => (
               <tr key={size} className={i % 2 === 0 ? 'bg-white' : 'bg-tint'}>
                 <td className="p-3 font-bold text-green-700 border border-line">{size}</td>
@@ -5966,7 +5981,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <p>To understand why composite cylinder level visibility is such an advantage, it helps to understand why steel cylinders are blind. A conventional steel LPG cylinder — the &quot;gola&quot; familiar to every Pakistani household — is a welded steel pressure vessel. Steel is opaque. There is no way to see through it. The only methods available for checking how much gas a steel cylinder contains are:</p>
 
       <ul>
-        <li><strong>Lifting and weighing by hand</strong> — You lift the cylinder and estimate its weight by feel. A full 10 kg cylinder weighs about 28–30 kg; an empty one weighs about 18–19 kg. The difference is about 10 kg — which sounds large but is surprisingly difficult to distinguish in practice, especially for the same person who has been lifting the same cylinder for weeks and has normalised its weight at every stage of depletion. This method is also physically demanding (30 kg is heavy), risky (dropping a cylinder near an open flame or stove is dangerous), and imprecise (most people can only distinguish &quot;feels heavy,&quot; &quot;feels medium,&quot; and &quot;feels light&quot; — not actual gas quantities).</li>
+        <li><strong>Lifting and weighing by hand</strong> — You lift the cylinder and estimate its weight by feel. A full steel cylinder of 10 kg capacity weighs about 24 kg; an empty one about 14 kg. The difference is about 10 kg — which sounds large but is surprisingly difficult to distinguish in practice, especially for the same person who has been lifting the same cylinder for weeks and has normalised its weight at every stage of depletion. This method is also physically demanding (30 kg is heavy), risky (dropping a cylinder near an open flame or stove is dangerous), and imprecise (most people can only distinguish &quot;feels heavy,&quot; &quot;feels medium,&quot; and &quot;feels light&quot; — not actual gas quantities).</li>
         <li><strong>Tapping the cylinder body</strong> — Some experienced users tap the side of the cylinder and listen for the change in sound between the gas-filled upper section and the liquid-filled lower section. Below the liquid level, the tap produces a dull thud; above it, a hollow ring. This technique requires practice and a quiet environment — neither available during a busy Pakistani kitchen lunch service or a noisy household evening.</li>
         <li><strong>Pouring warm water on the outside</strong> — When warm water is poured on a cylinder, the section in contact with cold LPG liquid causes condensation that makes that section visibly cooler or damp. The transition point between dry and damp is approximately the gas level. This works, but it requires having warm water available, involves pouring water on an LPG cylinder (not ideal near ignition sources), and produces only a rough estimate.</li>
         <li><strong>Waiting for the flame to drop</strong> — The most common method used by Pakistani households: doing nothing until the gas runs out. This is effectively a non-method — it provides no useful advance warning at all.</li>
@@ -6070,7 +6085,7 @@ const articleContent: Record<string, React.ReactNode> = {
           <tbody>
             {[
               ['Time needed', '30–60 seconds', '3 seconds'],
-              ['Physical effort', 'Must lift (28–30 kg)', 'None — just look'],
+              ['Physical effort', 'Must lift (about 24 kg)', 'None — just look'],
               ['Accuracy', 'Rough estimate only', 'Precise visual reading'],
               ['Safety risk', 'Risk of dropping near stove', 'No risk'],
               ['Works in all conditions', 'Lifting only, tapping needs quiet', 'Visual always; frost line in cool/humid weather'],
@@ -6149,7 +6164,7 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <p><strong>Gas level visibility:</strong> PARCO steel cylinders are opaque — you cannot see the gas level without lifting and estimating weight. WAA Technologies composite cylinders are translucent — the gas level is visible at a glance. For daily household convenience, this is a significant practical advantage of composite.</p>
 
-      <p><strong>Weight:</strong> A PARCO 12 kg steel cylinder weighs approximately 30–32 kg when filled. A WAA Technologies 12 kg composite cylinder weighs approximately 18–20 kg when filled. The 40% weight reduction makes composite cylinders easier and safer to handle, particularly for women, elderly users, and anyone who moves cylinders regularly.</p>
+      <p><strong>Weight:</strong> PARCO does not publish an empty weight for its 11.8 kg steel cylinder, so check the tare weight stamped on yours. WAA&apos;s technology page puts a steel cylinder of 10 kg capacity at about 24 kg full, against about 15.5 kg for a WAA 10 kg composite cylinder. That difference makes composite cylinders easier and safer to handle, particularly for women, elderly users, and anyone who moves cylinders regularly.</p>
 
       <p><strong>Corrosion:</strong> Steel cylinders — including PARCO-branded ones — corrode in Pakistan&apos;s climate. Rust on the cylinder body is an expected reality after 3–5 years of normal outdoor or kitchen-floor storage. WAA composite cylinders cannot corrode — HDPE and glass fibre are chemically inert materials. In high-humidity environments like Karachi, or wherever cylinders are stored outdoors, this is a significant long-term advantage.</p>
 
@@ -6458,7 +6473,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <p>Karachi&apos;s proximity to the Arabian Sea creates a salt-laden coastal humidity environment that accelerates steel corrosion significantly compared to Pakistan&apos;s inland cities. Salt acts as an electrolyte that speeds up the electrochemical corrosion reaction on steel surfaces. A steel cylinder in Karachi develops visible rust in 18–24 months — 2–3 times faster than in Lahore. WAA composite cylinders are completely immune to this: their HDPE and glass fibre materials cannot corrode regardless of salt air or humidity exposure.</p>
 
       <h3>Are composite cylinders suitable for high-rise apartments in Karachi?</h3>
-      <p>Yes — in fact, composite cylinders are especially well-suited to Karachi&apos;s high-rise apartment environment. A filled 10 kg WAA composite cylinder weighs 18–20 kg, compared to 28–30 kg for a steel equivalent — approximately 40% lighter. This makes carrying cylinders up stairs significantly safer and more manageable for single individuals. The cylinders&apos; flat base also makes them more stable than rounded-bottom steel cylinders when standing in an elevator or on stairs.</p>
+      <p>Yes — in fact, composite cylinders are especially well-suited to Karachi&apos;s high-rise apartment environment. A filled 10 kg WAA composite cylinder weighs about 15.5 kg, compared to about 24 kg for a steel equivalent — roughly a third lighter. This makes carrying cylinders up stairs significantly safer and more manageable for single individuals. The cylinders&apos; flat base also makes them more stable than rounded-bottom steel cylinders when standing in an elevator or on stairs.</p>
 
       <h3>What is the LPG refill price for composite cylinders in Karachi?</h3>
       <p>The LPG refill price is set by OGRA on a per-kg basis and is the same for composite and steel cylinders — there is no price difference based on cylinder type. Current Karachi LPG refill prices are available from your nearest OGRA-licensed filling station. Your WAA Technologies authorised dealer in Karachi can advise on the nearest and most reliable refilling option for your area.</p>
@@ -6500,11 +6515,11 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <p>The twin cities&apos; gas shortage vulnerability has three components. First, elevation: Islamabad sits at 507 metres above sea level — higher than Lahore (218 m) and Karachi (8 m). Higher altitude means lower ambient temperatures, which means greater heating demand that is simply not a factor in warmer cities. Second, cold wave exposure: Islamabad is exposed to cold waves descending from the Himalayan foothills, making its temperature extremes more severe than the Punjab plains. Third, pipeline geography: the SNGPL transmission pipeline serving the twin cities is a long-distance supply chain that passes through heavily loaded sections serving Lahore and Faisalabad before reaching Islamabad — meaning pressure at the end of the line is disproportionately affected by system-wide demand spikes.</p>
 
-      <p>These factors combine to make Islamabad and Rawalpindi households disproportionately vulnerable to winter gas outages and disproportionately benefited by having a reliable LPG backup. A 12 kg composite cylinder — or two 10 kg cylinders in rotation — provides 6–10 weeks of uninterrupted cooking fuel for a twin cities family household. This is typically sufficient to carry a household through an entire winter shortage season without any gas-related cooking disruption.</p>
+      <p>These factors combine to make Islamabad and Rawalpindi households disproportionately vulnerable to winter gas outages and disproportionately benefited by having a reliable LPG backup. Two 10 kg composite cylinders in rotation — one in use, one full in reserve — give a twin cities family household several weeks of cooking fuel between refills. This is typically sufficient to carry a household through an entire winter shortage season without any gas-related cooking disruption.</p>
 
       <h2>Recommended Cylinder Size for Twin Cities Households</h2>
 
-      <p>Given Islamabad and Rawalpindi&apos;s colder winters and higher heating demand, the 12 kg composite cylinder is the recommended size for family households in the twin cities. For households that also use LPG for water heating (common in areas with unreliable electric geyser supply), the 12 kg cylinder is especially appropriate — it provides sufficient gas volume for both cooking and water heating during outage periods without requiring daily refills.</p>
+      <p>Given Islamabad and Rawalpindi&apos;s colder winters and higher heating demand, the 10 kg composite cylinder, WAA&apos;s larger size, is the usual choice for family households in the twin cities, ideally with a second cylinder kept full. Households that also use LPG for water heating burn gas much faster and should plan on two cylinders in rotation.</p>
 
       <p>For single-person or couple households, or for households where LPG is strictly an emergency backup used only during outages, the 10 kg cylinder is the more economical choice — lower purchase price and lower refill cost, with a fill still lasting 4–7 weeks under moderate backup-only use.</p>
 
@@ -6523,8 +6538,8 @@ const articleContent: Record<string, React.ReactNode> = {
       <h3>How severe is the winter gas shortage in Islamabad?</h3>
       <p>Islamabad consistently records among Pakistan&apos;s most severe winter pipeline gas pressure collapses. In January and February 2024 and 2025, twin cities households reported gas pressure dropping to near-zero for periods of 8–20 hours per day during peak cold weeks. Cooking on piped gas became impossible for many households during these periods. An LPG composite cylinder provides completely independent cooking fuel during these outages.</p>
 
-      <h3>Is a 10 kg or 12 kg composite cylinder better for Islamabad winters?</h3>
-      <p>For a family of 4+ using LPG for cooking only: 10 kg lasts 4–6 weeks, 12 kg lasts 5–8 weeks. Given Islamabad&apos;s winter shortage typically lasting 8–12 weeks (November to February), the 12 kg cylinder with one refill in reserve provides the most comfortable coverage. For households also using LPG for water heating during outages, the 12 kg is essential.</p>
+      <h3>Is a 5 kg or 10 kg composite cylinder better for Islamabad winters?</h3>
+      <p>For a family of 4 or more, choose the 10 kg; WAA&apos;s 5 kg vs 10 kg guide puts a 10 kg fill at about 3 to 5 weeks of normal cooking. Islamabad&apos;s winter gas shortages can run for months, so keep a second 10 kg cylinder full in reserve, especially if you also heat water with LPG.</p>
 
       <h3>Are WAA Technologies cylinders available in Bahria Town Islamabad?</h3>
       <p>Yes. WAA Technologies has authorised dealer coverage in Bahria Town Islamabad. Contact (+92) 42 37815533 for the specific Bahria Town dealer nearest to your phase or sector.</p>
@@ -6900,9 +6915,9 @@ const articleContent: Record<string, React.ReactNode> = {
 
       <h2>Reason 4: Staff Safety and Handling — Lighter Cylinders Reduce Workplace Injuries</h2>
 
-      <p>Commercial kitchen cylinder changes are physically demanding work. A filled 12 kg steel cylinder weighs approximately 30–32 kg — heavy enough to require significant effort to lift, carry, and position, and heavy enough to cause back injuries and dropping accidents when handled repeatedly by kitchen staff under time pressure. Pakistan&apos;s commercial kitchen workforce, particularly in cities like Faisalabad and Gujranwala where restaurant margins are tight and staff work long hours, is not always in a position to handle heavy equipment with optimal care.</p>
+      <p>Commercial kitchen cylinder changes are physically demanding work. A filled steel cylinder of 10 kg capacity weighs about 24 kg, and larger commercial cylinders more — heavy enough to require significant effort to lift, carry, and position, and heavy enough to cause back injuries and dropping accidents when handled repeatedly by kitchen staff under time pressure. Pakistan&apos;s commercial kitchen workforce, particularly in cities like Faisalabad and Gujranwala where restaurant margins are tight and staff work long hours, is not always in a position to handle heavy equipment with optimal care.</p>
 
-      <p>A filled WAATechnologies 12 kg composite cylinder weighs approximately 18–20 kg — a 35–40% weight reduction. This difference is significant in a commercial setting where kitchen staff may change cylinders multiple times per day. The reduced handling weight lowers back injury risk, reduces the probability of dropping accidents that damage valves or dent cylinder bodies, and makes it practical for a single staff member to manage cylinder changes without assistance — reducing kitchen disruption during changes. Restaurants with predominantly female kitchen staff, particularly in bakeries and catering kitchens in Lahore and Karachi, report that composite cylinders are the first LPG option that their staff can safely manage independently.</p>
+      <p>A filled WAATechnologies 10 kg composite cylinder weighs about 15.5 kg, against about 24 kg for steel of the same capacity — roughly a third less. This difference is significant in a commercial setting where kitchen staff may change cylinders multiple times per day. The reduced handling weight lowers back injury risk, reduces the probability of dropping accidents that damage valves or dent cylinder bodies, and makes it practical for a single staff member to manage cylinder changes without assistance — reducing kitchen disruption during changes.</p>
 
       <h2>Reason 5: Compliance and Insurance — Composite Cylinders Simplify Both</h2>
 
@@ -7556,7 +7571,7 @@ const articleContent: Record<string, React.ReactNode> = {
       <h2>Complete Winter Gas Shortage Preparation Checklist</h2>
 
       <ul>
-        <li><strong>August:</strong> Locate nearest WAATechnologies authorised dealer; decide on cylinder size (10 kg or 12 kg); budget for purchase</li>
+        <li><strong>August:</strong> Locate nearest WAATechnologies authorised dealer; decide on cylinder size (5 kg or 10 kg); budget for purchase</li>
         <li><strong>September:</strong> Purchase composite cylinder(s) and matched regulator; arrange professional installation; soap-test all connections</li>
         <li><strong>October:</strong> Test LPG system with full cooking session; fill second backup cylinder; save dealer contact in phone</li>
         <li><strong>November:</strong> Service all stove burners (clean jets, check burner caps); replace hose if over 2 years old; install CO detector in kitchen and heated rooms; confirm both cylinders are full</li>
@@ -8175,7 +8190,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
     { q: 'Which is the best LPG gas cylinder brand in Pakistan in 2026?', a: 'WAA Technologies composite cylinders are the best LPG cylinders in Pakistan in 2026 on every safety metric that matters: they are the only locally manufactured composite cylinders certified to ISO 11119-3:2020 and BS EN 14427:2022, non-blast by design, corrosion-free, 50% lighter than steel, translucent for gas level visibility, and rated for 20+ years of service.' },
     { q: 'Are WAA Technologies cylinders better than PARCO cylinders?', a: 'On safety, yes — categorically. WAA Technologies composite cylinders cannot explode (BLEVE) under fire engulfment; PARCO steel cylinders are not non-blast certified. Composite cylinders also cannot corrode, weigh 50% less, show gas levels visually, and last 20+ years versus 8–12 years for steel. PARCO cylinders have lower upfront cost; WAA cylinders have lower total cost over a 10–20 year ownership period.' },
     { q: 'Are Chinese imported composite cylinders safe to buy in Pakistan?', a: 'Some are, and some are not. Genuine ISO 11119-3 certified Chinese imports from accredited testing laboratories are safe products. However, Pakistan\'s market also contains Chinese cylinders with counterfeit certification markings. Verify certification by getting the specific certificate number and confirming it directly with the named testing laboratory before purchase. Never accept a certification photocopy as verification.' },
-    { q: 'What is the price of a WAA Technologies composite cylinder in 2026?', a: 'WAA Technologies 10 kg composite cylinders are priced at approximately Rs. 9,000–12,000 in 2026, depending on the dealer and region. The 5 kg variant is approximately Rs. 6,000–8,000. While higher than steel cylinder upfront costs, the total cost over a 10-year ownership period is comparable or lower when hydrotest avoidance and longer service life are factored in.' },
+    { q: 'What is the price of a WAA Technologies composite cylinder in 2026?', a: 'WAA Technologies lists the 10 kg composite cylinder at Rs 11,000 and the 5 kg at Rs 8,000 (checked 30 December 2026); your dealer confirms the final price and delivery. While higher than steel cylinder upfront costs, the total cost over a 10-year ownership period is comparable or lower when hydrotest avoidance and longer service life are factored in.' },
     { q: 'Where can I buy a WAA Technologies cylinder in Pakistan?', a: 'WAA Technologies composite cylinders are available from authorised dealers across Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Gujranwala, and growing networks in Punjab and Sindh. Visit waatechnologies.com/authorized-dealers to find your nearest dealer, or call (+92) 42 37815533.' },
   ],
   'become-waa-composite-cylinder-dealer-pakistan': dealerFaqs,
@@ -8184,7 +8199,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
     { q: 'Is a 10kg cylinder more economical than a 5kg?', a: 'Per kilogram of gas, the cost is the same for both sizes. A 10 kg cylinder is more economical in terms of convenience — it means fewer refills and fewer delivery or filling-station trips per month — which suits larger households and small commercial kitchens more than it saves money outright.' },
     { q: 'Can I use a 5kg cylinder for a restaurant?', a: 'It can work for very light or occasional commercial use, but WAA Technologies recommends the 10 kg (or larger) for restaurants and commercial kitchens, since continuous cooking demand means a 5 kg cylinder would need refilling multiple times per week.' },
     { q: 'Are both sizes explosion-proof?', a: 'Yes. Every WAA Technologies composite cylinder, regardless of size, is jointless, non-blast by design, and certified to ISO 9001:2015 and BS EN 14427:2022. Size affects gas capacity and weight only — not the safety rating or certification.' },
-    { q: 'Which size is easier to carry?', a: 'The 5 kg cylinder, at approximately 5.5 kg empty, is significantly lighter and easier to carry than the 10 kg — a practical advantage for elderly users, upper-floor apartments, or anyone without help lifting a filled cylinder.' },
+    { q: 'Which size is easier to carry?', a: 'The 5 kg cylinder, at about 3.5 kg empty (8.5 kg full), is significantly lighter and easier to carry than the 10 kg — a practical advantage for elderly users, upper-floor apartments, or anyone without help lifting a filled cylinder.' },
   ],
   'gas-cylinder-blast-incidents-pakistan-2025': [
     { q: 'How many gas cylinder blasts happen in Pakistan every year?', a: 'Published incident data suggests 500–700 reported gas cylinder blast incidents annually in Pakistan, with safety researchers estimating the true figure at 1,500–2,000 when unreported rural incidents are included. Fatalities range from 80–120 per year in reported data. Punjab accounts for the highest share at 40%+.' },
@@ -8200,7 +8215,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
   ],
   'steel-vs-composite-lpg-cylinder-pakistan': [
     { q: 'Is a composite LPG cylinder really safer than steel for Pakistani homes?', a: 'Yes. Certified composite LPG cylinders are physically incapable of the blast fragmentation that makes steel cylinder explosions so deadly. ISO 11119-3 certification requires passing a fire engulfment test where the cylinder develops a controlled gas leak rather than rupturing. Steel cylinders are not required to pass an equivalent fire engulfment test for domestic certification in Pakistan.' },
-    { q: 'How much lighter is a composite LPG cylinder than steel?', a: 'A filled 12 kg WAA Technologies composite cylinder weighs approximately 18–20 kg compared to 30–32 kg for an equivalent steel cylinder — approximately 40–50% lighter. This difference is significant for Pakistani households where cylinders are carried up stairs, moved between rooms, and handled by women or older family members.' },
+    { q: 'How much lighter is a composite LPG cylinder than steel?', a: 'A filled WAA Technologies 10 kg composite cylinder weighs about 15.5 kg, compared with about 24 kg for a steel cylinder of the same capacity (about 5.5 kg against 14 kg empty). This difference is significant for Pakistani households where cylinders are carried up stairs, moved between rooms, and handled by women or older family members.' },
     { q: 'How long does a composite LPG cylinder last compared to steel?', a: 'WAA Technologies composite cylinders are rated for 20+ years and 12,000 fill cycles under ISO 11119-3. Steel cylinders in Pakistani conditions typically last 8–12 years before requiring replacement, with a mandatory hydrotest every 5 years. Composite cylinders do not require periodic hydrotesting, making their 10-year total cost of ownership comparable to steel despite the higher purchase price.' },
     { q: 'Can I see the gas level in a composite cylinder?', a: 'Yes — this is one of the most practically useful features of WAA Technologies composite cylinders. The HDPE body is translucent, so the liquid LPG level is directly visible through the cylinder wall at a glance. Steel cylinders are completely opaque — there is no way to see the gas level without lifting the cylinder to estimate weight.' },
   ],
@@ -8223,10 +8238,11 @@ const faqData: Record<string, { q: string; a: string }[]> = {
     { q: 'Is a faint gas smell normal when lighting a stove?', a: 'A very brief, faint smell of gas at the precise moment of lighting — lasting less than one second — can occur from residual unburned gas igniting in the burner. This is within normal limits. Any gas smell that persists after the burner is lit, that is detectable when the stove is off, or that you notice anywhere other than immediately at the burner when lighting, is not normal and must be investigated immediately using the procedure: close valve, ventilate, evacuate, call a technician.' },
   ],
   'composite-lpg-cylinder-price-pakistan-2025': [
-    { q: 'How much does a composite LPG cylinder cost in Pakistan in 2025?', a: 'In 2025, WAA Technologies composite LPG cylinders are priced at approximately: 5 kg — Rs. 7,000–9,000; 10 kg — Rs. 9,000–12,000; 12 kg — Rs. 10,000–14,000 (empty cylinder, LPG fill purchased separately). Prices vary by city and dealer. The LPG refill cost is the same as for steel cylinders — composite does not cost more to refill.' },
-    { q: 'Is the LPG refill price different for a composite cylinder in Pakistan?', a: 'No. LPG refill price is determined by the weight of gas purchased at the per-kg rate set by OGRA, and is the same regardless of cylinder type — steel or composite. A 10 kg LPG refill costs the same whether you have a WAA composite cylinder or a conventional steel cylinder.' },
-    { q: 'Is a composite LPG cylinder worth the extra cost in Pakistan?', a: 'Over a 10-year period, the total cost of ownership for a composite cylinder is comparable to steel when hydrotest costs and replacement frequency are factored in. Composite cylinders eliminate the Rs. 700 hydrotest every 5 years and do not need replacement at year 8–10 like steel cylinders. The 20+ year service life, gas level visibility, 50% lighter weight, and non-blast safety certification add substantial value beyond the cost comparison.' },
-    { q: 'Where can I buy a WAA Technologies composite LPG cylinder in Pakistan?', a: 'WAA Technologies composite cylinders are available through authorised dealers across Punjab (Lahore, Faisalabad, Gujranwala, Rawalpindi, Multan) and Sindh (Karachi). Visit waatechnologies.com/authorized-dealers to find the nearest dealer, or contact WAA Technologies at (+92) 4237815533 or visit the showroom at 172-A First Floor, Adjacent Bahria Grand Masjid, Sector E Commercial Bahria Town, Lahore.' },
+    { q: 'How much does a composite LPG cylinder cost in Pakistan?', a: 'WAA Technologies lists its composite (fiber) LPG cylinders at Rs 8,000 for the 5 kg size and Rs 11,000 for the 10 kg size, checked on 30 December 2026. These prices are for the empty cylinder; the gas is sold separately by weight. Your authorised dealer confirms the final price and delivery.' },
+    { q: 'Is the LPG refill price different for a composite cylinder?', a: 'No. LPG is sold by weight, so a kilogram of gas costs the same in a composite or a steel cylinder. At Parco Pearl Gas\'s listed refill price of Rs 5,350 for 11.8 kg on 30 December 2026 (about Rs 453 per kg), a full 5 kg fill would cost about Rs 2,265 and a 10 kg fill about Rs 4,530. Your seller\'s rate decides the real price.' },
+    { q: 'Does WAA make a 12 kg composite cylinder?', a: 'No. WAA Technologies makes composite LPG cylinders in two sizes, 5 kg and 10 kg. For larger needs, a 10 kg cylinder with a spare is the usual choice.' },
+    { q: 'Who sets the LPG price in Pakistan from December 2026?', a: 'From December 2026 OGRA notifies only the LPG producer price (Rs 211,964 per tonne for December 2026). The consumer price is set by PSO and SSGC for their own sales and by other marketing companies for theirs, so refill prices can differ between cities and sellers.' },
+    { q: 'Where can I buy a WAA composite LPG cylinder?', a: 'Order on WhatsApp from the WAA shop page, call (+92) 42 3781 5533, or visit a shop from the authorised dealers list at waatechnologies.com/authorized-dealers. Delivery through your nearest dealer usually takes 2 to 6 days.' },
   ],
   'composite-lpg-cylinders-food-trucks-street-vendors-pakistan': [
     { q: 'Can composite LPG cylinders handle the continuous high-heat cooking of a food stall or food truck?', a: 'Yes. WAA Technologies composite cylinders are rated for 12,000 fill-and-empty pressure cycles and 20+ years of service life — exceeding commercial food stall usage demands by a wide margin. They deliver the same gas flow rate and pressure as steel cylinders of equivalent size. Commercial karahi vendors, biryani cooks, and BBQ stall operators using composite cylinders report identical burner performance to their previous steel cylinders.' },
@@ -8272,13 +8288,13 @@ const faqData: Record<string, { q: string; a: string }[]> = {
   ],
   'composite-lpg-cylinder-karachi': [
     { q: 'Why do steel LPG cylinders corrode faster in Karachi than other cities?', a: 'Karachi\'s proximity to the Arabian Sea creates a salt-laden coastal humidity environment that accelerates steel corrosion significantly — 2–3 times faster than in Lahore or Islamabad. Salt acts as an electrolyte that speeds up electrochemical corrosion on steel surfaces. A steel cylinder in Karachi develops visible rust in 18–24 months. WAA composite cylinders are completely immune: HDPE and glass fibre cannot corrode regardless of salt air or humidity exposure.' },
-    { q: 'Are composite cylinders suitable for high-rise apartments in Karachi?', a: 'Yes — they are especially well-suited. A filled 10 kg WAA composite cylinder weighs 18–20 kg, compared to 28–30 kg for a steel equivalent — approximately 40% lighter. This makes carrying cylinders up stairs significantly safer and more manageable for a single person. For Karachi\'s high-rise apartment residents who must carry cylinders up stairs, the weight advantage is one of the most immediately practical benefits.' },
+    { q: 'Are composite cylinders suitable for high-rise apartments in Karachi?', a: 'Yes — they are especially well-suited. A filled 10 kg WAA composite cylinder weighs about 15.5 kg, compared to about 24 kg for a steel equivalent — roughly a third lighter. This makes carrying cylinders up stairs significantly safer and more manageable for a single person. For Karachi\'s high-rise apartment residents who must carry cylinders up stairs, the weight advantage is one of the most immediately practical benefits.' },
     { q: 'Does WAA Technologies have dealers in all Karachi districts?', a: 'WAA Technologies authorised dealers serve Defence, Clifton, PECHS, Gulshan-e-Iqbal, Nazimabad, North Karachi, Korangi, Landhi, and Malir. Contact WAA Technologies at (+92) 42 37815533 or visit waatechnologies.com/authorized-dealers for the specific dealer nearest to your Karachi address.' },
     { q: 'Is a composite cylinder worth it for Karachi households despite the higher price?', a: 'Yes, particularly in Karachi. The coastal humidity that accelerates steel corrosion makes composite\'s corrosion-free advantage especially valuable — a steel cylinder in Karachi needs replacement or hydrotest sooner than in inland cities, narrowing the long-term cost difference further. The weight advantage for high-rise living and the independence from SSGC supply interruptions add additional value specific to Karachi.' },
   ],
   'composite-lpg-cylinder-islamabad': [
     { q: 'How severe is the winter gas shortage in Islamabad and Rawalpindi?', a: 'Islamabad consistently records among Pakistan\'s most severe winter pipeline gas pressure collapses. In January–February 2024 and 2025, twin cities households reported gas pressure dropping to near-zero for 8–20 hours per day during peak cold weeks. A WAA composite LPG cylinder provides completely independent cooking fuel during these outages — unaffected by SNGPL pipeline conditions.' },
-    { q: 'Which composite cylinder size is best for Islamabad and Rawalpindi winters?', a: 'For family households: the 12 kg composite cylinder is recommended for the twin cities. Given colder winters and higher heating demand, a 12 kg cylinder with one refill in reserve provides 6–12 weeks of backup cooking capacity — typically sufficient to cover the worst annual winter shortage period. For single-person or couple households using LPG for backup only, the 10 kg is more economical.' },
+    { q: 'Which composite cylinder size is best for Islamabad and Rawalpindi winters?', a: 'For family households, the 10 kg composite cylinder (WAA\'s larger size) with a second cylinder kept full in reserve. For single people or couples using LPG only as backup, the 5 kg is usually enough.' },
     { q: 'Are WAA Technologies dealers available in Bahria Town Islamabad?', a: 'Yes. WAA Technologies has authorised dealer coverage in Bahria Town Islamabad. Contact (+92) 42 37815533 for the specific dealer nearest to your Bahria Town phase or sector.' },
     { q: 'Can composite LPG cylinders be used outdoors in Islamabad\'s cold winters?', a: 'Yes. WAA composite cylinders are rated for outdoor storage and use across the full range of Pakistani temperatures — from Islamabad\'s near-0°C January nights to Pakistan\'s 45°C+ summer peaks. The HDPE body is UV-stabilised for outdoor storage and unaffected by temperature cycling. Note that LPG vaporisation rate decreases slightly at very low temperatures — this is a property of LPG itself, not the cylinder type.' },
   ],
@@ -8389,7 +8405,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'How much LPG should a Pakistani household store before winter?',
-      a: 'For a family of 4–6 using LPG as backup during pipeline gas shortage, one fully filled 10 kg or 12 kg composite cylinder plus a second cylinder at three-quarters or above provides approximately 3–4 weeks of cooking backup. Two composite cylinders is the recommended minimum for winter shortage resilience. Because composite cylinders weigh 50% less than steel, the two-cylinder approach is practical for the first time.',
+      a: 'For a family of 4–6 using LPG as backup during pipeline gas shortage, one fully filled 10 kg composite cylinder plus a second cylinder at three-quarters or above provides approximately 3–4 weeks of cooking backup. Two composite cylinders is the recommended minimum for winter shortage resilience. Because composite cylinders weigh 50% less than steel, the two-cylinder approach is practical for the first time.',
     },
     {
       q: 'Can I use an LPG cylinder indoors for heating in winter in Pakistan?',
@@ -8453,7 +8469,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'How do you check the gas level in a steel LPG cylinder vs a transparent composite cylinder?',
-      a: 'In a steel cylinder, the only method is lifting the cylinder and estimating its weight — a filled 10 kg steel cylinder weighs 28–30 kg, an empty one weighs 18–20 kg, and you estimate the remaining gas based on how heavy it feels. This requires physical ability to lift 30 kg, experience to calibrate the weight estimate into a gas percentage, and provides only rough accuracy at best. In a WAA Technologies transparent composite cylinder, you simply look at the cylinder: the liquid LPG level is directly visible as a horizontal line on the cylinder wall. The method requires zero physical effort, zero experience, and is accurate to the millimetre.',
+      a: 'In a steel cylinder, the only method is lifting the cylinder and estimating its weight — a filled steel cylinder of 10 kg capacity weighs about 24 kg and an empty one about 14 kg (WAA technology page figures), and you estimate the remaining gas based on how heavy it feels. This requires physical ability to lift about 24 kg, experience to calibrate the weight estimate into a gas percentage, and provides only rough accuracy at best. In a WAA Technologies transparent composite cylinder, you simply look at the cylinder: the liquid LPG level is directly visible as a horizontal line on the cylinder wall. The method requires zero physical effort, zero experience, and is accurate to the millimetre.',
     },
     {
       q: 'Is a transparent composite cylinder body structurally weaker than steel?',
@@ -8467,11 +8483,11 @@ const faqData: Record<string, { q: string; a: string }[]> = {
   'composite-cylinders-reduce-lifting-injuries-restaurants-pakistan': [
     {
       q: 'How much lighter is a composite LPG cylinder compared to steel for restaurant use?',
-      a: 'A filled WAA Technologies 10 kg composite LPG cylinder weighs 18–20 kg, compared to 28–30 kg for a steel 10 kg cylinder — approximately 10–12 kg lighter, or 40% of the filled weight. A 12 kg composite cylinder weighs approximately 21 kg filled, vs 32–34 kg for steel. This weight reduction applies to every cylinder change in a commercial kitchen, every day — cumulatively reducing the manual handling load on kitchen staff by thousands of kilograms per year.',
+      a: 'A filled WAA Technologies 10 kg composite LPG cylinder weighs about 15.5 kg, compared to about 24 kg for a steel 10 kg cylinder — about 8.5 kg lighter, or roughly a third of the filled weight. This weight reduction applies to every cylinder change in a commercial kitchen, every day — cumulatively reducing the manual handling load on kitchen staff by thousands of kilograms per year.',
     },
     {
       q: 'What are the most common LPG cylinder handling injuries in Pakistani restaurant kitchens?',
-      a: 'The most common cylinder handling injuries in Pakistani commercial kitchens are: (1) Lumbar back strains and disc injuries from lifting 28–30 kg steel cylinders from floor level, particularly common in high-frequency cylinder change environments; (2) Shoulder and rotator cuff injuries from the awkward postures required during valve connection and disconnection at floor level; (3) Foot and ankle injuries from cylinder drop accidents when grip fails during lifting or carrying. Switching to composite cylinders (40% lighter) directly reduces the biomechanical forces responsible for all three injury types.',
+      a: 'The most common cylinder handling injuries in Pakistani commercial kitchens are: (1) Lumbar back strains and disc injuries from lifting full steel cylinders of about 24 kgs from floor level, particularly common in high-frequency cylinder change environments; (2) Shoulder and rotator cuff injuries from the awkward postures required during valve connection and disconnection at floor level; (3) Foot and ankle injuries from cylinder drop accidents when grip fails during lifting or carrying. Switching to composite cylinders (40% lighter) directly reduces the biomechanical forces responsible for all three injury types.',
     },
     {
       q: 'Does Pakistani law require restaurants to provide safe cylinder handling equipment?',
@@ -8479,7 +8495,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'Can female kitchen staff safely handle WAA composite cylinders independently?',
-      a: 'Yes. A filled WAA Technologies 10 kg composite cylinder at 18–20 kg is within the safe single-person lifting range for most adult female workers using correct lifting technique. The steel equivalent at 28–30 kg significantly exceeds safe solo lift limits for most female workers, requiring two people or creating unsafe single-person handling conditions. Composite cylinders enable female bakery, catering, and restaurant kitchen workers to independently perform cylinder changes without requiring physical assistance from male colleagues.',
+      a: 'Yes. A filled WAA Technologies 10 kg composite cylinder at about 15.5 kg is much easier for one person to lift than the steel equivalent at about 24 kg. Composite cylinders enable female bakery, catering, and restaurant kitchen workers to independently perform cylinder changes without requiring physical assistance from male colleagues.',
     },
   ],
   'load-shedding-lpg-pakistanis-switching-gas-cooking': [
@@ -8594,6 +8610,7 @@ export default async function SlugPage({ params }: Props) {
           <h1 className="text-3xl md:text-4xl font-black mb-4 leading-tight">{post.title}</h1>
           <div className="flex items-center gap-4 text-sm text-green-200 flex-wrap">
             <span className="flex items-center gap-1"><Calendar className="w-4 h-4" /> {post.date}</span>
+            {post.updated && <span className="flex items-center gap-1">Updated {post.updated}</span>}
             <span>By WAATechnologies</span>
             {post.readingTime && (
               <span className="bg-white/10 px-2.5 py-0.5 rounded-full">{post.readingTime}</span>
@@ -8629,7 +8646,7 @@ export default async function SlugPage({ params }: Props) {
               headline: post.title,
               description: post.excerpt,
               datePublished: new Date(post.date).toISOString(),
-              dateModified: new Date(post.date).toISOString(),
+              dateModified: new Date(post.updated ?? post.date).toISOString(),
               inLanguage: 'en-PK',
               wordCount: wordCounts[post.slug] ?? restoredPosts[post.slug]?.words,
               keywords: post.tags?.join(', '),
