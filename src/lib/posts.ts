@@ -12,6 +12,8 @@ export type Post = {
   seoTitle?: string;
   /** Optional meta description (≤158 chars). Falls back to a shortened `excerpt`. */
   metaDescription?: string;
+  /** Date the facts in the post were last re-checked and changed (shown as "Updated", used for dateModified and the sitemap). Never bump it without a real change. */
+  updated?: string;
 };
 
 /** Title for the <title> tag: Google shows ~60 characters, so long titles are shortened at a natural break. */
@@ -232,6 +234,7 @@ const allPostsRaw: Post[] = [
     seoTitle: 'LPG Price in Pakistan November 2026: Rs 294.08/kg',
     metaDescription: 'LPG price in Pakistan for November 2026: OGRA sets Rs 294.08 per kg and Rs 3,470.09 per 11.8 kg cylinder, up Rs 14.74/kg. Full breakdown and refill costs.',
     date: 'Nov 4, 2026',
+    updated: 'Dec 30, 2026',
     category: 'WAATechCylinders',
     type: 'blog',
     readingTime: '8 min read',
@@ -438,13 +441,16 @@ const allPostsRaw: Post[] = [
   // ── Price / Buy (Batch 3) ────────────────────────────────────────────────────
   {
     slug: 'composite-lpg-cylinder-price-pakistan-2025',
-    title: 'Composite LPG Cylinder Price in Pakistan 2026 — How Much Does a Fiber Gas Cylinder Cost?',
+    title: 'Composite LPG Cylinder Price in Pakistan — How Much Does a Fiber Gas Cylinder Cost?',
+    seoTitle: 'Composite Cylinder Price in Pakistan: Rs 8,000 to Rs 11,000',
+    metaDescription: 'Composite (fiber) LPG cylinder price in Pakistan: WAA 5 kg Rs 8,000, 10 kg Rs 11,000 (30 Dec 2026). What the first fill costs and who sets LPG prices now.',
     date: 'Jun 24, 2026',
+    updated: 'Dec 30, 2026',
     category: 'WAATechCylinders',
     type: 'blog',
     readingTime: '7 min read',
     tags: ['composite-lpg-cylinder-price-pakistan', 'fiber-gas-cylinder-price', 'lpg-cylinder-cost-pakistan', 'buy-composite-cylinder-pakistan'],
-    excerpt: 'Complete 2025 price guide for composite LPG cylinders in Pakistan — 5 kg, 10 kg, and 12 kg sizes. Includes price comparison with steel cylinders, total cost of ownership over 5 years, where to buy, and which size is right for your household.',
+    excerpt: 'Composite (fiber) LPG cylinder prices in Pakistan: WAA 5 kg Rs 8,000 and 10 kg Rs 11,000, what the first gas fill adds, who sets LPG prices since December 2026, and which size to buy.',
   },
   // ── Comparison (Batch 4) ─────────────────────────────────────────────────────
   {
