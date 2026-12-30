@@ -5,7 +5,7 @@ import { Leaf, Heart, ShieldCheck, Recycle, Globe, Sun } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Sustainability',
   description:
-    'WAATechnologies is committed to environmental sustainability, health & safety, and ethical compliance. Learn how our composite LPG cylinders contribute to a greener Pakistan.',
+    'How WAATechnologies approaches sustainability, health and safety: rust-free composite LPG cylinders with a 20+ year service life, made in Gujranwala.',
   alternates: { canonical: 'https://waatechnologies.com/sustainability' },
 };
 
